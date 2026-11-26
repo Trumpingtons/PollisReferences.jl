@@ -6092,6 +6092,48 @@
 			"open_access": true
 		},
 		{
+			"key": "BOLCF...2021a",
+			"type": "article",
+			"title": "Hybrid MSRM-Based Deep Learning and Multitemporal Sentinel 2-Based Machine Learning Algorithm Detects Near 10k Archaeological Tumuli in North-Western Iberia",
+			"authors": [
+				"Berganzo-Besga, Iban",
+				"Orengo, Hector A.",
+				"Lumbreras, Felipe",
+				"Carrero-Pazos, Miguel",
+				"Fonte, João",
+				"Vilas-Estévez, Benito"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2021,
+			"journal": "Remote Sensing",
+			"volume": "13",
+			"number": "20",
+			"pages": "4181",
+			"issn": "2072-4292",
+			"doi": "10.3390/rs13204181",
+			"openalex": "W3210433242",
+			"oa_url": "https://www.mdpi.com/2072-4292/13/20/4181/pdf?version=1634869894",
+			"abstract": "This paper presents an algorithm for large-scale automatic detection of burial mounds, one of the most common types of archaeological sites globally, using LiDAR and multispectral satellite data. Although previous attempts were able to detect a good proportion of the known mounds in a given area, they still presented high numbers of false positives and low precision values. Our proposed approach combines random forest for soil classification using multitemporal multispectral Sentinel-2 data and a deep learning model using YOLOv3 on LiDAR data previously pre-processed using a multi–scale relief model. The resulting algorithm significantly improves previous attempts with a detection rate of 89.5%, an average precision of 66.75%, a recall value of 0.64 and a precision of 0.97, which allowed, with a small set of training data, the detection of 10,527 burial mounds over an area of near 30,000 km2, the largest in which such an approach has ever been applied. The open code and platforms employed to develop the algorithm allow this method to be applied anywhere LiDAR data or high-resolution digital terrain models are available.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"burial mounds",
+				"archaeological site detection",
+				"LiDAR",
+				"Sentinel-2",
+				"multispectral satellite imagery",
+				"YOLOv3",
+				"random forest",
+				"soil classification",
+				"digital terrain model"
+			],
+			"keywords_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-11-26",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "BP1979a",
 			"type": "article",
 			"title": "A Simple Test for Heteroscedasticity and Random Coefficient Variation",
@@ -28459,6 +28501,36 @@
 			"keywords_source": "manual"
 		},
 		{
+			"key": "IGN2026b",
+			"type": "misc",
+			"title": "PNOA-LiDAR",
+			"authors": [
+				"Instituto Geográfico Nacional"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"publisher": "Centro Nacional de Información Geográfica",
+			"url": "https://pnoa.ign.es/web/portal/pnoa-lidar/presentacion",
+			"note": "Dataset",
+			"abstract": "PNOA-LiDAR, the lidar project of Spain's National Plan of Aerial Orthophotography (PNOA), captures three-dimensional information over the whole of Spain with airborne lidar sensors and produces from it point clouds with coordinates, digital terrain models and other products. Its first coverage was flown between 2009 and 2015, its second between 2015 and 2021 and its third between 2022 and 2025. The density of the points rose from 0.5 points a square metre in the first coverage to 5 in the third, and the vertical accuracy from an RMSE of 40 cm to 10 cm. With the higher density of the third coverage and classification based on artificial intelligence, more than 20 kinds of geographic features can be told apart at the highest level of processing (NPC03), with a reliability above 90% in 13 basic classes. The point clouds and the products derived from them are distributed by the Centro Nacional de Información Geográfica (CNIG). The project is a collaboration of the Instituto Geográfico Nacional, the CNIG and ENAIRE, the Spanish Agricultural Guarantee Fund, the Directorate General for the Cadastre, the Directorates General for Water and for Biodiversity, Forests and Desertification, and the Autonomous Communities.",
+			"abstract_source": "manual",
+			"keywords": [
+				"PNOA",
+				"lidar",
+				"point cloud",
+				"Spain",
+				"digital terrain model",
+				"IGN",
+				"CNIG"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-11-26",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "IGR2024a",
 			"type": "inproceedings",
 			"title": "Hybrid Symbolic-Numeric and Numerically-Assisted Symbolic Integration",
@@ -43519,6 +43591,42 @@
 			"open_access": true
 		},
 		{
+			"key": "OP2018a",
+			"type": "article",
+			"title": "Multi-scale relief model (MSRM): a new algorithm for the visualization of subtle topographic change of variable size in digital elevation models",
+			"authors": [
+				"Orengo, Hector A.",
+				"Petrie, Cameron A."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2018,
+			"journal": "Earth Surface Processes and Landforms",
+			"volume": "43",
+			"number": "6",
+			"pages": "1361-1369",
+			"issn": "0197-9337",
+			"doi": "10.1002/esp.4317",
+			"openalex": "W2794000773",
+			"oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/esp.4317",
+			"abstract": "Morphological analysis of landforms has traditionally relied on the interpretation of imagery. Although imagery provides a natural view of an area of interest (AOI) images are largely hindered by the environmental conditions at the time of image acquisition, the quality of the image and, mainly, the lack of topographical information, which is an essential factor for a correct understanding of the AOI's geomorphology. More recently digital surface models (DSMs) have been incorporated into the analytical toolbox of geomorphologists. These are usually high-resolution models derived from digital photogrammetric processes or LiDAR data. However, these are restricted to relatively small areas and are expensive or complex to acquire, which limits widespread implementation. In this paper, we present the multi-scale relief model (MSRM), which is a new algorithm for the visual interpretation of landforms using DSMs. The significance of this new method lies in its capacity to extract landform morphology from both high- and low-resolution DSMs independently of the shape or scale of the landform under study. This method thus provides important advantages compared to previous approaches as it: (1) allows the use of worldwide medium resolution models, such as SRTM, ASTER GDEM, ALOS, and TanDEM-X; (2) offers an alternative to traditional photograph interpretation that does not rely on the quality of the imagery employed nor on the environmental conditions and time of its acquisition; and (3) can be easily implemented for large areas using traditional GIS/RS software. The algorithm is tested in the Sutlej-Yamuna interfluve, which is a very large low-relief alluvial plain in northwest India where 10 000 km of palaeoriver channels have been mapped using MSRM. The code, written in Google Earth Engine's implementation of JavaScript, is provided as Supporting Information for its use in any other AOI without particular technical knowledge or access to topographical data.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"digital elevation model",
+				"landform morphology",
+				"SRTM",
+				"ASTER GDEM",
+				"TanDEM-X",
+				"alluvial plain",
+				"geomorphology"
+			],
+			"keywords_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-11-26",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "OSC2015a",
 			"type": "article",
 			"title": "Estimating the reproducibility of psychological science",
@@ -47133,6 +47241,37 @@
 			],
 			"keywords_source": "openalex",
 			"retrieved": "2026-11-22",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "RF2018a",
+			"type": "misc",
+			"title": "YOLOv3: An Incremental Improvement",
+			"authors": [
+				"Redmon, Joseph",
+				"Farhadi, Ali"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2018,
+			"url": "https://arxiv.org/abs/1804.02767",
+			"arxiv": "1804.02767",
+			"openalex": "W2796347433",
+			"oa_url": "https://arxiv.org/pdf/1804.02767",
+			"abstract": "We present some updates to YOLO! We made a bunch of little design changes to make it better. We also trained this new network that's pretty swell. It's a little bigger than last time but more accurate. It's still fast though, don't worry. At 320x320 YOLOv3 runs in 22 ms at 28.2 mAP, as accurate as SSD but three times faster. When we look at the old .5 IOU mAP detection metric YOLOv3 is quite good. It achieves 57.9 mAP@50 in 51 ms on a Titan X, compared to 57.5 mAP@50 in 198 ms by RetinaNet, similar performance but 3.8x faster. As always, all the code is online at https://pjreddie.com/yolo/",
+			"abstract_source": "openalex",
+			"keywords": [
+				"YOLOv3",
+				"object detection",
+				"real-time detection",
+				"Single Shot MultiBox Detector",
+				"detection accuracy",
+				"inference speed"
+			],
+			"keywords_source": "openalex",
+			"source": "manual",
+			"retrieved": "2026-11-26",
 			"checked": false,
 			"open_access": true
 		},
@@ -78366,6 +78505,36 @@
 			"count": 64,
 			"source": "openalex",
 			"date": "2026-11-24"
+		},
+		{
+			"key": "BOLCF...2021a",
+			"count": 68,
+			"source": "crossref",
+			"date": "2026-11-26"
+		},
+		{
+			"key": "BOLCF...2021a",
+			"count": 88,
+			"source": "openalex",
+			"date": "2026-11-26"
+		},
+		{
+			"key": "OP2018a",
+			"count": 50,
+			"source": "crossref",
+			"date": "2026-11-26"
+		},
+		{
+			"key": "OP2018a",
+			"count": 64,
+			"source": "openalex",
+			"date": "2026-11-26"
+		},
+		{
+			"key": "RF2018a",
+			"count": 36799,
+			"source": "openalex",
+			"date": "2026-11-26"
 		}
 	]
 }
