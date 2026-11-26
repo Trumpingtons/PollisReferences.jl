@@ -59948,6 +59948,35 @@
 			"open_access": false
 		},
 		{
+			"key": "XG2026a",
+			"type": "misc",
+			"title": "MDT_1m_h50: digital terrain model of Galicia at 1 m from lidar",
+			"authors": [
+				"Xunta de Galicia"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"publisher": "Instituto de Estudos do Territorio",
+			"url": "https://mapas.xunta.gal/es/mapas/productos-cartograficos/relieve",
+			"note": "Dataset",
+			"abstract": "The 1 m digital terrain model of Galicia, MDT_1m_h50, made by the Instituto de Estudos do Territorio of the Xunta de Galicia from the lidar flights of 2015, over the west of Galicia, and 2016, over the east. Each of the more than 15,000 million points taken was given its X, Y and Z coordinates, corrected, and classified by hand into ground, buildings and vegetation, from which digital terrain and surface models were made. The result is a considerable improvement on earlier digital models, and was used to digitise the new river network of Galicia and to make the models of the maps of the Planes Básicos Municipales. The terrain model is distributed by sheets of the 1:50,000 map, as files MDT_1m_h50_<sheet>.zip in ERDAS IMAGINE format, from the download centre of Información Xeográfica de Galicia.",
+			"abstract_source": "manual",
+			"keywords": [
+				"Galicia",
+				"lidar",
+				"digital terrain model",
+				"Xunta de Galicia",
+				"Información Xeográfica de Galicia",
+				"MDT"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-11-26",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "XGTTT...2020a",
 			"type": "inproceedings",
 			"title": "AdvancedHMC.jl: A Robust, Modular and Efficient Implementation of Advanced HMC Algorithms",
