@@ -15921,6 +15921,39 @@
 			"open_access": true
 		},
 		{
+			"key": "DS1979a",
+			"type": "article",
+			"title": "Maximum Likelihood Estimation of Observer Error-Rates Using the EM Algorithm",
+			"authors": [
+				"Dawid, A. P.",
+				"Skene, A. M."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1979,
+			"journal": "Applied Statistics",
+			"volume": "28",
+			"number": "1",
+			"pages": "20-28",
+			"publisher": "JSTOR",
+			"doi": "10.2307/2346806",
+			"openalex": "W9014458",
+			"abstract": "In compiling a patient record many facets are subject to errors of measurement. A model is presented which allows individual error-rates to be estimated for polytomous facets even when the patient's \"true\" response is not available. The EM algorithm is shown to provide a slow but sure way of obtaining maximum likelihood estimates of the parameters of interest. Some preliminary experience is reported and the limitations of the method are described.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"measurement error",
+				"medical records",
+				"maximum likelihood estimation",
+				"expectation-maximization algorithm",
+				"missing data"
+			],
+			"keywords_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-11-27",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "DS1990a",
 			"type": "article",
 			"title": "Models for Exceedances Over High Thresholds",
@@ -31222,6 +31255,67 @@
 			"open_access": false
 		},
 		{
+			"key": "KH2021a",
+			"type": "incollection",
+			"title": "Page Layout Analysis System for Unconstrained Historic Documents",
+			"authors": [
+				"Kodym, Oldřich",
+				"Hradiš, Michal"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2021,
+			"booktitle": "Document Analysis and Recognition – ICDAR 2021",
+			"series": "Lecture Notes in Computer Science",
+			"pages": "492-506",
+			"publisher": "Springer International Publishing",
+			"doi": "10.1007/978-3-030-86331-9_32",
+			"openalex": "W3129498386",
+			"oa_url": "https://arxiv.org/pdf/2102.11838",
+			"abstract": "Extraction of text regions and individual text lines from historic documents is necessary for automatic transcription. We propose extending a CNN-based text baseline detection system by adding line height and text block boundary predictions to the model output, allowing the system to extract more comprehensive layout information. We also show that pixel-wise text orientation prediction can be used for processing documents with multiple text orientations. We demonstrate that the proposed method performs well on the cBAD baseline detection dataset. Additionally, we benchmark the method on newly introduced PERO layout dataset which we also make public.",
+			"abstract_source": "arxiv",
+			"keywords": [
+				"document layout analysis",
+				"historical documents",
+				"text line detection",
+				"text region extraction",
+				"CNN-based detection",
+				"automatic transcription"
+			],
+			"keywords_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-11-27",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "KH2021b",
+			"type": "misc",
+			"title": "PERO layout dataset",
+			"authors": [
+				"Kodym, Oldřich",
+				"Hradiš, Michal"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2021,
+			"publisher": "Zenodo",
+			"doi": "10.5281/zenodo.19184850",
+			"url": "https://zenodo.org/records/19184850",
+			"note": "Dataset of the article Page Layout Analysis System for Unconstrained Historic Documents, CC BY 4.0",
+			"keywords": [
+				"page layout analysis",
+				"text line detection",
+				"historical documents",
+				"dataset"
+			],
+			"keywords_source": "manual",
+			"source": "zenodo",
+			"retrieved": "2026-11-27",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "KHA2024a",
 			"type": "misc",
 			"title": "Interpolations.jl: Fast, Flexible Interpolations",
@@ -37946,6 +38040,48 @@
 			"open_access": true
 		},
 		{
+			"key": "MCCCG...2026a",
+			"type": "techreport",
+			"title": "MEDUSA 0.1: Medieval European Documents Unified System for Automated text recognition. System Report for the ICDAR 2026 Competition on Multilingual Medieval Handwritten Text Recognition",
+			"authors": [
+				"Moins, Théo",
+				"Cafiero, Florian",
+				"Camps, Jean-Baptiste",
+				"Conte, Lilla",
+				"Guidi, Émilie",
+				"Hensley, Brenna",
+				"Kapitan, Katarzyna Anna",
+				"Macedo, Carolina",
+				"Peratello, Paola",
+				"Vermaas, Cecile",
+				"Vidal-Gorène, Chahan"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2026,
+			"institution": "École nationale des chartes – PSL",
+			"address": "Paris",
+			"url": "https://enc.hal.science/hal-05600991",
+			"openalex": "W7160227153",
+			"oa_url": "https://hal.science/hal-05600991v3",
+			"note": "HAL preprint hal-05600991, version 3; models Medusa0.1Line-4B and Medusa0.1Line-9B, and Medusa0.2Line-4B and Medusa0.2Line-9B, of ENC-PSL on Hugging Face, CC BY 4.0",
+			"abstract": "This document is a system report prepared for the ICDAR 2026 Competition on Multilingual Medieval Handwritten Text Recognition (CMMHWR) and reflects the state of a system called MEDUSA (Medieval European Documents Unified System for Automated text recognition). It is made available online as a reference snapshot of the work at that stage. A revised and extended version, with additional training iterations and improved results, is forthcoming. Our approach combines a carefully assembled multilingual training corpus spanning more than twenty repositories with a multi-stage fine-tuning strategy built on a Vision Language Model (VLM). We first describe our data collection and curation pipeline, then detail the model architecture and training procedure, before reporting and discussing results on both our internal test set and the three official competition tasks.",
+			"abstract_source": "hal",
+			"keywords": [
+				"handwritten text recognition",
+				"medieval manuscripts",
+				"vision-language models",
+				"multilingual",
+				"CATMuS",
+				"ICDAR 2026"
+			],
+			"keywords_source": "manual",
+			"source": "hal",
+			"retrieved": "2026-11-27",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "MCHLM...1993a",
 			"type": "article",
 			"title": "The M2-competition: A real-time judgmentally based forecasting study",
@@ -38575,6 +38711,47 @@
 			"retrieved": "2026-11-22",
 			"checked": false,
 			"open_access": false
+		},
+		{
+			"key": "MHCCC...2026a",
+			"type": "inproceedings",
+			"title": "MEDUSA: A Curriculum-Based Vision-Language Framework for Multilingual Medieval Handwritten Text Recognition",
+			"authors": [
+				"Moins, Théo",
+				"Hensley, Brenna",
+				"Cafiero, Florian",
+				"Camps, Jean-Baptiste",
+				"Conte, Lilla",
+				"Guidi, Émilie",
+				"Kapitan, Katarzyna Anna",
+				"Macedo, Carolina",
+				"Peratello, Paola",
+				"Vermaas, Cecile",
+				"Vidal-Gorène, Chahan"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2026,
+			"booktitle": "8th International Workshop on Historical Document Imaging and Processing (HIP’26)",
+			"address": "Wien",
+			"url": "https://enc.hal.science/hal-05744493",
+			"openalex": "W7212459756",
+			"oa_url": "https://hal.science/hal-05744493v1",
+			"abstract": "Multilingual Handwritten Text Recognition (HTR) for medieval manuscripts remains difficult because of strong variation in scripts, languages, editorial conventions, abbreviation practices, and manuscript quality, as well as the uneven distribution of available annotated resources. Recent vision-language models offer a promising alternative to traditional task-specific recognizers, but their use in historical HTR raises two major challenges: robust generalization to unseen manuscript conditions and control of hallucinated transcriptions, that is, fluent outputs insufficiently grounded in the visual input. We present MEDUSA (Medieval European Documents Unified System for Automated text recognition), a curriculum-based framework for multilingual medieval HTR built around a vision-language model fine-tuned in successive stages on three tiers of resources: Silver text-only data, Gold image-text pairs following heterogeneous editorial conventions, and Platinum image-text pairs aligned with the target transcription guidelines. This design separates language adaptation, visual adaptation, and convention-specific specialization. Evaluated on the ICDAR 2026 CMMHWR competition, the different versions of MEDUSA outperform the strongest baseline on all tasks, using a single set of model weights across all evaluation conditions. A first controlled experiment further shows that the convention-parameterised prompting mechanism may steer toward alternative editorial outputs -including silent abbreviation expansion -without retraining, making the framework usable by practitioners whose annotation traditions diverge from each other. Model weights, synthetic training data, and the document analysis pipeline are released publicly.",
+			"abstract_source": "hal",
+			"keywords": [
+				"handwritten text recognition",
+				"medieval manuscripts",
+				"vision-language models",
+				"curriculum learning",
+				"synthetic data",
+				"CATMuS"
+			],
+			"keywords_source": "manual",
+			"source": "hal",
+			"retrieved": "2026-11-27",
+			"checked": false,
+			"open_access": true
 		},
 		{
 			"key": "MO2020a",
@@ -66779,6 +66956,18 @@
 			"date": "2026-10-23"
 		},
 		{
+			"key": "DS1979a",
+			"count": 781,
+			"source": "crossref",
+			"date": "2026-11-27"
+		},
+		{
+			"key": "DS1979a",
+			"count": 2323,
+			"source": "openalex",
+			"date": "2026-11-27"
+		},
+		{
 			"key": "DS1990a",
 			"count": 1396,
 			"source": "crossref",
@@ -70325,6 +70514,18 @@
 			"date": "2026-10-23"
 		},
 		{
+			"key": "KH2021a",
+			"count": 32,
+			"source": "crossref",
+			"date": "2026-11-27"
+		},
+		{
+			"key": "KH2021a",
+			"count": 53,
+			"source": "openalex",
+			"date": "2026-11-27"
+		},
+		{
 			"key": "KHL2008a",
 			"count": 328,
 			"source": "crossref",
@@ -72071,6 +72272,12 @@
 			"date": "2026-11-02"
 		},
 		{
+			"key": "MCCCG...2026a",
+			"count": 1,
+			"source": "openalex",
+			"date": "2026-11-27"
+		},
+		{
 			"key": "MD1988a",
 			"count": 4850,
 			"source": "crossref",
@@ -72201,6 +72408,12 @@
 			"count": 308,
 			"source": "openalex",
 			"date": "2026-11-18"
+		},
+		{
+			"key": "MHCCC...2026a",
+			"count": 0,
+			"source": "openalex",
+			"date": "2026-11-27"
 		},
 		{
 			"key": "MHFDM...2018a",
