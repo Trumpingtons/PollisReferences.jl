@@ -1786,6 +1786,40 @@
 			"open_access": true
 		},
 		{
+			"key": "ASK2018a",
+			"type": "inproceedings",
+			"title": "dhSegment: A Generic Deep-Learning Approach for Document Segmentation",
+			"authors": [
+				"Ares Oliveira, Sofia",
+				"Seguin, Benoit",
+				"Kaplan, Frederic"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2018,
+			"booktitle": "2018 16th International Conference on Frontiers in Handwriting Recognition (ICFHR)",
+			"publisher": "IEEE",
+			"pages": "7-12",
+			"doi": "10.1109/ICFHR-2018.2018.00011",
+			"openalex": "W2798826627",
+			"oa_url": "https://arxiv.org/pdf/1804.10371",
+			"abstract": "In recent years there have been multiple successful attempts tackling document processing problems separately by designing task specific hand-tuned strategies. We argue that the diversity of historical document processing tasks prohibits to solve them one at a time and shows a need for designing generic approaches in order to handle the variability of historical series. In this paper, we address multiple tasks simultaneously such as page extraction, baseline extraction, layout analysis or multiple typologies of illustrations and photograph extraction. We propose an open-source implementation of a CNN-based pixel-wise predictor coupled with task dependent post-processing blocks. We show that a single CNN-architecture can be used across tasks with competitive results. Moreover most of the task-specific post-precessing steps can be decomposed in a small number of simple and standard reusable operations, adding to the flexibility of our approach.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"document segmentation",
+				"historical documents",
+				"page extraction",
+				"layout analysis",
+				"post-processing",
+				"document image processing"
+			],
+			"keywords_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-11-27",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "ASPRS2025a",
 			"type": "misc",
 			"title": "LAS Specification 1.4, Revision 16",
@@ -9518,6 +9552,40 @@
 			],
 			"keywords_source": "publisher",
 			"retrieved": "2026-11-18",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "CCP2023a",
+			"type": "article",
+			"title": "DAN: A Segmentation-Free Document Attention Network for Handwritten Document Recognition",
+			"authors": [
+				"Coquenet, Denis",
+				"Chatelain, Clément",
+				"Paquet, Thierry"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2023,
+			"journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+			"volume": "45",
+			"number": "7",
+			"pages": "8227-8243",
+			"publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+			"doi": "10.1109/TPAMI.2023.3235826",
+			"openalex": "W4283276297",
+			"oa_url": "http://arxiv.org/pdf/2203.12273",
+			"abstract": "Unconstrained handwritten text recognition is a challenging computer vision task. It is traditionally handled by a two-step approach, combining line segmentation followed by text line recognition. For the first time, we propose an end-to-end segmentation-free architecture for the task of handwritten document recognition: the Document Attention Network. In addition to text recognition, the model is trained to label text parts using begin and end tags in an XML-like fashion. This model is made up of an FCN encoder for feature extraction and a stack of transformer decoder layers for a recurrent token-by-token prediction process. It takes whole text documents as input and sequentially outputs characters, as well as logical layout tokens. Contrary to the existing segmentation-based approaches, the model is trained without using any segmentation label. We achieve competitive results on the READ 2016 dataset at page level, as well as double-page level with a CER of 3.43% and 3.70%, respectively. We also provide results for the RIMES 2009 dataset at page level, reaching 4.54% of CER. We provide all source code and pre-trained model weights at https://github.com/FactoDeepLearning/DAN.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"handwritten document recognition",
+				"segmentation-free recognition",
+				"transformer decoder",
+				"text line recognition"
+			],
+			"keywords_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-11-27",
 			"checked": false,
 			"open_access": true
 		},
@@ -19028,6 +19096,35 @@
 			"open_access": false
 		},
 		{
+			"key": "Fis1997a",
+			"type": "inproceedings",
+			"title": "A post-processing system to yield reduced word error rates: Recognizer Output Voting Error Reduction (ROVER)",
+			"authors": [
+				"Fiscus, J. G."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1997,
+			"booktitle": "1997 IEEE Workshop on Automatic Speech Recognition and Understanding Proceedings",
+			"publisher": "IEEE",
+			"pages": "347-354",
+			"doi": "10.1109/ASRU.1997.659110",
+			"openalex": "W1904457459",
+			"abstract": "Describes a system developed at NIST to produce a composite automatic speech recognition (ASR) system output when the outputs of multiple ASR systems are available, and for which, in many cases, the composite ASR output has a lower error rate than any of the individual systems. The system implements a \"voting\" or rescoring process to reconcile differences in ASR system outputs. We refer to this system as the NIST Recognizer Output Voting Error Reduction (ROVER) system. As additional knowledge sources are added to an ASR system (e.g. acoustic and language models), error rates are typically decreased. This paper describes a post-recognition process which models the output generated by multiple ASR systems as independent knowledge sources that can be combined and used to generate an output with reduced error rate. To accomplish this, the outputs of multiple of ASR systems are combined into a single, minimal-cost word transition network (WTN) via iterative applications of dynamic programming (DP) alignments. The resulting network is searched by an automatic rescoring or \"voting\" process that selects the output sequence with the lowest score.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"speech recognition",
+				"post-processing",
+				"word error rate reduction",
+				"dynamic programming alignment"
+			],
+			"keywords_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-11-27",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "FL2002a",
 			"type": "article",
 			"title": "Nonlinear Programming without a Penalty Function",
@@ -21692,6 +21789,47 @@
 			"open_access": true
 		},
 		{
+			"key": "GLFBB...2009a",
+			"type": "article",
+			"title": "A Novel Connectionist System for Unconstrained Handwriting Recognition",
+			"authors": [
+				"Graves, Alex",
+				"Liwicki, Marcus",
+				"Fernández, Santiago",
+				"Bertolami, Roman",
+				"Bunke, Horst",
+				"Schmidhuber, Jürgen"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2009,
+			"journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+			"volume": "31",
+			"number": "5",
+			"pages": "855-868",
+			"publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+			"doi": "10.1109/TPAMI.2008.137",
+			"openalex": "W2122585011",
+			"abstract": "Recognizing lines of unconstrained handwritten text is a challenging task. The difficulty of segmenting cursive or overlapping characters, combined with the need to exploit surrounding context, has led to low recognition rates for even the best current recognizers. Most recent progress in the field has been made either through improved preprocessing or through advances in language modeling. Relatively little work has been done on the basic recognition algorithms. Indeed, most systems rely on the same hidden Markov models that have been used for decades in speech and handwriting recognition, despite their well-known shortcomings. This paper proposes an alternative approach based on a novel type of recurrent neural network, specifically designed for sequence labeling tasks where the data is hard to segment and contains long-range bidirectional interdependencies. In experiments on two large unconstrained handwriting databases, our approach achieves word recognition accuracies of 79.7 percent on online data and 74.1 percent on offline data, significantly outperforming a state-of-the-art HMM-based system. In addition, we demonstrate the network's robustness to lexicon size, measure the individual influence of its hidden layers, and analyze its use of context. Last, we provide an in-depth discussion of the differences between the network and HMMs, suggesting reasons for the network's superior performance.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"connectionist models",
+				"recurrent neural networks",
+				"sequence labeling",
+				"cursive script",
+				"character segmentation",
+				"hidden Markov models",
+				"online handwriting",
+				"offline handwriting",
+				"context modeling"
+			],
+			"keywords_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-11-27",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "GLLBT...2026a",
 			"type": "misc",
 			"title": "From Registry to Repository: How AI Agent Skills Are Written, Adapted, and Maintained",
@@ -21719,6 +21857,45 @@
 			"source": "manual",
 			"retrieved": "2026-10-31",
 			"checked": true
+		},
+		{
+			"key": "GLSML2019a",
+			"type": "article",
+			"title": "A two-stage method for text line detection in historical documents",
+			"authors": [
+				"Grüning, Tobias",
+				"Leifert, Gundram",
+				"Strauß, Tobias",
+				"Michael, Johannes",
+				"Labahn, Roger"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2019,
+			"journal": "International Journal on Document Analysis and Recognition (IJDAR)",
+			"volume": "22",
+			"number": "3",
+			"pages": "285-302",
+			"publisher": "Springer Science and Business Media LLC",
+			"doi": "10.1007/s10032-019-00332-1",
+			"openalex": "W2787480186",
+			"oa_url": "https://arxiv.org/pdf/1802.03345",
+			"abstract": "This work presents a two-stage text line detection method for historical documents. Each detected text line is represented by its baseline. In a first stage, a deep neural network called ARU-Net labels pixels to belong to one of the three classes: baseline, separator and other. The separator class marks beginning and end of each text line. The ARU-Net is trainable from scratch with manageably few manually annotated example images (<50). This is achieved by utilizing data augmentation strategies. The network predictions are used as input for the second stage which performs a bottom-up clustering to build baselines. The developed method is capable of handling complex layouts as well as curved and arbitrarily oriented text lines. It substantially outperforms current state-of-the-art approaches. For example, for the complex track of the cBAD: ICDAR2017 Competition on Baseline Detection the F value is increased from 0.859 to 0.922. The framework to train and run the ARU-Net is open source.",
+			"abstract_source": "semanticscholar",
+			"keywords": [
+				"text line detection",
+				"historical documents",
+				"baseline detection",
+				"two-stage detection",
+				"bottom-up clustering",
+				"document layout analysis",
+				"data augmentation"
+			],
+			"keywords_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-11-27",
+			"checked": false,
+			"open_access": true
 		},
 		{
 			"key": "GMBAJ...2020a",
@@ -30693,6 +30870,45 @@
 			"open_access": true
 		},
 		{
+			"key": "KCHM2017a",
+			"type": "inproceedings",
+			"title": "Transkribus - A Service Platform for Transcription, Recognition and Retrieval of Historical Documents",
+			"authors": [
+				"Kahle, Philip",
+				"Colutto, Sebastian",
+				"Hackl, Günter",
+				"Mühlberger, Günter"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2017,
+			"booktitle": "2017 14th IAPR International Conference on Document Analysis and Recognition (ICDAR)",
+			"publisher": "IEEE",
+			"pages": "19-24",
+			"doi": "10.1109/ICDAR.2017.307",
+			"openalex": "W2787677190",
+			"abstract": "Transkribus is a comprehensive platform for the computer-aided transcription, recognition and retrieval of digitized historical documents. The main user interface is provided via an open-source desktop application that incorporates means to segment document images, to add a transcription and to tag entities within. The desktop application is able to connect to the platform's backend, which implements a document management system as well as several tools for document image analysis, such as layout analysis or automatic/handwritten text recognition (ATR/HTR). Access to documents, uploaded to the platform, may be granted to other users in order to collaborate on the transcription and to share results.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"Transkribus",
+				"historical documents",
+				"digitized documents",
+				"optical character recognition",
+				"handwriting recognition",
+				"document image segmentation",
+				"layout analysis",
+				"entity tagging",
+				"document management systems",
+				"collaborative transcription",
+				"document retrieval"
+			],
+			"keywords_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-11-27",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "KCHN2018a",
 			"type": "inproceedings",
 			"title": "Juniper: An Open-Source Nonlinear Branch-and-Bound Solver in Julia",
@@ -31105,6 +31321,38 @@
 			],
 			"keywords_source": "openalex",
 			"source": "datacite",
+			"retrieved": "2026-11-27",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "Kie2020a",
+			"type": "inproceedings",
+			"title": "A Modular Region and Text Line Layout Analysis System",
+			"authors": [
+				"Kiessling, Benjamin"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2020,
+			"booktitle": "2020 17th International Conference on Frontiers in Handwriting Recognition (ICFHR)",
+			"publisher": "IEEE",
+			"pages": "313-318",
+			"doi": "10.1109/ICFHR2020.2020.00064",
+			"openalex": "W3108950225",
+			"oa_url": "https://hal.science/hal-04442992",
+			"abstract": "High quality document layout analysis is fundamental to the accurate processing of handwritten textual material, on both the level of individual lines and higher order zones demarking textual and non-textual content. We present an artificial neural network based approach to prediction of either that is implemented as part of a libre optical character recognition package and highly reconfigurable for a variety of tasks. Experiments on different openly available datasets show competitive results to state-of-the-art methods.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"document layout analysis",
+				"text line detection",
+				"region detection",
+				"handwritten text",
+				"optical character recognition",
+				"artificial neural networks"
+			],
+			"keywords_source": "openalex",
+			"source": "crossref",
 			"retrieved": "2026-11-27",
 			"checked": false,
 			"open_access": true
@@ -32512,6 +32760,43 @@
 			],
 			"keywords_source": "openalex",
 			"retrieved": "2026-11-18",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "KTSS2019a",
+			"type": "inproceedings",
+			"title": "eScriptorium: An Open Source Platform for Historical Document Analysis",
+			"authors": [
+				"Kiessling, Benjamin",
+				"Tissot, Robin",
+				"Stokes, Peter",
+				"Stökl Ben Ezra, Daniel"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2019,
+			"booktitle": "2019 International Conference on Document Analysis and Recognition Workshops (ICDARW)",
+			"publisher": "IEEE",
+			"pages": "19",
+			"doi": "10.1109/ICDARW.2019.10032",
+			"openalex": "W2984055017",
+			"oa_url": "https://hal.science/hal-04937198/document",
+			"abstract": "We describe the new open source document analysis and annotation platform eScriptorium. It allows to upload document collections, transcribe and segment them manually or automatically with the help of the kraken OCR engine.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"eScriptorium",
+				"historical document analysis",
+				"document annotation",
+				"open source software",
+				"optical character recognition",
+				"document transcription",
+				"text segmentation",
+				"document collections"
+			],
+			"keywords_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-11-27",
 			"checked": false,
 			"open_access": true
 		},
@@ -34820,6 +35105,50 @@
 			"keywords_source": "arxiv",
 			"legacy_key": "lundberg2017",
 			"source": "manual",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "LLCCL...2023a",
+			"type": "inproceedings",
+			"title": "TrOCR: Transformer-Based Optical Character Recognition with Pre-trained Models",
+			"authors": [
+				"Li, Minghao",
+				"Lv, Tengchao",
+				"Chen, Jingye",
+				"Cui, Lei",
+				"Lu, Yijuan",
+				"Florencio, Dinei",
+				"Zhang, Cha",
+				"Li, Zhoujun",
+				"Wei, Furu"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2023,
+			"booktitle": "Proceedings of the AAAI Conference on Artificial Intelligence",
+			"volume": "37",
+			"number": "11",
+			"pages": "13094-13102",
+			"publisher": "Association for the Advancement of Artificial Intelligence (AAAI)",
+			"doi": "10.1609/aaai.v37i11.26538",
+			"openalex": "W4382202677",
+			"oa_url": "https://ojs.aaai.org/index.php/AAAI/article/download/26538/26310",
+			"abstract": "Text recognition is a long-standing research problem for document digitalization. Existing approaches are usually built based on CNN for image understanding and RNN for char-level text generation. In addition, another language model is usually needed to improve the overall accuracy as a post-processing step. In this paper, we propose an end-to-end text recognition approach with pre-trained image Transformer and text Transformer models, namely TrOCR, which leverages the Transformer architecture for both image understanding and wordpiece-level text generation. The TrOCR model is simple but effective, and can be pre-trained with large-scale synthetic data and fine-tuned with human-labeled datasets. Experiments show that the TrOCR model outperforms the current state-of-the-art models on the printed, handwritten and scene text recognition tasks. The TrOCR models and code are publicly available at https://aka.ms/trocr.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"optical character recognition",
+				"transformer models",
+				"pre-trained models",
+				"synthetic training data",
+				"handwriting recognition",
+				"scene text recognition",
+				"document digitization",
+				"image understanding"
+			],
+			"keywords_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-11-27",
 			"checked": false,
 			"open_access": true
 		},
@@ -44450,6 +44779,40 @@
 			"open_access": true
 		},
 		{
+			"key": "PA2010a",
+			"type": "inproceedings",
+			"title": "The PAGE (Page Analysis and Ground-Truth Elements) Format Framework",
+			"authors": [
+				"Pletschacher, Stefan",
+				"Antonacopoulos, Apostolos"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2010,
+			"booktitle": "2010 20th International Conference on Pattern Recognition",
+			"publisher": "IEEE",
+			"pages": "257-260",
+			"doi": "10.1109/ICPR.2010.72",
+			"openalex": "W2149128132",
+			"oa_url": "http://usir.salford.ac.uk/id/eprint/17827/1/PAGE.pdf",
+			"abstract": "There is a plethora of established and proposed document representation formats but none that can adequately support individual stages within an entire sequence of document image analysis methods (from document image enhancement to layout analysis to OCR) and their evaluation. This paper describes PAGE, a new XML-based page image representation framework that records information on image characteristics (image borders, geometric distortions and corresponding corrections, binarisation etc.) in addition to layout structure and page content. The suitability of the framework to the evaluation of entire workflows as well as individual stages has been extensively validated by using it in high-profile applications such as in public contemporary and historical ground-truthed datasets and in the ICDAR Page Segmentation competition series.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"layout analysis",
+				"optical character recognition",
+				"document image enhancement",
+				"geometric distortion correction",
+				"page segmentation",
+				"ground truth dataset",
+				"workflow evaluation"
+			],
+			"keywords_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-11-27",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "PB1995a",
 			"type": "article",
 			"title": "Approximations to the Log-Likelihood Function in the Nonlinear Mixed-Effects Model",
@@ -45731,6 +46094,38 @@
 			"retrieved": "2026-11-02",
 			"checked": true,
 			"open_access": true
+		},
+		{
+			"key": "Pui2017a",
+			"type": "inproceedings",
+			"title": "Are Multidimensional Recurrent Layers Really Necessary for Handwritten Text Recognition?",
+			"authors": [
+				"Puigcerver, Joan"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2017,
+			"booktitle": "2017 14th IAPR International Conference on Document Analysis and Recognition (ICDAR)",
+			"publisher": "IEEE",
+			"pages": "67-72",
+			"doi": "10.1109/ICDAR.2017.20",
+			"openalex": "W2786974559",
+			"abstract": "Current state-of-the-art approaches to offline Handwritten Text Recognition extensively rely on Multidimensional Long Short-Term Memory networks. However, these architectures come with quite an expensive computational cost, and we observe that they extract features visually similar to those of convolutional layers, which are computationally cheaper. This suggests that the two-dimensional long-term dependencies, which are potentially modeled by multidimensional recurrent layers, may not be essential to achieve a good recognition accuracy, at least in the lower layers of the architecture. In this work, an alternative model is explored that relies only on convolutional and one-dimensional recurrent layers that achieves better or equivalent results than those of the current state-of-the-art architecture, and runs significantly faster. In addition, we observe that using random distortions during training as synthetic data augmentation dramatically improves the accuracy of our model. Thus, are multidimensional recurrent layers really necessary for Handwritten Text Recognition? Probably not.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"handwriting recognition",
+				"offline handwriting",
+				"long short-term memory networks",
+				"convolutional layers",
+				"computational efficiency",
+				"synthetic data augmentation",
+				"long-range dependencies"
+			],
+			"keywords_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-11-27",
+			"checked": false,
+			"open_access": false
 		},
 		{
 			"key": "PV2001a",
@@ -49033,6 +49428,39 @@
 			"source": "datacite",
 			"retrieved": "2026-11-02",
 			"checked": true,
+			"open_access": true
+		},
+		{
+			"key": "RSWP2018a",
+			"type": "inproceedings",
+			"title": "Improving OCR Accuracy on Early Printed Books by Utilizing Cross Fold Training and Voting",
+			"authors": [
+				"Reul, Christian",
+				"Springmann, Uwe",
+				"Wick, Christoph",
+				"Puppe, Frank"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2018,
+			"booktitle": "2018 13th IAPR International Workshop on Document Analysis Systems (DAS)",
+			"publisher": "IEEE",
+			"pages": "423-428",
+			"doi": "10.1109/DAS.2018.30",
+			"openalex": "W2768817781",
+			"oa_url": "https://arxiv.org/pdf/1711.09670",
+			"abstract": "In this paper we introduce a method that significantly reduces the character error rates for OCR text obtained from OCRopus models trained on early printed books. The method uses a combination of cross fold training and confidence based voting. After allocating the available ground truth in different subsets several training processes are performed, each resulting in a specific OCR model. The OCR text generated by these models then gets voted to determine the final output by taking the recognized characters, their alternatives, and the confidence values assigned to each character into consideration. Experiments on seven early printed books show that the proposed method outperforms the standard approach considerably by reducing the amount of errors by up to 50% and more.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"optical character recognition",
+				"early printed books",
+				"historical text digitization",
+				"character error rate"
+			],
+			"keywords_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-11-27",
+			"checked": false,
 			"open_access": true
 		},
 		{
@@ -63357,6 +63785,18 @@
 			"date": "2026-10-23"
 		},
 		{
+			"key": "ASK2018a",
+			"count": 142,
+			"source": "crossref",
+			"date": "2026-11-27"
+		},
+		{
+			"key": "ASK2018a",
+			"count": 271,
+			"source": "openalex",
+			"date": "2026-11-27"
+		},
+		{
 			"key": "AT2002a",
 			"count": 382,
 			"source": "crossref",
@@ -65035,6 +65475,18 @@
 			"count": 5332,
 			"source": "openalex",
 			"date": "2026-11-18"
+		},
+		{
+			"key": "CCP2023a",
+			"count": 124,
+			"source": "crossref",
+			"date": "2026-11-27"
+		},
+		{
+			"key": "CCP2023a",
+			"count": 200,
+			"source": "openalex",
+			"date": "2026-11-27"
 		},
 		{
 			"key": "CCSSB...2021a",
@@ -66945,6 +67397,18 @@
 			"date": "2026-11-17"
 		},
 		{
+			"key": "Fis1997a",
+			"count": 444,
+			"source": "crossref",
+			"date": "2026-11-27"
+		},
+		{
+			"key": "Fis1997a",
+			"count": 1068,
+			"source": "openalex",
+			"date": "2026-11-27"
+		},
+		{
 			"key": "FL2002a",
 			"count": 652,
 			"source": "crossref",
@@ -67597,6 +68061,30 @@
 			"count": 714,
 			"source": "openalex",
 			"date": "2026-11-18"
+		},
+		{
+			"key": "GLFBB...2009a",
+			"count": 1623,
+			"source": "crossref",
+			"date": "2026-11-27"
+		},
+		{
+			"key": "GLFBB...2009a",
+			"count": 2364,
+			"source": "openalex",
+			"date": "2026-11-27"
+		},
+		{
+			"key": "GLSML2019a",
+			"count": 122,
+			"source": "crossref",
+			"date": "2026-11-27"
+		},
+		{
+			"key": "GLSML2019a",
+			"count": 193,
+			"source": "openalex",
+			"date": "2026-11-27"
 		},
 		{
 			"key": "GMBAJ...2020a",
@@ -69753,6 +70241,18 @@
 			"date": "2026-10-23"
 		},
 		{
+			"key": "KCHM2017a",
+			"count": 109,
+			"source": "crossref",
+			"date": "2026-11-27"
+		},
+		{
+			"key": "KCHM2017a",
+			"count": 341,
+			"source": "openalex",
+			"date": "2026-11-27"
+		},
+		{
 			"key": "KCHN2018a",
 			"count": 64,
 			"source": "crossref",
@@ -69839,6 +70339,18 @@
 		{
 			"key": "Kie2019a",
 			"count": 133,
+			"source": "openalex",
+			"date": "2026-11-27"
+		},
+		{
+			"key": "Kie2020a",
+			"count": 13,
+			"source": "crossref",
+			"date": "2026-11-27"
+		},
+		{
+			"key": "Kie2020a",
+			"count": 34,
 			"source": "openalex",
 			"date": "2026-11-27"
 		},
@@ -70243,6 +70755,18 @@
 			"count": 380,
 			"source": "openalex",
 			"date": "2026-10-23"
+		},
+		{
+			"key": "KTSS2019a",
+			"count": 78,
+			"source": "crossref",
+			"date": "2026-11-27"
+		},
+		{
+			"key": "KTSS2019a",
+			"count": 230,
+			"source": "openalex",
+			"date": "2026-11-27"
 		},
 		{
 			"key": "KUMH2017a",
@@ -70843,6 +71367,18 @@
 			"count": 314,
 			"source": "openalex",
 			"date": "2026-11-02"
+		},
+		{
+			"key": "LLCCL...2023a",
+			"count": 550,
+			"source": "crossref",
+			"date": "2026-11-27"
+		},
+		{
+			"key": "LLCCL...2023a",
+			"count": 1273,
+			"source": "openalex",
+			"date": "2026-11-27"
 		},
 		{
 			"key": "LLCZG2018a",
@@ -72729,6 +73265,18 @@
 			"date": "2026-11-18"
 		},
 		{
+			"key": "PA2010a",
+			"count": 129,
+			"source": "crossref",
+			"date": "2026-11-27"
+		},
+		{
+			"key": "PA2010a",
+			"count": 188,
+			"source": "openalex",
+			"date": "2026-11-27"
+		},
+		{
 			"key": "PB1995a",
 			"count": 1266,
 			"source": "crossref",
@@ -73015,6 +73563,18 @@
 			"count": 244,
 			"source": "openalex",
 			"date": "2026-11-02"
+		},
+		{
+			"key": "Pui2017a",
+			"count": 287,
+			"source": "crossref",
+			"date": "2026-11-27"
+		},
+		{
+			"key": "Pui2017a",
+			"count": 450,
+			"source": "openalex",
+			"date": "2026-11-27"
 		},
 		{
 			"key": "PV2001a",
@@ -73801,6 +74361,18 @@
 			"count": 1019,
 			"source": "openalex",
 			"date": "2026-11-02"
+		},
+		{
+			"key": "RSWP2018a",
+			"count": 16,
+			"source": "crossref",
+			"date": "2026-11-27"
+		},
+		{
+			"key": "RSWP2018a",
+			"count": 34,
+			"source": "openalex",
+			"date": "2026-11-27"
 		},
 		{
 			"key": "RSZ2017a",
