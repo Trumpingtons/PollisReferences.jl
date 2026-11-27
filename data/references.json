@@ -11254,6 +11254,38 @@
 			"open_access": false
 		},
 		{
+			"key": "CK2026a",
+			"type": "misc",
+			"title": "ICDAR 2026 Competition on Multilingual Medieval Handwriting Recognition",
+			"authors": [
+				"Clérice, Thibault",
+				"Kiessling, Benjamin"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2026,
+			"publisher": "Zenodo",
+			"doi": "10.5281/zenodo.19884972",
+			"url": "https://zenodo.org/records/19884972",
+			"note": "Test set of the competition with its transcriptions, CC BY 4.0; without them, doi:10.5281/zenodo.19134646",
+			"abstract": "The ICDAR 2026 Competition on Multilingual Medieval Handwriting Recognition (CMMHWR26) seeks to evaluate the state of the art in multilingual historical handwritten text recognition. Each of the three increasingly difficult tasks is designed to assess model generalization and robustness under conditions that reflect real-world retrodigitization workflows. Task 1: Multilingual Recognition evaluates text recognition across medieval manuscripts written in different languages. For this task, contestants will receive a dataset containing manuscripts written in eight different Romance languages (Castilian, Catalan, French, Gallician, Italian, Latin, Navarrese, and Venitian). Evaluation will be performed on a test set containing material written in the same languages and similar in style to the furnished training set. Task 2: Intra-language family generalization extends Task 1 by evaluating recognition of manuscripts written in Occitan, a closely related Romance language that is not present in the training dataset. Task 3: Cross-language family generalization evaluates accuracy on historical material linguistically dissimilar to the languages present in the training dataset. The test set consists of manuscripts with similar handwriting styles to the training set, written in a Czech, non-Romance European language.",
+			"abstract_source": "zenodo",
+			"keywords": [
+				"handwritten text recognition",
+				"medieval manuscripts",
+				"competition",
+				"multilingual",
+				"Romance languages",
+				"Occitan",
+				"Czech"
+			],
+			"keywords_source": "manual",
+			"source": "zenodo",
+			"retrieved": "2026-11-27",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "CKBCJ...2021a",
 			"type": "misc",
 			"title": "Training Verifiers to Solve Math Word Problems",
@@ -56348,6 +56380,38 @@
 			"open_access": true
 		},
 		{
+			"key": "Tor2025a",
+			"type": "misc",
+			"title": "TRIDIS: A Comprehensive Medieval and Early Modern Corpus for HTR and NER",
+			"authors": [
+				"Torres Aguilar, Sergio"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2025,
+			"publisher": "arXiv",
+			"doi": "10.48550/arXiv.2503.22714",
+			"url": "https://arxiv.org/abs/2503.22714",
+			"openalex": "W4417088761",
+			"note": "arXiv:2503.22714; the dataset is magistermilitum/Tridis on Hugging Face, MIT licence",
+			"abstract": "This paper introduces TRIDIS (Tria Digita Scribunt), an open-source corpus of medieval and early modern manuscripts. TRIDIS aggregates multiple legacy collections (all published under open licenses) and incorporates large metadata descriptions. While prior publications referenced some portions of this corpus, here we provide a unified overview with a stronger focus on its constitution. We describe (i) the narrative, chronological, and editorial background of each major sub-corpus, (ii) its semi-diplomatic transcription rules (expansion, normalization, punctuation), (iii) a strategy for challenging out-of-domain test splits driven by outlier detection in a joint embedding space, and (iv) preliminary baseline experiments using TrOCR and MiniCPM2.5 comparing random and outlier-based test partitions. Overall, TRIDIS is designed to stimulate joint robust Handwritten Text Recognition (HTR) and Named Entity Recognition (NER) research across medieval and early modern textual heritage.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"medieval manuscripts",
+				"early modern manuscripts",
+				"handwriting recognition",
+				"named entity recognition",
+				"outlier detection",
+				"TrOCR",
+				"historical text digitization"
+			],
+			"keywords_source": "openalex",
+			"source": "arxiv",
+			"retrieved": "2026-11-27",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "TP2010a",
 			"type": "article",
 			"title": "From Frequency to Meaning: Vector Space Models of Semantics",
@@ -76302,6 +76366,12 @@
 			"count": 699,
 			"source": "openalex",
 			"date": "2026-11-02"
+		},
+		{
+			"key": "Tor2025a",
+			"count": 8,
+			"source": "openalex",
+			"date": "2026-11-27"
 		},
 		{
 			"key": "TP2010a",
