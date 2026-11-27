@@ -12039,6 +12039,59 @@
 			"open_access": true
 		},
 		{
+			"key": "CPVCC...2024a",
+			"type": "incollection",
+			"title": "CATMuS Medieval: A Multilingual Large-Scale Cross-Century Dataset in Latin Script for Handwritten Text Recognition and Beyond",
+			"authors": [
+				"Clérice, Thibault",
+				"Pinche, Ariane",
+				"Vlachou-Efstathiou, Malamatenia",
+				"Chagué, Alix",
+				"Camps, Jean-Baptiste",
+				"Gille Levenson, Matthias",
+				"Brisville-Fertin, Olivier",
+				"Boschetti, Federico",
+				"Fischer, Franz",
+				"Gervers, Michael",
+				"Boutreux, Agnès",
+				"Manton, Avery",
+				"Gabay, Simon",
+				"O'Connor, Patricia",
+				"Haverals, Wouter",
+				"Kestemont, Mike",
+				"Vandyck, Caroline",
+				"Kiessling, Benjamin"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2024,
+			"booktitle": "Document Analysis and Recognition - ICDAR 2024",
+			"series": "Lecture Notes in Computer Science",
+			"publisher": "Springer Nature Switzerland",
+			"pages": "174-194",
+			"isbn": "9783031705434",
+			"doi": "10.1007/978-3-031-70543-4_11",
+			"openalex": "W4391767333",
+			"oa_url": "https://inria.hal.science/hal-04453952v1/document",
+			"abstract": "The surge in digitisation initiatives by Cultural Heritage institutions has facilitated online accessibility to numerous historical manuscripts. However, a substantial portion of these documents exists solely as images, lacking machine-readable text. Handwritten Text Recognition (HTR) has emerged as a crucial tool for converting these images into machine-readable formats, enabling researchers and scholars to analyse vast collections efficiently. Despite significant technological progress, establishing consistent ground truth across projects for HTR tasks, particularly for complex and heterogeneous historical sources like medieval manuscripts in Latin scripts (8th-15th century CE), remains nonetheless challenging. We introduce the Consistent Approaches to Transcribing Manuscripts (CATMuS) dataset for medieval manuscripts, which offers (1) a uniform framework for annotation practices for medieval manuscripts, a benchmarking environment (2) for evaluating automatic text recognition models across multiple dimensions thanks to rich metadata (century of production, language, genre, script, etc.), (3) for other tasks (such as script classification or dating approaches), (4) and finally for exploratory work pertaining to computer vision and digital paleography around line-based tasks, such as generative approaches. Developed through collaboration among various institutions and projects, CATMuS provides an inter-compatible dataset spanning more than 200 manuscripts and incunabula in 10 different languages, comprising over 160,000 lines of text and 5 million characters spanning from the 8th century to the 16th. The dataset's consistency in transcription approaches aims to mitigate challenges arising from the diversity in standards for medieval manuscript transcriptions, providing a comprehensive benchmark for evaluating HTR models on historical sources.",
+			"abstract_source": "hal",
+			"keywords": [
+				"handwriting recognition",
+				"medieval manuscripts",
+				"Latin letters",
+				"historical manuscripts",
+				"incunabula",
+				"script classification",
+				"manuscript dating",
+				"cultural heritage digitization"
+			],
+			"keywords_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-11-27",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "CR1982a",
 			"type": "article",
 			"title": "A Comparison between Maximum Likelihood and Generalized Least Squares in a Heteroscedastic Linear Model",
@@ -20987,6 +21040,40 @@
 			"source": "crossref",
 			"retrieved": "2026-11-02",
 			"checked": true,
+			"open_access": false
+		},
+		{
+			"key": "GFGS2006a",
+			"type": "inproceedings",
+			"title": "Connectionist Temporal Classification: Labelling Unsegmented Sequence Data with Recurrent Neural Networks",
+			"authors": [
+				"Graves, Alex",
+				"Fernández, Santiago",
+				"Gomez, Faustino",
+				"Schmidhuber, Jürgen"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2006,
+			"booktitle": "Proceedings of the 23rd International Conference on Machine Learning",
+			"publisher": "ACM Press",
+			"pages": "369-376",
+			"doi": "10.1145/1143844.1143891",
+			"openalex": "W2127141656",
+			"abstract": "Many real-world sequence learning tasks require the prediction of sequences of labels from noisy, unsegmented input data. In speech recognition, for example, an acoustic signal is transcribed into words or sub-word units. Recurrent neural networks (RNNs) are powerful sequence learners that would seem well suited to such tasks. However, because they require pre-segmented training data, and post-processing to transform their outputs into label sequences, their applicability has so far been limited. This paper presents a novel method for training RNNs to label unsegmented sequences directly, thereby solving both problems. An experiment on the TIMIT speech corpus demonstrates its advantages over both a baseline HMM and a hybrid HMM-RNN.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"connectionist temporal classification",
+				"recurrent neural networks",
+				"sequence labeling",
+				"speech recognition",
+				"TIMIT corpus",
+				"hidden Markov models"
+			],
+			"keywords_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-11-27",
+			"checked": false,
 			"open_access": false
 		},
 		{
@@ -30989,6 +31076,73 @@
 			"source": "manual",
 			"retrieved": "2026-10-31",
 			"checked": true,
+			"open_access": true
+		},
+		{
+			"key": "Kie2019a",
+			"type": "inproceedings",
+			"title": "Kraken - a Universal Text Recognizer for the Humanities",
+			"authors": [
+				"Kiessling, Benjamin"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2019,
+			"booktitle": "Digital Humanities 2019 (DH2019)",
+			"address": "Utrecht",
+			"publisher": "DataverseNL",
+			"doi": "10.34894/z9g2ex",
+			"url": "https://hal.science/hal-04936936",
+			"openalex": "W4416180778",
+			"note": "Abstract of paper 0673 presented at the Digital Humanities Conference 2019",
+			"keywords": [
+				"Kraken",
+				"text recognition",
+				"optical character recognition",
+				"historical documents",
+				"document image analysis",
+				"digital humanities tools"
+			],
+			"keywords_source": "openalex",
+			"source": "datacite",
+			"retrieved": "2026-11-27",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "Kie2025a",
+			"type": "incollection",
+			"title": "Version 5 of the Kraken ATR Engine for the Humanities",
+			"authors": [
+				"Kiessling, Benjamin"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2025,
+			"booktitle": "Document Analysis and Recognition – ICDAR 2025",
+			"series": "Lecture Notes in Computer Science",
+			"publisher": "Springer Nature Switzerland",
+			"pages": "443-458",
+			"isbn": "9783032046246",
+			"doi": "10.1007/978-3-032-04624-6_26",
+			"openalex": "W4414254236",
+			"oa_url": "https://inria.hal.science/hal-05144723v1/file/021.pdf",
+			"abstract": "Automatic text recognition for contemporary and historical printed or handwritten works has become a crucial tool in the inventory of many humanities scholars employing digital methods, but few retrodigitization software packages are adapted to this environment with its unparalleled diversity, domain-specific conventions, and low-resource settings. We examine how the design principles behind kraken, a freely-licensed ATR engine optimized for use on historical and non-Latin script documents, pertain to specific use cases encountered in the humanities and allow it to be easily adapted to process even highly non-conventional material. In addition, we shine a light on the significant functional additions, performance enhancements, and quality of life improvements added in its recent version 5 stable releases. Among these are advanced reading order support including trainable reading order, unsupervised recognition pretraining, and a new public model repository with enhanced metadata. The latest release of the software can be found at https://kraken.re.",
+			"abstract_source": "hal",
+			"keywords": [
+				"automatic text recognition",
+				"retro-digitization",
+				"historical documents",
+				"handwritten documents",
+				"non-Latin scripts",
+				"reading order",
+				"unsupervised pre-training",
+				"model repository"
+			],
+			"keywords_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-11-27",
+			"checked": false,
 			"open_access": true
 		},
 		{
@@ -44490,6 +44644,51 @@
 			"source": "crossref",
 			"retrieved": "2026-11-02",
 			"checked": true,
+			"open_access": true
+		},
+		{
+			"key": "PCVCC...2026a",
+			"type": "misc",
+			"title": "CATMuS Medieval 1.6.2",
+			"authors": [
+				"Pinche, Ariane",
+				"Clérice, Thibault",
+				"Vlachou-Efstathiou, Malamatenia",
+				"Chagué, Alix",
+				"Camps, Jean-Baptiste",
+				"Gille Levenson, Matthias",
+				"Brisville-Fertin, Olivier",
+				"Boschetti, Federico",
+				"Fischer, Franz",
+				"Gervers, Michael",
+				"Boutreux, Agnès",
+				"Manton, Avery",
+				"Gabay, Simon",
+				"Ferrante, Genaro"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2026,
+			"publisher": "Zenodo",
+			"doi": "10.5281/zenodo.21488839",
+			"url": "https://zenodo.org/records/21488839",
+			"note": "Kraken recognition model, CC BY 4.0",
+			"abstract": "CATMuS (Consistent Approach to Transcribing ManuScript) Medieval is a Kraken HTR model trained on four different languages (in descending order of importance in the dataset: Old and Middle French, Latin, Spanish (and other languages of Spain), Italian) on strictly graphematic transcriptions. No abbreviations are resolved. This model is the result of the collaboration from researchers from CREMMA, GalliCorpora, HTRomance and DEEDS projects. It follows the CREMMA Guidelines (Supplemented by the CREMMA Medii Aevi) and will be consolidated under the CATMuS Medieval Guidelines in an upcoming paper. The model is trained with NFD Unicode normalization: each diacritic (including superscripts) are transcribed as their own characters, separately from the \"main\" character.",
+			"abstract_source": "zenodo",
+			"keywords": [
+				"handwritten text recognition",
+				"Kraken",
+				"medieval manuscripts",
+				"Old French",
+				"Middle French",
+				"Latin",
+				"Spanish",
+				"Italian"
+			],
+			"keywords_source": "manual",
+			"source": "zenodo",
+			"retrieved": "2026-11-27",
+			"checked": false,
 			"open_access": true
 		},
 		{
@@ -65312,6 +65511,18 @@
 			"date": "2026-11-02"
 		},
 		{
+			"key": "CPVCC...2024a",
+			"count": 17,
+			"source": "crossref",
+			"date": "2026-11-27"
+		},
+		{
+			"key": "CPVCC...2024a",
+			"count": 48,
+			"source": "openalex",
+			"date": "2026-11-27"
+		},
+		{
 			"key": "CR1982a",
 			"count": 88,
 			"source": "crossref",
@@ -67230,6 +67441,18 @@
 			"count": 298,
 			"source": "openalex",
 			"date": "2026-11-02"
+		},
+		{
+			"key": "GFGS2006a",
+			"count": 4329,
+			"source": "crossref",
+			"date": "2026-11-27"
+		},
+		{
+			"key": "GFGS2006a",
+			"count": 7927,
+			"source": "openalex",
+			"date": "2026-11-27"
 		},
 		{
 			"key": "GFI2016a",
@@ -69612,6 +69835,24 @@
 			"count": 776,
 			"source": "openalex",
 			"date": "2026-11-03"
+		},
+		{
+			"key": "Kie2019a",
+			"count": 133,
+			"source": "openalex",
+			"date": "2026-11-27"
+		},
+		{
+			"key": "Kie2025a",
+			"count": 5,
+			"source": "crossref",
+			"date": "2026-11-27"
+		},
+		{
+			"key": "Kie2025a",
+			"count": 15,
+			"source": "openalex",
+			"date": "2026-11-27"
 		},
 		{
 			"key": "KJ2013a",
