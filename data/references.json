@@ -21875,6 +21875,37 @@
 			"legacy_key": "golub2013"
 		},
 		{
+			"key": "GL2025a",
+			"type": "techreport",
+			"title": "Unicode Standard Annex #9: Unicode Bidirectional Algorithm",
+			"authors": [
+				"Goregaokar, Manish",
+				"Leroy, Robin"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2025,
+			"institution": "The Unicode Consortium",
+			"report_number": "Revision 51",
+			"note": "Unicode 17.0.0, 2025-08-13",
+			"url": "https://www.unicode.org/reports/tr9/tr9-51.html",
+			"abstract": "This annex describes specifications for the positioning of characters in text containing characters flowing from right to left, such as Arabic or Hebrew. The Unicode Standard prescribes a memory representation order known as logical order. Most scripts display horizontal text from left to right, but in several scripts, such as Arabic or Hebrew, the natural ordering of horizontal text in display is from right to left; because these scripts use digits that are written from left to right, and embed words from English and other scripts that are also written from left to right, the text is bidirectional. The annex describes the algorithm used to determine the directionality for bidirectional Unicode text: it extends the implicit model employed by existing implementations and adds explicit formatting characters for special circumstances, so that in most cases no additional information is needed with the text to obtain correct display ordering.",
+			"keywords": [
+				"Unicode",
+				"bidirectional text",
+				"logical order",
+				"display order",
+				"right-to-left scripts",
+				"UAX #9"
+			],
+			"source": "manual",
+			"retrieved": "2026-12-01",
+			"checked": false,
+			"open_access": true,
+			"abstract_source": "manual",
+			"keywords_source": "manual"
+		},
+		{
 			"key": "GLCBH2015a",
 			"type": "article",
 			"title": "GWmodel: An R Package for Exploring Spatial Heterogeneity Using Geographically Weighted Models",
