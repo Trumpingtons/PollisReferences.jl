@@ -28182,6 +28182,39 @@
 			"open_access": true
 		},
 		{
+			"key": "Hau2015a",
+			"type": "techreport",
+			"title": "MUFI character recommendation v. 4.0",
+			"authors": [
+				"Haugen, Odd Einar"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2015,
+			"institution": "Medieval Unicode Font Initiative",
+			"address": "Bergen",
+			"report_number": "Version 4.0",
+			"note": "22 December 2015",
+			"url": "https://hdl.handle.net/1956/10699",
+			"abstract": "The character recommendation of the Medieval Unicode Font Initiative (MUFI) lists the characters of medieval texts in the Latin script, with their code points, names and entity names: those in the Unicode Standard, and those it does not have, which MUFI places in the Private Use Area, coordinating that use of the Private Use Area with other fonts and font projects, notably the TITUS project and Junicode. Version 4.0 is published as two PDF editions, one in alphabetical order and one in the order of the code charts; it distinguishes the entity names of ISO, where they apply, from those MUFI recommends, resolves a conflict of code points with Junicode, lists in an appendix every change from version 3.0, and is the last version of the recommendation to be published in this form.",
+			"keywords": [
+				"Medieval Unicode Font Initiative",
+				"MUFI",
+				"Unicode",
+				"Private Use Area",
+				"medieval manuscripts",
+				"Latin script",
+				"character encoding",
+				"Junicode"
+			],
+			"source": "manual",
+			"retrieved": "2026-12-01",
+			"checked": false,
+			"open_access": true,
+			"abstract_source": "manual",
+			"keywords_source": "manual"
+		},
+		{
 			"key": "Haw1971a",
 			"type": "article",
 			"title": "Spectra of Some Self-Exciting and Mutually Exciting Point Processes",
