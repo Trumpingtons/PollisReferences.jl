@@ -60556,6 +60556,39 @@
 			"open_access": false
 		},
 		{
+			"key": "Whi2026a",
+			"type": "techreport",
+			"title": "Unicode Standard Annex #15: Unicode Normalization Forms",
+			"authors": [
+				"Whistler, Ken"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2026,
+			"institution": "The Unicode Consortium",
+			"report_number": "Revision 58",
+			"note": "Unicode 18.0.0, 2026-08-12",
+			"url": "https://www.unicode.org/reports/tr15/tr15-58.html",
+			"abstract": "This annex describes normalization forms for Unicode text. When implementations keep strings in a normalized form, they can be assured that equivalent strings have a unique binary representation. This annex also provides examples, additional specifications regarding normalization of Unicode text, and information about conformance testing for Unicode normalization forms.",
+			"keywords": [
+				"Unicode",
+				"normalization forms",
+				"NFD",
+				"NFC",
+				"NFKD",
+				"NFKC",
+				"canonical equivalence",
+				"compatibility equivalence",
+				"UAX #15"
+			],
+			"source": "manual",
+			"retrieved": "2026-12-01",
+			"checked": false,
+			"open_access": true,
+			"abstract_source": "manual",
+			"keywords_source": "manual"
+		},
+		{
 			"key": "Wic2011a",
 			"type": "article",
 			"title": "Forecasting the NN5 time series with hybrid models",
