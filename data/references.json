@@ -2767,6 +2767,42 @@
 			"open_access": false
 		},
 		{
+			"key": "AZKMA...2017a",
+			"type": "article",
+			"title": "Challenges and Opportunities of Waste Management in IoT-Enabled Smart Cities: A Survey",
+			"authors": [
+				"Anagnostopoulos, Theodoros",
+				"Zaslavsky, Arkady",
+				"Kolomvatsos, Kostas",
+				"Medvedev, Alexey",
+				"Amirian, Pouria",
+				"Morley, Jeremy",
+				"Hadjieftymiades, Stathes"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2017,
+			"journal": "IEEE Transactions on Sustainable Computing",
+			"volume": "2",
+			"number": "3",
+			"pages": "275-289",
+			"doi": "10.1109/TSUSC.2017.2691049",
+			"openalex": "W2604363612",
+			"abstract": "The new era of Web and Internet of Things (IoT) paradigm is being enabled by the proliferation of various devices like RFIDs, sensors, and actuators. Smart devices (devices having significant computational capabilities, transforming them to `smart things') are embedded in the environment to monitor and collect ambient information. In a city, this leads to Smart City frameworks. Intelligent services could be offered on top of such information related to any aspect of humans' activities. A typical example of services offered in the framework of Smart Cities is IoT-enabled waste management. Waste management involves not only the collection of the waste in the field but also the transport and disposal to the appropriate locations. In this paper, we present a comprehensive and thorough survey of ICT-enabled waste management models. Specifically, we focus on the adoption of smart devices as a key enabling technology in contemporary waste management. We report on the strengths and weaknesses of various models to reveal their characteristics. This survey sets up the basis for delivering new models in the domain as it reveals the needs for defining novel frameworks for waste management.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"waste management",
+				"Internet of Things",
+				"smart cities",
+				"waste collection"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "BA1999a",
 			"type": "article",
 			"title": "Emergence of Scaling in Random Networks",
@@ -3901,6 +3937,38 @@
 			"retrieved": "2026-11-13",
 			"checked": false,
 			"open_access": true
+		},
+		{
+			"key": "BDV2014a",
+			"type": "article",
+			"title": "Municipal Solid Waste Collection and Management Problems: A Literature Review",
+			"authors": [
+				"Beliën, Jeroen",
+				"De Boeck, Liesje",
+				"Van Ackere, Jonas"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2014,
+			"journal": "Transportation Science",
+			"volume": "48",
+			"number": "1",
+			"pages": "78-102",
+			"doi": "10.1287/trsc.1120.0448",
+			"openalex": "W2113792279",
+			"abstract": "This paper presents a review of the available literature on solid waste management problems, with a particular focus on vehicle routing problems. The available papers are classified into different categories with the purpose of providing the reader with a guide that facilitates his or her search for papers in his or her field of interest. For each category, a table is presented that gives a summary of how each paper scores from that perspective. Additional explanation is presented about the characteristics of each category using some key references. Finally, this paper discovers unexplored areas of research and identifies trends in the literature.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"waste collection",
+				"vehicle routing",
+				"municipal solid waste",
+				"literature review"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
 		},
 		{
 			"key": "BEF1984a",
@@ -18278,6 +18346,93 @@
 			"open_access": true
 		},
 		{
+			"key": "EPCEU2018a",
+			"type": "misc",
+			"title": "Directive (EU) 2018/851 of the European Parliament and of the Council of 30 May 2018 amending Directive 2008/98/EC on waste",
+			"authors": [
+				"European Parliament",
+				"Council of the European Union"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2018,
+			"journal": "Official Journal of the European Union",
+			"volume": "L 150",
+			"pages": "109-140",
+			"url": "https://eur-lex.europa.eu/eli/dir/2018/851/oj",
+			"abstract": "The amendment of the European Union's waste framework directive of 2018: the waste hierarchy and measures to prevent waste, extended producer responsibility, the separate collection of waste, and targets for the preparing for re-use and the recycling of municipal waste of at least 55% by weight by 2025, 60% by 2030 and 65% by 2035, with rules for calculating them.",
+			"abstract_source": "manual",
+			"keywords": [
+				"waste framework directive",
+				"municipal waste",
+				"recycling targets",
+				"European Union"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "EPCEU2018b",
+			"type": "misc",
+			"title": "Directive (EU) 2018/852 of the European Parliament and of the Council of 30 May 2018 amending Directive 94/62/EC on packaging and packaging waste",
+			"authors": [
+				"European Parliament",
+				"Council of the European Union"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2018,
+			"journal": "Official Journal of the European Union",
+			"volume": "L 150",
+			"pages": "141-154",
+			"url": "https://eur-lex.europa.eu/eli/dir/2018/852/oj",
+			"abstract": "The amendment of the European Union's directive on packaging and packaging waste of 2018: targets for the recycling of packaging waste by 2025 and by 2030, for all packaging and for plastic, wood, ferrous metals, aluminium, glass and paper and cardboard, with rules for calculating them, extended producer responsibility for packaging, and measures to prevent packaging waste.",
+			"abstract_source": "manual",
+			"keywords": [
+				"packaging waste",
+				"recycling targets",
+				"extended producer responsibility",
+				"European Union"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "EPCEU2018c",
+			"type": "misc",
+			"title": "Directive (EU) 2018/850 of the European Parliament and of the Council of 30 May 2018 amending Directive 1999/31/EC on the landfill of waste",
+			"authors": [
+				"European Parliament",
+				"Council of the European Union"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2018,
+			"journal": "Official Journal of the European Union",
+			"volume": "L 150",
+			"pages": "100-108",
+			"url": "https://eur-lex.europa.eu/eli/dir/2018/850/oj",
+			"abstract": "The amendment of the European Union's landfill directive of 2018: the restriction of the landfill of waste suitable for recycling or other recovery, and the reduction of the municipal waste landfilled to 10% or less of the municipal waste generated, by weight, by 2035, with rules for calculating it.",
+			"abstract_source": "manual",
+			"keywords": [
+				"landfill",
+				"municipal waste",
+				"landfill target",
+				"European Union"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "EPCEU2020a",
 			"type": "misc",
 			"title": "Directive (EU) 2020/2184 of the European Parliament and of the Council of 16 December 2020 on the quality of water intended for human consumption (recast)",
@@ -18721,6 +18876,109 @@
 			"retrieved": "2026-10-23",
 			"checked": false,
 			"open_access": false
+		},
+		{
+			"key": "Eur2026d",
+			"type": "misc",
+			"title": "Municipal waste by waste management operations (env_wasmun)",
+			"authors": [
+				"Eurostat"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://ec.europa.eu/eurostat/databrowser/view/env_wasmun/default/table",
+			"abstract": "Eurostat's table of the municipal waste generated and treated in the countries of Europe each year, in thousands of tonnes and in kilograms per inhabitant, by waste management operation: treatment, landfill and other disposal, incineration with and without energy recovery, material recycling, composting and digestion, and preparing for re-use.",
+			"abstract_source": "manual",
+			"keywords": [
+				"municipal waste",
+				"waste treatment",
+				"recycling",
+				"landfill",
+				"Europe"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "Eur2026e",
+			"type": "misc",
+			"title": "Recycling rate of municipal waste (cei_wm011)",
+			"authors": [
+				"Eurostat"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://ec.europa.eu/eurostat/databrowser/view/cei_wm011/default/table",
+			"abstract": "Eurostat's indicator of the circular economy monitoring framework: the share of the municipal waste generated in a country each year that is recycled, by material recycling, composting and anaerobic digestion, in per cent.",
+			"abstract_source": "manual",
+			"keywords": [
+				"municipal waste",
+				"recycling rate",
+				"circular economy",
+				"indicator",
+				"Europe"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "Eur2026f",
+			"type": "misc",
+			"title": "Packaging waste by waste management operations (env_waspac)",
+			"authors": [
+				"Eurostat"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://ec.europa.eu/eurostat/databrowser/view/env_waspac/default/table",
+			"abstract": "Eurostat's table of the packaging waste generated, recovered and recycled in the countries of Europe each year, by material (paper and cardboard, plastic, wood, metals, aluminium, ferrous metals, glass and other), in tonnes and kilograms per inhabitant, with the recovery and recycling rates, among them the recycling rates by the calculation rules of the targets for 2025 and onwards.",
+			"abstract_source": "manual",
+			"keywords": [
+				"packaging waste",
+				"recycling rate",
+				"packaging materials",
+				"Europe"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "Eur2026g",
+			"type": "misc",
+			"title": "Circular material use rate (env_ac_cur)",
+			"authors": [
+				"Eurostat"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://ec.europa.eu/eurostat/databrowser/view/env_ac_cur/default/table",
+			"abstract": "Eurostat's indicator of the share of the material resources used in a country that comes from recycled waste materials, the circular material use rate: the circular use of materials as a percentage of the overall material use, each year, in per cent.",
+			"abstract_source": "manual",
+			"keywords": [
+				"circular material use rate",
+				"circular economy",
+				"material flows",
+				"recycling",
+				"Europe"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
 		},
 		{
 			"key": "EY1936a",
@@ -33095,6 +33353,37 @@
 			"open_access": false
 		},
 		{
+			"key": "KRH2017a",
+			"type": "article",
+			"title": "Conceptualizing the circular economy: An analysis of 114 definitions",
+			"authors": [
+				"Kirchherr, Julian",
+				"Reike, Denise",
+				"Hekkert, Marko"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2017,
+			"journal": "Resources, Conservation and Recycling",
+			"volume": "127",
+			"pages": "221-232",
+			"doi": "10.1016/j.resconrec.2017.09.005",
+			"openalex": "W2756283300",
+			"abstract": "The circular economy concept has gained momentum both among scholars and practitioners. However, critics claim that it means many different things to different people. This paper provides further evidence for these critics. The aim of this paper is to create transparency regarding the current understandings of the circular economy concept. For this purpose, we have gathered 114 circular economy definitions which were coded on 17 dimensions. Our findings indicate that the circular economy is most frequently depicted as a combination of reduce, reuse and recycle activities, whereas it is oftentimes not highlighted that CE necessitates a systemic shift. We further find that the definitions show few explicit linkages of the circular economy concept to sustainable development. The main aim of the circular economy is considered to be economic prosperity, followed by environmental quality; its impact on social equity and future generations is barely mentioned. Furthermore, neither business models nor consumers are frequently outlined as enablers of the circular economy. We critically discuss the various circular economy conceptualizations throughout this paper. Overall, we hope to contribute via this study towards the coherence of the circular economy concept; we presume that significantly varying circular economy definitions may eventually result in the collapse of the concept.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"circular economy",
+				"definitions",
+				"4R framework",
+				"sustainable development"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "KS1969a",
 			"type": "article",
 			"title": "Computer Aided Design of Experiments",
@@ -44272,6 +44561,32 @@
 			"open_access": true
 		},
 		{
+			"key": "NYCDS2026a",
+			"type": "misc",
+			"title": "DSNY Monthly Tonnage Data",
+			"authors": [
+				"New York City Department of Sanitation"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://data.cityofnewyork.us/City-Government/DSNY-Monthly-Tonnage-Data/ebb7-mvp5",
+			"abstract": "The monthly collection tonnages that New York City's Department of Sanitation collects from residences and institutions, by borough and community district since 1990, on NYC Open Data: refuse, paper, metal, glass and plastic, and residential, school, leaf, Christmas tree and other organics, as CSV or JSON without an account.",
+			"abstract_source": "manual",
+			"keywords": [
+				"municipal waste",
+				"collection tonnage",
+				"recycling",
+				"New York City",
+				"open data"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "NYSM2012a",
 			"type": "article",
 			"title": "Estimating the transmission potential of supercritical processes based on the final size distribution of minor outbreaks",
@@ -50830,6 +51145,38 @@
 			"source": "manual",
 			"retrieved": "2026-10-31",
 			"checked": true
+		},
+		{
+			"key": "RSL1977a",
+			"type": "article",
+			"title": "An Analysis of Several Heuristics for the Traveling Salesman Problem",
+			"authors": [
+				"Rosenkrantz, Daniel J.",
+				"Stearns, Richard E.",
+				"Lewis, Philip M., II"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1977,
+			"journal": "SIAM Journal on Computing",
+			"volume": "6",
+			"number": "3",
+			"pages": "563-581",
+			"doi": "10.1137/0206041",
+			"openalex": "W2956015669",
+			"abstract": "Several polynomial time algorithms finding “good,” but not necessarily optimal, tours for the traveling salesman problem are considered. We measure the closeness of a tour by the ratio of the obtained tour length to the minimal tour length. For the nearest neighbor method, we show the ratio is bounded above by a logarithmic function of the number of nodes. We also provide a logarithmic lower bound on the worst case. A class of approximation methods we call insertion methods are studied, and these are also shown to have a logarithmic upper bound. For two specific insertion methods, which we call nearest insertion and cheapest insertion, the ratio is shown to have a constant upper bound of 2, and examples are provided that come arbitrarily close to this upper bound. It is also shown that for any $n\\geqq 8$, there are traveling salesman problems with n nodes having tours which cannot be improved by making $n/4$ edge changes, but for which the ratio is $2(1-1/n)$.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"traveling salesman problem",
+				"heuristics",
+				"nearest neighbor",
+				"approximation"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
 		},
 		{
 			"key": "RSM2026a",
@@ -60357,6 +60704,32 @@
 			"open_access": true,
 			"abstract_source": "manual",
 			"keywords_source": "manual"
+		},
+		{
+			"key": "WCC2023a",
+			"type": "misc",
+			"title": "Wyndham Smart Bin Daily Fill level",
+			"authors": [
+				"Wyndham City Council"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2023,
+			"url": "https://data.gov.au/data/dataset/wyndham-smart-bin-fill-level-historical",
+			"abstract": "The daily fill levels of the smart bins that Wyndham City Council installed in Werribee and Point Cook, Victoria, from June 2018 to May 2021, on data.gov.au under the Creative Commons Attribution 2.5 Australia licence: for each bin, its serial number, description and position, its latest fullness of the day, its fullness threshold and the reason of its status, as GeoJSON.",
+			"abstract_source": "manual",
+			"keywords": [
+				"smart bins",
+				"fill level",
+				"waste collection",
+				"Victoria",
+				"open data"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
 		},
 		{
 			"key": "WD1992a",
