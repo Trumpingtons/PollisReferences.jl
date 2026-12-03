@@ -4767,6 +4767,33 @@
 			"open_access": false
 		},
 		{
+			"key": "BH2010a",
+			"type": "book",
+			"title": "Spacematrix: Space, Density and Urban Form",
+			"authors": [
+				"Berghauser Pont, Meta",
+				"Haupt, Per"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2010,
+			"publisher": "NAi Publishers",
+			"address": "Rotterdam",
+			"abstract": "A book on the relation between density and urban form: the measures of density of an area, the floor space index FSI, the ground space index GSI, the open space ratio OSR and the mean number of storeys L, and the Spacematrix, a diagram that relates them, applied to urban areas at the scales of the lot, the island, the fabric and the district.",
+			"abstract_source": "manual",
+			"keywords": [
+				"density",
+				"urban form",
+				"Spacematrix",
+				"floor space index"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "BH2011a",
 			"type": "article",
 			"title": "Coordinate descent algorithms for nonconvex penalized regression, with applications to biological feature selection",
@@ -10691,6 +10718,38 @@
 			"open_access": true
 		},
 		{
+			"key": "CHG1997a",
+			"type": "article",
+			"title": "A Self-Modifying Cellular Automaton Model of Historical Urbanization in the San Francisco Bay Area",
+			"authors": [
+				"Clarke, K. C.",
+				"Hoppen, S.",
+				"Gaydos, L."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1997,
+			"journal": "Environment and Planning B: Planning and Design",
+			"volume": "24",
+			"number": "2",
+			"pages": "247-261",
+			"doi": "10.1068/b240247",
+			"openalex": "W2165780759",
+			"abstract": "In this paper we describe a cellular automaton (CA) simulation model developed to predict urban growth as part of a project for estimating the regional and broader impact of urbanization on the San Francisco Bay area's climate. The rules of the model are more complex than those of a typical CA and involve the use of multiple data sources, including topography, road networks, and existing settlement distributions, and their modification over time. In addition, the control parameters of the model are allowed to self-modify: that is, the CA adapts itself to the circumstances it generates, in particular, during periods of rapid growth or stagnation. In addition, the model was written to allow the accumulation of probabilistic estimates based on Monte Carlo methods. Calibration of the model has been accomplished by the use of historical maps to compare model predictions of urbanization, based solely upon the distribution in year 1900, with observed data for years 1940, 1954, 1962, 1974, and 1990. The complexity of this model has made calibration a particularly demanding step. Lessons learned about the methods, measures, and strategies developed to calibrate the model may be of use in other environmental modeling contexts. With the calibration complete, the model is being used to generate a set of future scenarios for the San Francisco Bay area along with their probabilities based on the Monte Carlo version of the model. Animated dynamic mapping of the simulations will be used to allow visualization of the impact of future urban growth.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"cellular automata",
+				"urban growth",
+				"SLEUTH",
+				"calibration"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "CHIM2009a",
 			"type": "article",
 			"title": "Dealing with limited overlap in estimation of average treatment effects",
@@ -11469,6 +11528,37 @@
 			"url": "https://www.jstor.org/stable/2118030",
 			"source": "manual",
 			"retrieved": "2026-11-18",
+			"checked": false,
+			"open_access": false
+		},
+		{
+			"key": "CK1997a",
+			"type": "article",
+			"title": "Travel demand and the 3Ds: Density, diversity, and design",
+			"authors": [
+				"Cervero, Robert",
+				"Kockelman, Kara"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1997,
+			"journal": "Transportation Research Part D: Transport and Environment",
+			"volume": "2",
+			"number": "3",
+			"pages": "199-219",
+			"doi": "10.1016/S1361-9209(97)00009-6",
+			"openalex": "W1987233492",
+			"abstract": "A study of how three dimensions of the built environment, density, diversity of land uses and pedestrian-oriented design, relate to the travel demand of residents of the San Francisco Bay Area, with an entropy index among the measures of land-use diversity.",
+			"abstract_source": "manual",
+			"keywords": [
+				"built environment",
+				"land use mix",
+				"entropy index",
+				"travel demand"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
 			"checked": false,
 			"open_access": false
 		},
@@ -17452,6 +17542,34 @@
 			"open_access": true,
 			"abstract_source": "manual",
 			"keywords_source": "manual"
+		},
+		{
+			"key": "EC2024a",
+			"type": "techreport",
+			"title": "GHSL Data Package 2023",
+			"authors": [
+				"European Commission"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2024,
+			"address": "Luxembourg",
+			"institution": "Publications Office of the European Union",
+			"doi": "10.2760/098587",
+			"url": "https://ghsl.jrc.ec.europa.eu/documents/GHSL_Data_Package_2023.pdf",
+			"abstract": "The description of the datasets of the Global Human Settlement Layer of 2023: the grids of built-up surface, height and volume, population, settlement model, and their input data, methods, expected errors and technical details; the epochs observed by satellite and those interpolated or extrapolated, among them the projections of 2025 and 2030.",
+			"abstract_source": "manual",
+			"keywords": [
+				"Global Human Settlement Layer",
+				"built-up surface",
+				"population grid",
+				"remote sensing"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
 		},
 		{
 			"key": "EC2026a",
@@ -40053,6 +40171,105 @@
 			"abstract_source": "openalex"
 		},
 		{
+			"key": "MMFSG...2024a",
+			"type": "misc",
+			"title": "GHS-UCDB R2024A - GHS Urban Centre Database 2025",
+			"authors": [
+				"Mari Rivero, Ines",
+				"Melchiorri, Michele",
+				"Florio, Pietro",
+				"Schiavina, Marcello",
+				"Goch, Katarzyna",
+				"Politis, Panagiotis",
+				"Uhl, Johannes H.",
+				"Pesaresi, Martino",
+				"Maffenini, Luca",
+				"Sulis, Patrizia",
+				"Crippa, Monica",
+				"Guizzardi, Diego",
+				"Pisoni, Enrico",
+				"Belis, Claudio",
+				"Jacome Felix Oom, Duarte",
+				"Branco, Alfredo",
+				"Mwaniki, Dennis",
+				"Kochulem, Edwin",
+				"Githira, Daniel",
+				"Carioli, Alessandra",
+				"Ehrlich, Daniele",
+				"Tommasi, Pierpaolo",
+				"Kemper, Thomas",
+				"Dijkstra, Lewis"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2024,
+			"publisher": "European Commission, Joint Research Centre (JRC)",
+			"doi": "10.2905/1a338be6-7eaf-480c-9664-3a8ade88cbcd",
+			"abstract": "The Urban Centre Database 2025 of the Global Human Settlement Layer of the European Commission's Joint Research Centre: the urban centres of the world delineated in 2025, with attributes in thematic domains, among them the built-up surface, volume and population of each epoch from 1975 to 2030 and the land use efficiency of SDG 11.3.1, as GeoPackage, CSV and spreadsheet, under the Creative Commons Attribution 4.0 licence.",
+			"abstract_source": "manual",
+			"keywords": [
+				"Global Human Settlement Layer",
+				"urban centres",
+				"urbanisation",
+				"open data"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "MMFSK...2024a",
+			"type": "techreport",
+			"title": "Stats in the City – the GHSL Urban Centre Database 2025",
+			"authors": [
+				"Melchiorri, Michele",
+				"Mari Rivero, Ines",
+				"Florio, Pietro",
+				"Schiavina, Marcello",
+				"Krasnodębska, Katarzyna",
+				"Politis, Panagiotis",
+				"Uhl, Johannes H.",
+				"Pesaresi, Martino",
+				"Maffenini, Luca",
+				"Sulis, Patrizia",
+				"Crippa, Monica",
+				"Guizzardi, Diego",
+				"Pisoni, Enrico",
+				"Belis, Claudio",
+				"Oom, Duarte",
+				"Branco, Alfredo",
+				"Mwaniki, Dennis",
+				"Githira, Daniel",
+				"Kochulem, Edwin",
+				"Tommasi, Pierpaolo",
+				"Carioli, Alessandra",
+				"Ehrlich, Daniele",
+				"Kemper, Thomas",
+				"Dijkstra, Lewis"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2024,
+			"address": "Luxembourg",
+			"institution": "Publications Office of the European Union",
+			"doi": "10.2760/3046391",
+			"abstract": "The report of the Urban Centre Database 2025 of the Global Human Settlement Layer: the delineation of the urban centres of the world in 2025, grid cells with a density of at least 1,500 inhabitants per square kilometre forming a cluster of at least 50,000 inhabitants, and the thematic domains, indicators and attributes of the database, with their sources and methods.",
+			"abstract_source": "manual",
+			"keywords": [
+				"Global Human Settlement Layer",
+				"urban centres",
+				"degree of urbanisation",
+				"indicators"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "MO2020a",
 			"type": "article",
 			"title": "BiLQ: An Iterative Method for Nonsymmetric Linear Systems with a Quasi-Minimum Error Property",
@@ -40130,6 +40347,40 @@
 			"abstract_source": "openalex",
 			"source": "crossref",
 			"retrieved": "2026-11-24",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "MPFCK2019a",
+			"type": "article",
+			"title": "Principles and Applications of the Global Human Settlement Layer as Baseline for the Land Use Efficiency Indicator—SDG 11.3.1",
+			"authors": [
+				"Melchiorri, Michele",
+				"Pesaresi, Martino",
+				"Florczyk, Aneta J.",
+				"Corbane, Christina",
+				"Kemper, Thomas"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2019,
+			"journal": "ISPRS International Journal of Geo-Information",
+			"volume": "8",
+			"number": "2",
+			"pages": "96",
+			"doi": "10.3390/ijgi8020096",
+			"openalex": "W2895460600",
+			"abstract": "The Global Human Settlement Layer (GHSL) produces new global spatial information, evidence-based analytics describing the human presence on the planet that is based mainly on two quantitative factors: (i) the spatial distribution (density) of built-up structures and (ii) the spatial distribution (density) of resident people. Both of the factors are observed in the long-term temporal domain and per unit area, in order to support the analysis of the trends and indicators for monitoring the implementation of the 2030 Development Agenda and the related thematic agreements. The GHSL uses various input data, including global, multi-temporal archives of high-resolution satellite imagery, census data, and volunteered geographic information. In this paper, we present a global estimate for the Land Use Efficiency (LUE) indicator—SDG 11.3.1, for circa 10,000 urban centers, calculating the ratio of land consumption rate to population growth rate between 1990 and 2015. In addition, we analyze the characteristics of the GHSL information to demonstrate how the original frameworks of data (gridded GHSL data) and tools (GHSL tools suite), developed from Earth Observation and integrated with census information, could support Sustainable Development Goals monitoring. In particular, we demonstrate the potential of gridded, open and free, local yet globally consistent, multi-temporal data in filling the data gap for Sustainable Development Goal 11. The results of our research demonstrate that there is potential to raise SDG 11.3.1 from a Tier II classification (manifesting unavailability of data) to a Tier I, as GHSL provides a global baseline for the essential variables called by the SDG 11.3.1 metadata.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"Global Human Settlement Layer",
+				"SDG 11.3.1",
+				"land use efficiency",
+				"urbanisation"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
 			"checked": false,
 			"open_access": true
 		},
@@ -46607,6 +46858,55 @@
 			"open_access": true
 		},
 		{
+			"key": "PBCCD...2008a",
+			"type": "article",
+			"title": "Comparing the input, output, and validation maps for several models of land change",
+			"authors": [
+				"Pontius, Robert Gilmore",
+				"Boersma, Wideke",
+				"Castella, Jean-Christophe",
+				"Clarke, Keith",
+				"de Nijs, Ton",
+				"Dietzel, Charles",
+				"Duan, Zengqiang",
+				"Fotsing, Eric",
+				"Goldstein, Noah",
+				"Kok, Kasper",
+				"Koomen, Eric",
+				"Lippitt, Christopher D.",
+				"McConnell, William",
+				"Mohd Sood, Alias",
+				"Pijanowski, Bryan",
+				"Pithadia, Snehal",
+				"Sweeney, Sean",
+				"Trung, Tran Ngoc",
+				"Veldkamp, A. Tom",
+				"Verburg, Peter H."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2008,
+			"journal": "The Annals of Regional Science",
+			"volume": "42",
+			"number": "1",
+			"pages": "11-37",
+			"doi": "10.1007/s00168-007-0138-2",
+			"openalex": "W2171730709",
+			"abstract": "A comparison of the input, output and validation maps of applications of several models of land change: the agreement between the change observed and the change predicted, measured by comparing three maps, the reference map of the initial time, the reference map of the subsequent time and the prediction map, with the figure of merit among the measures.",
+			"abstract_source": "manual",
+			"keywords": [
+				"land change models",
+				"validation",
+				"figure of merit",
+				"map comparison"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "PC1986a",
 			"type": "article",
 			"title": "A rational design process: How and why to fake it",
@@ -47328,6 +47628,34 @@
 			"retrieved": "2026-10-23",
 			"checked": false,
 			"open_access": false
+		},
+		{
+			"key": "PP2023a",
+			"type": "misc",
+			"title": "GHS-BUILT-S R2023A - GHS built-up surface grid, derived from Sentinel2 composite and Landsat, multitemporal (1975-2030)",
+			"authors": [
+				"Pesaresi, Martino",
+				"Politis, Panagiotis"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2023,
+			"publisher": "European Commission, Joint Research Centre (JRC)",
+			"doi": "10.2905/9F06F36F-4B11-47EC-ABB0-4F8B7B1D72EA",
+			"abstract": "The grid of built-up surface of the Global Human Settlement Layer of the European Commission's Joint Research Centre: the square metres of built-up surface in each cell, residential and non-residential, for the epochs from 1975 to 2030 in steps of five years, at 100 m in World Mollweide and at other resolutions, derived from Landsat and a Sentinel-2 composite, under the Creative Commons Attribution 4.0 licence.",
+			"abstract_source": "manual",
+			"keywords": [
+				"built-up surface",
+				"Global Human Settlement Layer",
+				"Landsat",
+				"Sentinel-2",
+				"open data"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
 		},
 		{
 			"key": "PPLAM...2018a",
@@ -54343,6 +54671,37 @@
 			"open_access": false
 		},
 		{
+			"key": "SMR2013a",
+			"type": "article",
+			"title": "Comparing measures of urban land use mix",
+			"authors": [
+				"Song, Yan",
+				"Merlin, Louis",
+				"Rodriguez, Daniel"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2013,
+			"journal": "Computers, Environment and Urban Systems",
+			"volume": "42",
+			"pages": "1-13",
+			"doi": "10.1016/j.compenvurbsys.2013.08.001",
+			"openalex": "W1992310105",
+			"abstract": "A comparison of measures of urban land use mix, among them entropy-based indices, with an account of what each measures and of the relations among them.",
+			"abstract_source": "manual",
+			"keywords": [
+				"land use mix",
+				"entropy",
+				"measures",
+				"urban form"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "SMSM2000a",
 			"type": "inproceedings",
 			"title": "Policy Gradient Methods for Reinforcement Learning with Function Approximation",
@@ -59293,6 +59652,31 @@
 			"open_access": false
 		},
 		{
+			"key": "UNH2025a",
+			"type": "misc",
+			"title": "SDG indicator metadata: Indicator 11.3.1, Ratio of land consumption rate to population growth rate",
+			"authors": [
+				"United Nations Human Settlements Programme"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2025,
+			"url": "https://unstats.un.org/sdgs/metadata/files/Metadata-11-03-01.pdf",
+			"abstract": "The metadata of indicator 11.3.1 of the Sustainable Development Goals, of which UN-Habitat is the custodian: the land consumption rate, the change of the built-up area over the built-up area of the past year, divided by the years between; the population growth rate, the natural logarithm of the ratio of the populations, divided by the years between; their ratio; secondary indicators; and the limitations of interpreting the ratio, among them zero or negative population growth.",
+			"abstract_source": "manual",
+			"keywords": [
+				"SDG 11.3.1",
+				"land consumption rate",
+				"population growth rate",
+				"sustainable urbanisation"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "UO1930a",
 			"type": "article",
 			"title": "On the Theory of the Brownian Motion",
@@ -60804,6 +61188,37 @@
 			"open_access": true
 		},
 		{
+			"key": "WE1993a",
+			"type": "article",
+			"title": "Cellular Automata and Fractal Urban Form: A Cellular Modelling Approach to the Evolution of Urban Land-Use Patterns",
+			"authors": [
+				"White, Roger",
+				"Engelen, Guy"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1993,
+			"journal": "Environment and Planning A: Economy and Space",
+			"volume": "25",
+			"number": "8",
+			"pages": "1175-1199",
+			"doi": "10.1068/a251175",
+			"openalex": "W2132227723",
+			"abstract": "Cellular automata belong to a family of discrete, connectionist techniques being used to investigate fundamental principles of dynamics, evolution, and self-organization. In this paper, a cellular automaton is developed to model the spatial structure of urban land use over time. For realistic parameter values, the model produces fractal or bifractal land-use structures for the urbanized area and for each individual land-use type. Data for a set of US cities show that they have very similar fractal dimensions. The cellular approach makes it possible to achieve a high level of spatial detail and realism and to link the results directly to general theories of structural evolution.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"cellular automata",
+				"urban form",
+				"fractals",
+				"land-use change"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "Web1958a",
 			"type": "techreport",
 			"title": "Traffic Signal Settings",
@@ -61785,6 +62200,36 @@
 			"checked": true,
 			"open_access": true,
 			"url": "https://github.com/wildart/Evolutionary.jl"
+		},
+		{
+			"key": "Wu2002a",
+			"type": "article",
+			"title": "Calibration of stochastic cellular automata: the application to rural-urban land conversions",
+			"authors": [
+				"Wu, Fulong"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2002,
+			"journal": "International Journal of Geographical Information Science",
+			"volume": "16",
+			"number": "8",
+			"pages": "795-818",
+			"doi": "10.1080/13658810210157769",
+			"openalex": "W2032568597",
+			"abstract": "Despite the recognition of cellular automata (CA) as a flexible and powerful tool for urban growth simulation, the calibration of CA had been largely heuristic until recent efforts to incorporate multi-criteria evaluation and artificial neural network into rule definition. This study developed a stochastic CA model, which derives its initial probability of simulation from observed sequential land use data. Furthermore, this initial probability is updated dynamically through local rules based on the strength of neighbourhood development. Consequentially the integration of global (static) and local (dynamic) factors produces more realistic simulation results. The procedure of calibrated CA can be applied in other contexts with minimum modification. In this study we applied the procedure to simulate rural-urban land conversions in the city of Guangzhou, China. Moreover, the study suggests the need to examine the result of CA through spatial, tabular and structural validation.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"cellular automata",
+				"calibration",
+				"logistic regression",
+				"land conversion"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
 		},
 		{
 			"key": "WV2023a",
