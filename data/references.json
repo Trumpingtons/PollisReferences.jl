@@ -3134,6 +3134,37 @@
 			"open_access": false
 		},
 		{
+			"key": "BBKP2010a",
+			"type": "article",
+			"title": "Urban greening to cool towns and cities: A systematic review of the empirical evidence",
+			"authors": [
+				"Bowler, Diana E.",
+				"Buyung-Ali, Lisette",
+				"Knight, Teri M.",
+				"Pullin, Andrew S."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2010,
+			"journal": "Landscape and Urban Planning",
+			"volume": "97",
+			"number": "3",
+			"pages": "147-155",
+			"doi": "10.1016/j.landurbplan.2010.05.006",
+			"openalex": "W2074398030",
+			"keywords": [
+				"urban greening",
+				"parks",
+				"cooling",
+				"systematic review"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "BBP2001a",
 			"type": "article",
 			"title": "Benchmarks and the Accuracy of GARCH Model Estimation",
@@ -6683,6 +6714,39 @@
 			"retrieved": "2026-11-18",
 			"checked": false,
 			"open_access": true
+		},
+		{
+			"key": "BRLK2004a",
+			"type": "article",
+			"title": "A new flashiness index: characteristics and applications to midwestern rivers and streams",
+			"authors": [
+				"Baker, David B.",
+				"Richards, R. Peter",
+				"Loftus, Timothy T.",
+				"Kramer, Jack W."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2004,
+			"journal": "Journal of the American Water Resources Association",
+			"volume": "40",
+			"number": "2",
+			"pages": "503-522",
+			"doi": "10.1111/j.1752-1688.2004.tb01046.x",
+			"openalex": "W2135563212",
+			"abstract": "The term flashiness reflects the frequency and rapidity of short term changes in streamflow, especially during runoff events. Flashiness is an important component of a stream's hydrologic regime. A variety of land use and land management changes may lead to increased or decreased flashiness, often to the detriment of aquatic life. This paper presents a newly developed flashiness index, which is based on mean daily flows. The index is calculated by dividing the pathlength of flow oscillations for a time interval (i.e., the sum of the absolute values of day‐to‐day changes in mean daily flow) by total discharge during that time interval. This index has low interannual variability, relative to most flow regime indicators, and thus greater power to detect trends. Index values were calculated for 515 Midwestern streams for the 27‐year period from 1975 through 2001. Statistically significant increases were present in 22 percent of the streams, primarily in the eastern portion of the study area, while decreases were present in 9 percent, primarily in the western portion. Index values tend to decrease with increasing watershed area and with increasing unit area ground water inputs. Area compensated index values often shift at ecoregion boundaries. Potential index applications include evaluation of programs to restore more natural flow regimes.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"flashiness",
+				"streamflow",
+				"hydrologic regime",
+				"land use"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
 		},
 		{
 			"key": "BRWNA...2022a",
@@ -17126,6 +17190,58 @@
 			"open_access": false
 		},
 		{
+			"key": "EA2026a",
+			"type": "misc",
+			"title": "Hydrology API",
+			"authors": [
+				"Environment Agency"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://environment.data.gov.uk/hydrology/doc/reference",
+			"abstract": "The Environment Agency's API for the hydrometric data of its gauging stations in England, under the Open Government Licence: the stations, with their catchment areas and positions, and the readings of river flow and level every 15 minutes, of rainfall in each 15 minutes, and daily statistics, each reading with a quality grade, as JSON or CSV without an account.",
+			"abstract_source": "manual",
+			"keywords": [
+				"river flow",
+				"rainfall",
+				"gauging stations",
+				"England",
+				"open data"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "EA2026b",
+			"type": "misc",
+			"title": "Real Time flood-monitoring API",
+			"authors": [
+				"Environment Agency"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://environment.data.gov.uk/flood-monitoring/doc/reference",
+			"abstract": "The Environment Agency's API for real-time flood monitoring in England, under the Open Government Licence: the flood alerts and warnings in force, updated every 15 minutes, the monitoring stations of river level, flow, tide and rainfall, with the scales of their levels (the typical range, the highest recent reading and the highest on record), and their readings over recent weeks.",
+			"abstract_source": "manual",
+			"keywords": [
+				"flood warnings",
+				"river levels",
+				"real-time data",
+				"England",
+				"open data"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "EC2009a",
 			"type": "misc",
 			"title": "Commission Regulation (EC) No 976/2009 of 19 October 2009 implementing Directive 2007/2/EC of the European Parliament and of the Council as regards the Network Services",
@@ -17561,6 +17677,31 @@
 			"keywords_source": "datacite",
 			"source": "datacite",
 			"retrieved": "2026-11-20",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "EEA2026a",
+			"type": "misc",
+			"title": "Air Quality Download Service",
+			"authors": [
+				"European Environment Agency"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://eeadmz1-downloads-webapp.azurewebsites.net/",
+			"abstract": "The European Environment Agency's service for downloading the air quality measurements that the countries report under the European Union's air quality directives: hourly and daily concentrations at the sampling points of the monitoring stations, as verified data (E1a) and up-to-date, unverified data (E2a), in Parquet files that can be filtered by country, city, pollutant and period, through a web page or an API without an account.",
+			"abstract_source": "manual",
+			"keywords": [
+				"air quality",
+				"monitoring stations",
+				"e-reporting",
+				"Parquet"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
 			"checked": false,
 			"open_access": true
 		},
@@ -18106,6 +18247,92 @@
 			"open_access": true,
 			"abstract_source": "manual",
 			"keywords_source": "manual"
+		},
+		{
+			"key": "EPCEU2008a",
+			"type": "misc",
+			"title": "Directive 2008/50/EC of the European Parliament and of the Council of 21 May 2008 on ambient air quality and cleaner air for Europe",
+			"authors": [
+				"European Parliament",
+				"Council of the European Union"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2008,
+			"journal": "Official Journal of the European Union",
+			"volume": "L 152",
+			"pages": "1-44",
+			"url": "https://eur-lex.europa.eu/eli/dir/2008/50/oj",
+			"abstract": "The directive on ambient air quality and cleaner air for Europe: the limit values, target values and alert thresholds for the concentrations of sulphur dioxide, nitrogen dioxide, particulate matter (PM10 and PM2.5), lead, benzene, carbon monoxide and ozone in ambient air, the assessment of air quality in zones and agglomerations, the criteria for the location of sampling points and the data quality objectives of the measurements, and the plans for areas where the limit values are exceeded.",
+			"abstract_source": "manual",
+			"keywords": [
+				"ambient air quality",
+				"limit values",
+				"air quality directive",
+				"European Union"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "EPCEU2020a",
+			"type": "misc",
+			"title": "Directive (EU) 2020/2184 of the European Parliament and of the Council of 16 December 2020 on the quality of water intended for human consumption (recast)",
+			"authors": [
+				"European Parliament",
+				"Council of the European Union"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2020,
+			"journal": "Official Journal of the European Union",
+			"volume": "L 435",
+			"pages": "1-62",
+			"url": "https://eur-lex.europa.eu/eli/dir/2020/2184/oj",
+			"abstract": "The recast of the European Union's drinking water directive: the minimum requirements for the microbiological, chemical and indicator parameters of water intended for human consumption, the monitoring of their values, a risk-based approach to safety from the catchment to the tap, remedial action when the values are not met, and information to the public.",
+			"abstract_source": "manual",
+			"keywords": [
+				"drinking water",
+				"water quality",
+				"parametric values",
+				"European Union"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "EPCEU2024a",
+			"type": "misc",
+			"title": "Directive (EU) 2024/2881 of the European Parliament and of the Council of 23 October 2024 on ambient air quality and cleaner air for Europe (recast)",
+			"authors": [
+				"European Parliament",
+				"Council of the European Union"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2024,
+			"journal": "Official Journal of the European Union",
+			"volume": "L 2024/2881",
+			"url": "https://eur-lex.europa.eu/eli/dir/2024/2881/oj",
+			"abstract": "The recast of the European Union's directives on ambient air quality: limit values and target values for the protection of human health to be attained by 2030, closer to the air quality guidelines of the World Health Organization, with their regular review in the light of scientific evidence, the assessment of air quality, air quality plans and roadmaps, information to the public, and access to justice and compensation for damage to health.",
+			"abstract_source": "manual",
+			"keywords": [
+				"ambient air quality",
+				"limit values",
+				"air quality directive",
+				"European Union"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
 		},
 		{
 			"key": "EPO2012a",
@@ -25115,6 +25342,36 @@
 			"keywords_source": "pdf"
 		},
 		{
+			"key": "Haw1993a",
+			"type": "article",
+			"title": "Asymptotic Determination of Runoff Curve Numbers from Data",
+			"authors": [
+				"Hawkins, Richard H."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1993,
+			"journal": "Journal of Irrigation and Drainage Engineering",
+			"volume": "119",
+			"number": "2",
+			"pages": "334-345",
+			"doi": "10.1061/(ASCE)0733-9437(1993)119:2(334)",
+			"openalex": "W2017003021",
+			"abstract": "Background, general instructions, and examples are given for determining runoff curve numbers (CN) from small watershed event rainfall and direct runoff data sets. The technique matches rank‐ordered (i.e., sorted) rainfall and runoffs, which preserves the return‐period matching between the rainfalls and the runoffs. Usually a secondary trend of CN with the storm rainfall itself emerges, and three different patterns are observed; complacent, standard, and violent. The standard and violent cases lead to a constant CN with increasing storm size, but the complacent case does not lead to a stable determination of curve number. Some measures of asymptotic attainment to the fitting equations and to the hydrologic definition of the watershed are also given.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"curve number",
+				"runoff",
+				"frequency matching",
+				"small watersheds"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "HBBCD2020a",
 			"type": "misc",
 			"title": "terra: Spatial Data Analysis",
@@ -25539,6 +25796,37 @@
 			"retrieved": "2026-11-19",
 			"checked": false,
 			"open_access": true
+		},
+		{
+			"key": "HH1967a",
+			"type": "incollection",
+			"title": "Factors affecting the response of small watersheds to precipitation in humid areas",
+			"authors": [
+				"Hewlett, John D.",
+				"Hibbert, Alden R."
+			],
+			"editors": [
+				"Sopper, William E.",
+				"Lull, Howard W."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1967,
+			"booktitle": "Forest Hydrology",
+			"publisher": "Pergamon Press",
+			"address": "Oxford",
+			"pages": "275-290",
+			"keywords": [
+				"quickflow",
+				"hydrograph separation",
+				"small watersheds",
+				"stormflow"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
 		},
 		{
 			"key": "HH1968a",
@@ -27461,6 +27749,32 @@
 			"source": "manual",
 			"retrieved": "2026-10-31",
 			"checked": true
+		},
+		{
+			"key": "Hub2026a",
+			"type": "misc",
+			"title": "API Qualité de l'eau potable",
+			"authors": [
+				"Hub'Eau"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://hubeau.eaufrance.fr/page/api-qualite-eau-potable",
+			"abstract": "Hub'Eau's API of the quality of drinking water in France, which distributes the data that the ministry in charge of health publishes on data.gouv.fr: the results of the sanitary checks of the water distributed in each commune, sample by sample and parameter by parameter, with the quality limits and references of each parameter and the conformity of each sample, as JSON or CSV without an account.",
+			"abstract_source": "manual",
+			"keywords": [
+				"drinking water",
+				"sanitary checks",
+				"water quality",
+				"France",
+				"open data"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
 		},
 		{
 			"key": "HW1987a",
@@ -35299,6 +35613,35 @@
 			"open_access": false
 		},
 		{
+			"key": "Leo1968a",
+			"type": "techreport",
+			"title": "Hydrology for urban land planning: A guidebook on the hydrologic effects of urban land use",
+			"authors": [
+				"Leopold, Luna B."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1968,
+			"institution": "U.S. Geological Survey",
+			"number": "Circular 554",
+			"address": "Washington, DC",
+			"doi": "10.3133/cir554",
+			"openalex": "W1549241827",
+			"abstract": "This circular attempts to summarize existing knowledge of the effects of urbanization on hydrologic factors. It also attempts to express this knowledge in terms that the planner can use to test alternatives during the planning process. Because the available data used in this report are applied to a portion of the Brandywine Creek basin in Pennsylvania, this can be considered as a report on the basic hydrologic conditions of the Brandywine Creek basin prior to the beginning of major urbanization. Because the available data are not yet adequate, this report can be considered as a compilation of tentative suggestions in the form of an explanatory, not a definitive handbook. The application of current knowledge of the hydrologic effects of urbanization to the Brandywine should be viewed as a forecast of conditions which may be expected as urbanization proceeds. By making such forecasts in advance of actual urban development, the methods can be tested, data can be extended, and procedures improved as verification becomes possible.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"urbanization",
+				"urban hydrology",
+				"land use planning",
+				"floods"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "LGD2015a",
 			"type": "article",
 			"title": "Improving Distributional Similarity with Lessons Learned from Word Embeddings",
@@ -35393,6 +35736,31 @@
 			"source": "crossref",
 			"retrieved": "2026-11-02",
 			"checked": true,
+			"open_access": false
+		},
+		{
+			"key": "LH1979a",
+			"type": "inproceedings",
+			"title": "Stochastic time-variable rainfall-runoff modelling",
+			"authors": [
+				"Lyne, V.",
+				"Hollick, M."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1979,
+			"booktitle": "Institute of Engineers Australia National Conference",
+			"address": "Perth",
+			"pages": "89-93",
+			"keywords": [
+				"rainfall-runoff modelling",
+				"digital filter",
+				"baseflow"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
 			"open_access": false
 		},
 		{
@@ -39289,6 +39657,32 @@
 			"open_access": false
 		},
 		{
+			"key": "MF2026a",
+			"type": "misc",
+			"title": "Données climatologiques de base - horaires",
+			"authors": [
+				"Météo-France"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://www.data.gouv.fr/datasets/donnees-climatologiques-de-base-horaires/",
+			"abstract": "The basic hourly climatological data of the weather stations of Météo-France on meteo.data.gouv.fr, under the Licence Ouverte: for each department and decade, a file with the hourly observations of each station, among them rainfall, wind, temperature under shelter, humidity, cloud cover and sunshine, with the position and altitude of the station; the file of the current years is updated each day.",
+			"abstract_source": "manual",
+			"keywords": [
+				"weather stations",
+				"hourly observations",
+				"air temperature",
+				"France",
+				"open data"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "MHCCC...2026a",
 			"type": "inproceedings",
 			"title": "MEDUSA: A Curriculum-Based Vision-Language Framework for Multilingual Medieval Handwritten Text Recognition",
@@ -41534,6 +41928,38 @@
 			"open_access": true
 		},
 		{
+			"key": "MSP2001a",
+			"type": "article",
+			"title": "Quantification of the Influences of Wind and Cloud on the Nocturnal Urban Heat Island of a Large City",
+			"authors": [
+				"Morris, C. J. G.",
+				"Simmonds, I.",
+				"Plummer, N."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2001,
+			"journal": "Journal of Applied Meteorology",
+			"volume": "40",
+			"number": "2",
+			"pages": "169-182",
+			"doi": "10.1175/1520-0450(2001)040<0169:QOTIOW>2.0.CO;2",
+			"openalex": "W2125768885",
+			"abstract": "Analyses taken over all observed weather conditions of daily 0600 EST climate data from a network of monitoring stations in and around the large city of Melbourne, Australia, revealed a 20-yr mean urban heat island (UHI) value of 1.13°C. The UHI varied seasonally between summer (1.29°C), spring (1.25°C), autumn (1.02°C), and winter (0.98°C). Investigations undertaken with daily wind speed and cloud amount data enabled a detailed investigation of the relative importance of factors such as the turbulent and radiative exchanges on Melbourne’s UHI. Analysis of variance and regression techniques were used to explore these processes and to predict the behavior of the UHI in numerical terms for mean seasonal and annual periods between 1972 and 1991. Over the 20-yr period, analyses of the association among Melbourne’s UHI, wind, and cloud revealed that the UHI was inversely proportional to approximately the fourth root of both the wind speed and the cloud amount. This relationship explained more of the UHI variance during summer and the least variance during winter. Increases in the amount of cloud cover and in the frequency of wind speeds in excess of 2.0 m s−1 resulted in a statistically significant (95% confidence level) reduction in UHI magnitude. The influence of wind in limiting Melbourne’s UHI magnitude was greatest during clear to near-clear sky conditions. Similarly increases in cloud were most restrictive to UHI development during calm to low wind speeds. Unlike most previous studies, the linear regression analysis presented here revealed that cloud was more limiting than the wind speed to UHI development for all seasons except summer. Contour plots of the UHI are presented for the various associations between each category of cloud and wind. These plots enable a clear visual presentation of the most to least favorable conditions for UHI intensity and development. The analyses indicate that low wind speeds and little or no cloud were typically associated with the largest UHI development. Eight octas of cloud and wind speeds in excess of 5.0 m s−1 were usually associated with modest (but still apparent) UHI development.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"urban heat island",
+				"wind speed",
+				"cloud cover",
+				"Melbourne"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "MSW1998a",
 			"type": "article",
 			"title": "Log Gaussian Cox Processes",
@@ -43297,6 +43723,37 @@
 			"open_access": false
 		},
 		{
+			"key": "NM1990a",
+			"type": "article",
+			"title": "Evaluation of automated techniques for base flow and recession analyses",
+			"authors": [
+				"Nathan, R. J.",
+				"McMahon, T. A."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1990,
+			"journal": "Water Resources Research",
+			"volume": "26",
+			"number": "7",
+			"pages": "1465-1473",
+			"doi": "10.1029/WR026i007p01465",
+			"openalex": "W2160908538",
+			"abstract": "This paper presents an evaluation of several automated techniques concerned with base flow separation and recession analyses. Two base flow techniques were considered, one based on a digital filter and the other on simple smoothing and separation rules. A comparison between two commonly used techniques of recession analyses, the correlation method and the matching strip method, was also undertaken. The relative performances of the techniques were evaluated using the results obtained from the daily streamflow records of 186 catchments in southeastern Australia. The work described in this paper was undertaken within the general framework of defining the low‐flow characteristics of small rural catchments, the overall objective being the development of a regional model for use on ungauged catchments.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"baseflow separation",
+				"digital filter",
+				"recession analysis",
+				"low flows"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "NMKGI2018a",
 			"type": "article",
 			"title": "Benchmark dataset for mid-price forecasting of limit order book data with machine learning methods",
@@ -44767,6 +45224,33 @@
 			"retrieved": "2026-11-02",
 			"checked": true,
 			"open_access": true
+		},
+		{
+			"key": "Oke1982a",
+			"type": "article",
+			"title": "The energetic basis of the urban heat island",
+			"authors": [
+				"Oke, T. R."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1982,
+			"journal": "Quarterly Journal of the Royal Meteorological Society",
+			"volume": "108",
+			"number": "455",
+			"pages": "1-24",
+			"doi": "10.1002/qj.49710845502",
+			"openalex": "W2004776481",
+			"keywords": [
+				"urban heat island",
+				"urban energy balance",
+				"urban climate"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
 		},
 		{
 			"key": "OLKWF2019a",
@@ -52400,6 +52884,34 @@
 			"checked": false
 		},
 		{
+			"key": "SCS1986a",
+			"type": "techreport",
+			"title": "Urban Hydrology for Small Watersheds",
+			"authors": [
+				"Soil Conservation Service"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 1986,
+			"institution": "United States Department of Agriculture",
+			"number": "Technical Release 55",
+			"address": "Washington, DC",
+			"url": "https://www.nrcs.usda.gov/sites/default/files/2022-10/tr55.pdf",
+			"abstract": "Technical Release 55, second edition, of the Soil Conservation Service of the United States Department of Agriculture: simplified procedures to calculate storm runoff volume, peak rate of discharge, hydrographs and storage volumes for small watersheds, especially urbanizing ones, from the runoff curve number of their soils and cover.",
+			"abstract_source": "manual",
+			"keywords": [
+				"curve number",
+				"storm runoff",
+				"urban hydrology",
+				"TR-55"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "SCZ2005a",
 			"type": "inproceedings",
 			"title": "MAA*: A Heuristic Search Algorithm for Solving Decentralized POMDPs",
@@ -53557,6 +54069,36 @@
 			"source": "crossref",
 			"retrieved": "2026-10-30",
 			"checked": true,
+			"open_access": true
+		},
+		{
+			"key": "SO2012a",
+			"type": "article",
+			"title": "Local Climate Zones for Urban Temperature Studies",
+			"authors": [
+				"Stewart, Iain D.",
+				"Oke, T. R."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2012,
+			"journal": "Bulletin of the American Meteorological Society",
+			"volume": "93",
+			"number": "12",
+			"pages": "1879-1900",
+			"doi": "10.1175/BAMS-D-11-00019.1",
+			"openalex": "W2030737358",
+			"abstract": "The effect of urban development on local thermal climate is widely documented in scientific literature. Observations of urban–rural air temperature differences—or urban heat islands (UHIs)—have been reported for cities and regions worldwide, often with local field sites that are extremely diverse in their physical and climatological characteristics. These sites are usually described only as “urban” or “rural,” leaving much uncertainty about the actual exposure and land cover of the sites. To address the inadequacies of urban–rural description, the “local climate zone” (LCZ) classification system has been developed. The LCZ system comprises 17 zone types at the local scale (102 to 104 m). Each type is unique in its combination of surface structure, cover, and human activity. Classification of sites into appropriate LCZs requires basic metadata and surface characterization. The zone definitions provide a standard framework for reporting and comparing field sites and their temperature observations. The LCZ system is designed primarily for urban heat island researchers, but it has derivative uses for city planners, landscape ecologists, and global climate change investigators.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"local climate zones",
+				"urban heat island",
+				"site classification"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
 			"open_access": true
 		},
 		{
@@ -54723,6 +55265,36 @@
 			"open_access": true,
 			"abstract_source": "manual",
 			"keywords_source": "manual"
+		},
+		{
+			"key": "Ste2011a",
+			"type": "article",
+			"title": "A systematic review and scientific critique of methodology in modern urban heat island literature",
+			"authors": [
+				"Stewart, Iain D."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2011,
+			"journal": "International Journal of Climatology",
+			"volume": "31",
+			"number": "2",
+			"pages": "200-217",
+			"doi": "10.1002/joc.2141",
+			"openalex": "W2075784877",
+			"abstract": "In the modern era of urban climatology, much emphasis has been placed on observing and documenting heat island magnitudes in cities around the world. Urban climate literature consequently boasts a remarkable accumulation of observational heat island studies. Through time, however, methodologists have raised concerns about the authenticity of these studies, especially regarding the measurement, definition and reporting of heat island magnitudes. This paper substantiates these concerns through a systematic review and scientific critique of heat island literature from the period 1950–2007. The review uses nine criteria of experimental design and communication to critically assess methodological quality in a sample of 190 heat island studies. Results of this assessment are discouraging: the mean quality score of the sample is just 50 percent, and nearly half of all urban heat island magnitudes reported in the sample are judged to be scientifically indefensible. Two areas of universal weakness in the literature sample are controlled measurement and openness of method: one‐half of the sample studies fail to sufficiently control the confounding effects of weather, relief or time on reported ‘urban’ heat island magnitudes, and three‐quarters fail to communicate basic metadata regarding instrumentation and field site characteristics. A large proportion of observational heat island literature is therefore compromised by poor scientific practice. This paper concludes with recommendations for improving method and communication in heat island studies through better scrutiny of findings and more rigorous reporting of primary research. Copyright © 2010 Royal Meteorological Society",
+			"abstract_source": "openalex",
+			"keywords": [
+				"urban heat island",
+				"systematic review",
+				"methodology",
+				"field sites"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
 		},
 		{
 			"key": "STGV2016a",
@@ -60027,6 +60599,35 @@
 			"checked": true
 		},
 		{
+			"key": "WHO2021a",
+			"type": "book",
+			"title": "WHO global air quality guidelines: particulate matter (PM2.5 and PM10), ozone, nitrogen dioxide, sulfur dioxide and carbon monoxide",
+			"authors": [
+				"World Health Organization"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2021,
+			"publisher": "World Health Organization",
+			"address": "Geneva",
+			"isbn": "9789240034433",
+			"url": "https://iris.who.int/handle/10665/345334",
+			"abstract": "The World Health Organization's guidelines of 2021 for ambient air quality: recommended air quality guideline levels and interim targets for the long-term and short-term concentrations of particulate matter (PM2.5 and PM10), ozone, nitrogen dioxide, sulfur dioxide and carbon monoxide, from systematic reviews of the evidence on their effects on health, with good practice statements on the management of certain types of particulate matter.",
+			"abstract_source": "manual",
+			"keywords": [
+				"air quality guidelines",
+				"particulate matter",
+				"nitrogen dioxide",
+				"ozone",
+				"public health"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "WJ2008a",
 			"type": "article",
 			"title": "Graphical Models, Exponential Families, and Variational Inference",
@@ -60565,6 +61166,41 @@
 			"publisher": "MIT Press",
 			"legacy_key": "wilensky2015b",
 			"source": "manual",
+			"checked": false,
+			"open_access": false
+		},
+		{
+			"key": "WRFCG...2005a",
+			"type": "article",
+			"title": "The urban stream syndrome: current knowledge and the search for a cure",
+			"authors": [
+				"Walsh, Christopher J.",
+				"Roy, Allison H.",
+				"Feminella, Jack W.",
+				"Cottingham, Peter D.",
+				"Groffman, Peter M.",
+				"Morgan, Raymond P."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2005,
+			"journal": "Journal of the North American Benthological Society",
+			"volume": "24",
+			"number": "3",
+			"pages": "706-723",
+			"doi": "10.1899/04-028.1",
+			"openalex": "W2170690812",
+			"abstract": "The term “urban stream syndrome” describes the consistently observed ecological degradation of streams draining urban land. This paper reviews recent literature to describe symptoms of the syndrome, explores mechanisms driving the syndrome, and identifies appropriate goals and methods for ecological restoration of urban streams. Symptoms of the urban stream syndrome include a flashier hydrograph, elevated concentrations of nutrients and contaminants, altered channel morphology, and reduced biotic richness, with increased dominance of tolerant species. More research is needed before generalizations can be made about urban effects on stream ecosystem processes, but reduced nutrient uptake has been consistently reported. The mechanisms driving the syndrome are complex and interactive, but most impacts can be ascribed to a few major large-scale sources, primarily urban stormwater runoff delivered to streams by hydraulically efficient drainage systems. Other stressors, such as combined or sanitary sewer overflows, wastewater treatment plant effluents, and legacy pollutants (long-lived pollutants from earlier land uses) can obscure the effects of stormwater runoff. Most research on urban impacts to streams has concentrated on correlations between instream ecological metrics and total catchment imperviousness. Recent research shows that some of the variance in such relationships can be explained by the distance between the stream reach and urban land, or by the hydraulic efficiency of stormwater drainage. The mechanisms behind such patterns require experimentation at the catchment scale to identify the best management approaches to conservation and restoration of streams in urban catchments. Remediation of stormwater impacts is most likely to be achieved through widespread application of innovative approaches to drainage design. Because humans dominate urban ecosystems, research on urban stream ecology will require a broadening of stream ecological research to integrate with social, behavioral, and economic research.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"urban streams",
+				"stormwater runoff",
+				"imperviousness",
+				"stream restoration"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
 			"checked": false,
 			"open_access": false
 		},
@@ -62291,6 +62927,43 @@
 			"source": "crossref",
 			"retrieved": "2026-11-02",
 			"checked": true,
+			"open_access": false
+		},
+		{
+			"key": "ZAHJK...2011a",
+			"type": "article",
+			"title": "Indices for monitoring changes in extremes based on daily temperature and precipitation data",
+			"authors": [
+				"Zhang, Xuebin",
+				"Alexander, Lisa",
+				"Hegerl, Gabriele C.",
+				"Jones, Philip",
+				"Klein Tank, Albert",
+				"Peterson, Thomas C.",
+				"Trewin, Blair",
+				"Zwiers, Francis W."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2011,
+			"journal": "WIREs Climate Change",
+			"volume": "2",
+			"number": "6",
+			"pages": "851-870",
+			"doi": "10.1002/wcc.147",
+			"openalex": "W2021530952",
+			"abstract": "Indices for climate variability and extremes have been used for a long time, often by assessing days with temperature or precipitation observations above or below specific physically‐based thresholds. While these indices provided insight into local conditions, few physically based thresholds have relevance in all parts of the world. Therefore, indices of extremes evolved over time and now often focus on relative thresholds that describe features in the tails of the distributions of meteorological variables. In order to help understand how extremes are changing globally, a subset of the wide range of possible indices is now being coordinated internationally which allows the results of studies from different parts of the world to fit together seamlessly. This paper reviews these as well as other indices of extremes and documents the obstacles to robustly calculating and analyzing indices and the methods developed to overcome these obstacles. Gridding indices are necessary in order to compare observations with climate model output. However, gridding indices from daily data are not always straightforward because averaging daily information from many stations tends to dampen gridded extremes. The paper describes recent progress in attribution of the changes in gridded indices of extremes that demonstrates human influence on the probability of extremes. The paper also describes model projections of the future and wraps up with a discussion of ongoing efforts to refine indices of extremes as they are being readied to contribute to the IPCC's Fifth Assessment Report. WIREs Clim Change 2011, 2:851–870. doi: 10.1002/wcc.147 This article is categorized under: Paleoclimates and Current Trends > Modern Climate Change",
+			"abstract_source": "openalex",
+			"keywords": [
+				"climate extremes",
+				"climate indices",
+				"daily temperature",
+				"ETCCDI"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
 			"open_access": false
 		},
 		{
