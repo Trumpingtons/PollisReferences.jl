@@ -1321,6 +1321,35 @@
 			"open_access": false
 		},
 		{
+			"key": "All1972a",
+			"type": "article",
+			"title": "Estimating the traffic capacity of a signalized road junction",
+			"authors": [
+				"Allsop, Richard E."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1972,
+			"journal": "Transportation Research",
+			"volume": "6",
+			"number": "3",
+			"pages": "245-255",
+			"doi": "10.1016/0041-1647(72)90017-2",
+			"openalex": "W2091871120",
+			"keywords": [
+				"signalised junction",
+				"reserve capacity",
+				"traffic signal timing",
+				"saturation flow",
+				"junction capacity"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "All2026a",
 			"type": "misc",
 			"title": "Allmaps: curating, georeferencing and exploring IIIF maps",
