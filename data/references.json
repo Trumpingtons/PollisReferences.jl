@@ -17337,6 +17337,32 @@
 			"open_access": true
 		},
 		{
+			"key": "ECJRC2026a",
+			"type": "misc",
+			"title": "PVGIS: Photovoltaic Geographical Information System, API Non-Interactive Service",
+			"authors": [
+				"European Commission, Joint Research Centre"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/getting-started-pvgis/api-non-interactive-service_en",
+			"abstract": "The non-interactive service of PVGIS, the Photovoltaic Geographical Information System of the European Commission's Joint Research Centre, which answers requests over the web without an account: among them, the hourly radiation and the hourly output of a photovoltaic system of a given peak power, losses, mounting, slope and azimuth at a point, for the years of its radiation databases.",
+			"abstract_source": "manual",
+			"keywords": [
+				"PVGIS",
+				"photovoltaic output",
+				"solar radiation",
+				"hourly time series",
+				"web service"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "ED2025a",
 			"type": "misc",
 			"title": "Multicriteria Optimization and Decision Making: Principles, Algorithms and Case Studies",
@@ -22460,6 +22486,70 @@
 			"open_access": false
 		},
 		{
+			"key": "GTCSJ...2016a",
+			"type": "article",
+			"title": "Accuracy of automated measurement and verification (M&V) techniques for energy savings in commercial buildings",
+			"authors": [
+				"Granderson, Jessica",
+				"Touzani, Samir",
+				"Custodio, Claudine",
+				"Sohn, Michael D.",
+				"Jump, David",
+				"Fernandes, Samuel"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2016,
+			"journal": "Applied Energy",
+			"volume": "173",
+			"pages": "296-308",
+			"doi": "10.1016/j.apenergy.2016.04.049",
+			"openalex": "W2340004719",
+			"keywords": [
+				"measurement and verification",
+				"baseline model",
+				"CV(RMSE)",
+				"NMBE",
+				"whole-building energy"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
+			"key": "GW2013a",
+			"type": "article",
+			"title": "Daily heat load variations in Swedish district heating systems",
+			"authors": [
+				"Gadd, Henrik",
+				"Werner, Sven"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2013,
+			"journal": "Applied Energy",
+			"volume": "106",
+			"pages": "47-55",
+			"doi": "10.1016/j.apenergy.2013.01.030",
+			"openalex": "W2127772141",
+			"keywords": [
+				"district heating",
+				"heat load",
+				"daily variations",
+				"heat storage",
+				"seasonal variations"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true,
+			"abstract": "Heat load variations in district heating systems are both seasonal and daily. Seasonal variations have mainly its origin from variations in outdoor temperature over the year. The origin of daily variations is mainly induced by social patterns due to customer social behaviours. Heat load variations cause increased costs because of increased peak heat load capacity and expensive peak fuels. Seasonal heat load variations are well-documented and analysed, but analyses of daily heat load variations are scarce. Published analyses are either case studies or models that try to predict daily heat load variations. There is a dearth of suitable assessment methods for more general analyses of existing daily load variations. In this paper, a novel assessment method for describing daily variations is presented. It is applied on district heating systems, but the method is generic and can be applied on every kind of activity where daily variations occur. The method was developed from two basic conditions: independent of system size and no use of external parameters other than of the time series analysed. The method consists of three parameters: the annual relative daily variation that is a benchmarking parameter between systems, the relative daily variation that describes the expected heat storage size to eliminate daily variations, and the relative hourly variation that describes the loading and unloading capacity to and from the heat storage. The assessment method could be used either for design purposes or for evaluation of existing storage. The method has been applied on 20 Swedish district heating systems ranging from small to large systems. The three parameters have been estimated for time series of hourly average heat loads for calendar years. The results show that the hourly heat load additions beyond the daily averages, vary between 3% and 6% of the annual volume of heat supplied to the network. Hereby, the daily variations are smaller than the seasonal variations, since the daily heat load additions, beyond the annual average heat load, are between 17% and 28% of the annual volume of heat supplied to the network. The size of short term heat storage to eliminate the daily heat load variations has been estimated to a heat volume corresponding to about 17% of the average daily heat supplied into the network. This conclusion can also be expressed as an average demand of 2.5 m3 of heat storage volume per TJ of heat supplied by assuming a water temperature difference of 40 °C. The capacity for loading and unloading the storage should be equal to about half of the annual average heat load for heat supplied into the network.",
+			"abstract_source": "openalex"
+		},
+		{
 			"key": "Gol2025a",
 			"type": "misc",
 			"title": "HYDE data for the Global Carbon Budget (2025)",
@@ -26297,6 +26387,37 @@
 			"legacy_key": "hansen2001b",
 			"source": "crossref",
 			"retrieved": "2026-10-23",
+			"checked": false,
+			"open_access": false
+		},
+		{
+			"key": "HMG2012a",
+			"type": "article",
+			"title": "A new solar radiation database for estimating PV performance in Europe and Africa",
+			"authors": [
+				"Huld, Thomas",
+				"Müller, Richard",
+				"Gambardella, Attilio"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2012,
+			"journal": "Solar Energy",
+			"volume": "86",
+			"number": "6",
+			"pages": "1803-1815",
+			"doi": "10.1016/j.solener.2012.03.006",
+			"openalex": "W2019997048",
+			"keywords": [
+				"PVGIS",
+				"solar radiation",
+				"photovoltaic performance",
+				"satellite data",
+				"Europe"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
 			"checked": false,
 			"open_access": false
 		},
@@ -35118,6 +35239,39 @@
 			"retrieved": "2026-11-18"
 		},
 		{
+			"key": "LDGHL...2023a",
+			"type": "article",
+			"title": "JuMP 1.0: recent improvements to a modeling language for mathematical optimization",
+			"authors": [
+				"Lubin, Miles",
+				"Dowson, Oscar",
+				"Dias Garcia, Joaquim",
+				"Huchette, Joey",
+				"Legat, Benoît",
+				"Vielma, Juan Pablo"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2023,
+			"journal": "Mathematical Programming Computation",
+			"volume": "15",
+			"number": "3",
+			"pages": "581-589",
+			"doi": "10.1007/s12532-023-00239-3",
+			"openalex": "W4379162539",
+			"keywords": [
+				"JuMP",
+				"Julia",
+				"mathematical optimization",
+				"modeling language"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "LDHKP...2007a",
 			"type": "article",
 			"title": "The Factor Graph Approach to Model-Based Signal Processing",
@@ -36282,6 +36436,35 @@
 			"open_access": true
 		},
 		{
+			"key": "LP2004a",
+			"type": "inproceedings",
+			"title": "Microgrid: a conceptual solution",
+			"authors": [
+				"Lasseter, R. H.",
+				"Paigi, P."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2004,
+			"booktitle": "2004 IEEE 35th Annual Power Electronics Specialists Conference",
+			"pages": "4285-4290",
+			"doi": "10.1109/PESC.2004.1354758",
+			"openalex": "W2127761430",
+			"keywords": [
+				"microgrid",
+				"distributed generation",
+				"islanding",
+				"combined heat and power"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false,
+			"abstract": "Application of individual distributed generators can cause as many problems as it may solve. A better way to realize the emerging potential of distributed generation is to take a system approach which views generation and associated loads as a subsystem or a \"microgrid\". During disturbances, the generation and corresponding loads can separate from the distribution system to isolate the microgrid's load from the disturbance (providing UPS services) without harming the transmission grid's integrity. This ability to island generation and loads together has a potential to provide a higher local reliability than that provided by the power system as a whole. In this model it is also critical to be able to use the waste heat by placing the sources near the heat load. This implies that a unit can be placed at any point on the electrical system as required by the location of the heat load.",
+			"abstract_source": "openalex"
+		},
+		{
 			"key": "LP2008a",
 			"type": "article",
 			"title": "Spatial Econometric Modeling of Origin-Destination Flows",
@@ -37096,6 +37279,37 @@
 			"keywords_source": "github",
 			"legacy_key": "legat2023",
 			"source": "manual",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "LWNP2015a",
+			"type": "article",
+			"title": "Photovoltaic self-consumption in buildings: A review",
+			"authors": [
+				"Luthander, Rasmus",
+				"Widén, Joakim",
+				"Nilsson, Daniel",
+				"Palm, Jenny"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2015,
+			"journal": "Applied Energy",
+			"volume": "142",
+			"pages": "80-94",
+			"doi": "10.1016/j.apenergy.2014.12.028",
+			"openalex": "W2021682622",
+			"keywords": [
+				"photovoltaics",
+				"self-consumption",
+				"self-sufficiency",
+				"battery storage",
+				"demand-side management"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
 			"checked": false,
 			"open_access": true
 		},
@@ -39116,6 +39330,46 @@
 			"open_access": true
 		},
 		{
+			"key": "MKPAP...2020a",
+			"type": "article",
+			"title": "The Building Data Genome Project 2, energy meter data from the ASHRAE Great Energy Predictor III competition",
+			"authors": [
+				"Miller, Clayton",
+				"Kathirgamanathan, Anjukan",
+				"Picchetti, Bianca",
+				"Arjunan, Pandarasamy",
+				"Park, June Young",
+				"Nagy, Zoltan",
+				"Raftery, Paul",
+				"Hobson, Brodie W.",
+				"Shi, Zixiao",
+				"Meggers, Forrest"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2020,
+			"journal": "Scientific Data",
+			"volume": "7",
+			"number": "1",
+			"pages": "368",
+			"doi": "10.1038/s41597-020-00712-x",
+			"openalex": "W3033693292",
+			"keywords": [
+				"building energy",
+				"smart meters",
+				"open data",
+				"non-residential buildings",
+				"measurement and verification"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true,
+			"abstract": "This paper describes an open data set of 3,053 energy meters from 1,636 non-residential buildings with a range of two full years (2016 and 2017) at an hourly frequency (17,544 measurements per meter resulting in approximately 53.6 million measurements). These meters were collected from 19 sites across North America and Europe, with one or more meters per building measuring whole building electrical, heating and cooling water, steam, and solar energy as well as water and irrigation meters. Part of these data was used in the Great Energy Predictor III (GEPIII) competition hosted by the American Society of Heating, Refrigeration, and Air-Conditioning Engineers (ASHRAE) in October-December 2019. GEPIII was a machine learning competition for long-term prediction with an application to measurement and verification. This paper describes the process of data collection, cleaning, and convergence of time-series meter data, the meta-data about the buildings, and complementary weather data. This data set can be used for further prediction benchmarking and prototyping as well as anomaly detection, energy analysis, and building type classification.",
+			"abstract_source": "openalex"
+		},
+		{
 			"key": "MO2020a",
 			"type": "article",
 			"title": "BiLQ: An Iterative Method for Nonsymmetric Linear Systems with a Quasi-Minimum Error Property",
@@ -39195,6 +39449,40 @@
 			"retrieved": "2026-11-24",
 			"checked": false,
 			"open_access": true
+		},
+		{
+			"key": "MPKP2011a",
+			"type": "article",
+			"title": "Quantifying Changes in Building Electricity Use, With Application to Demand Response",
+			"authors": [
+				"Mathieu, Johanna L.",
+				"Price, Phillip N.",
+				"Kiliccote, Sila",
+				"Piette, Mary Ann"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2011,
+			"journal": "IEEE Transactions on Smart Grid",
+			"volume": "2",
+			"number": "3",
+			"pages": "507-518",
+			"doi": "10.1109/TSG.2011.2145010",
+			"openalex": "W2168257715",
+			"keywords": [
+				"interval meter data",
+				"load shape",
+				"baseline model",
+				"demand response",
+				"time of week"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false,
+			"abstract": "We present methods for analyzing commercial and industrial facility 15-min-interval electric load data. These methods allow building managers to better understand their facility's electricity consumption over time and to compare it to other buildings, helping them to “ask the right questions” to discover opportunities for demand response, energy efficiency, electricity waste elimination, and peak load management. We primarily focus on demand response. Methods discussed include graphical representations of electric load data, a regression-based electricity load model that uses a time-of-week indicator variable and a piecewise linear and continuous outdoor air temperature dependence and the definition of various parameters that characterize facility electricity loads and demand response behavior. In the future, these methods could be translated into easy-to-use tools for building managers.",
+			"abstract_source": "openalex"
 		},
 		{
 			"key": "Mau2026a",
@@ -43973,6 +44261,37 @@
 			"open_access": true
 		},
 		{
+			"key": "OCB2007a",
+			"type": "inproceedings",
+			"title": "Sizing and Optimal Operation of Battery Energy Storage System for Peak Shaving Application",
+			"authors": [
+				"Oudalov, Alexandre",
+				"Cherkaoui, Rachid",
+				"Beguin, Antoine"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2007,
+			"booktitle": "2007 IEEE Lausanne Power Tech",
+			"pages": "621-625",
+			"doi": "10.1109/PCT.2007.4538388",
+			"openalex": "W2135811075",
+			"keywords": [
+				"battery energy storage",
+				"peak shaving",
+				"sizing",
+				"dynamic programming",
+				"demand charge"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false,
+			"abstract": "This paper presents a sizing methodology and optimal operating strategy for a battery energy storage system (BESS) to provide a peak load shaving. The sizing methodology is used to maximize a customer's economic benefit by reducing the power demand payment with a BESS of a minimum capacity, i.e. a system with a lowest cost. The BESS optimal operating strategy is based on dynamic programming and is aimed to minimize the energy cost while satisfying battery physical constraints.",
+			"abstract_source": "openalex"
+		},
+		{
 			"key": "OCCB2019a",
 			"type": "misc",
 			"title": "N-BEATS: Neural basis expansion analysis for interpretable time series forecasting",
@@ -46688,6 +47007,34 @@
 			"source": "crossref",
 			"retrieved": "2026-11-02",
 			"checked": true,
+			"open_access": true
+		},
+		{
+			"key": "Pri2010a",
+			"type": "techreport",
+			"title": "Methods for Analyzing Electric Load Shape and its Variability",
+			"authors": [
+				"Price, Philip"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2010,
+			"institution": "Lawrence Berkeley National Laboratory",
+			"address": "Berkeley, CA",
+			"doi": "10.2172/985909",
+			"url": "https://www.osti.gov/biblio/985909",
+			"openalex": "W2100294654",
+			"keywords": [
+				"load shape",
+				"near-base load",
+				"near-peak load",
+				"time-of-week-and-temperature model",
+				"demand response"
+			],
+			"keywords_source": "manual",
+			"source": "openalex",
+			"retrieved": "2026-12-03",
+			"checked": false,
 			"open_access": true
 		},
 		{
@@ -50135,6 +50482,32 @@
 			"retrieved": "2026-10-23",
 			"checked": false,
 			"open_access": false
+		},
+		{
+			"key": "RTE2026a",
+			"type": "misc",
+			"title": "Données éCO2mix nationales temps réel",
+			"authors": [
+				"RTE Réseau de transport d'électricité"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://odre.opendatasoft.com/explore/dataset/eco2mix-national-tr/",
+			"abstract": "Real-time national data of RTE's éCO2mix application, refreshed every quarter of an hour and published on ODRE, Open Data Réseaux Énergies, under the Licence Ouverte v2.0: the electricity consumption of France and its forecasts made the day before and on the day, the production by source of the energy mix, the consumption of pumped-storage stations, the physical exchanges at the borders, an estimate of the carbon emissions of electricity production in France, and, every half hour, the commercial exchanges. The data come from telemetry of the installations, completed by estimates, and are replaced by consolidated and then definitive data in the following months.",
+			"abstract_source": "manual",
+			"keywords": [
+				"éCO2mix",
+				"electricity consumption",
+				"generation mix",
+				"carbon intensity",
+				"France"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
 		},
 		{
 			"key": "RU2000a",
@@ -60715,6 +61088,36 @@
 			"retrieved": "2026-11-07",
 			"checked": true,
 			"open_access": true
+		},
+		{
+			"key": "Wer2017a",
+			"type": "article",
+			"title": "International review of district heating and cooling",
+			"authors": [
+				"Werner, Sven"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2017,
+			"journal": "Energy",
+			"volume": "137",
+			"pages": "617-631",
+			"doi": "10.1016/j.energy.2017.04.045",
+			"openalex": "W2606133122",
+			"keywords": [
+				"district heating",
+				"district cooling",
+				"review",
+				"heat supply",
+				"carbon dioxide emissions"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false,
+			"abstract": "The purpose with this review is to provide a presentation of the background for the current position for district heating and cooling in the world, with some deeper insights into European conditions. The review structure considers the market, technical, supply, environmental, institutional, and future contexts. The main global conclusions are low utilisation of district heating in buildings, varying implementation rates with respect to countries, moderate commitment to the fundamental idea of district heating, low recognition of possible carbon dioxide emission reductions, and low awareness in general of the district heating and cooling benefits. The cold deliveries from district cooling systems are much smaller than heat deliveries from district heating systems. The European situation can be characterised by higher commitment to the fundamental idea of district heating, lower specific carbon dioxide emissions, and higher awareness of the district heating and cooling benefits. The conclusions obtained from the six contexts analysed show that district heating and cooling systems have strong potentials to be viable heat and cold supply options in a future world. However, more efforts are required for identification, assessment, and implementation of these potentials in order to harvest the global benefits with district heating and cooling. • Low utilisation of district heating in buildings. • Low awareness of the district heating and cooling benefits. • Variation in reaching the fundamental idea of district heating. • Promising tool for further mitigation of climate change. • District cold deliveries are still small.",
+			"abstract_source": "openalex"
 		},
 		{
 			"key": "Whe1931a",
