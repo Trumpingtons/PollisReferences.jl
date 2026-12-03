@@ -2035,6 +2035,33 @@
 			"open_access": true
 		},
 		{
+			"key": "AVM2026a",
+			"type": "misc",
+			"title": "Vélib - Vélos et bornes - Disponibilité temps réel",
+			"authors": [
+				"Syndicat Autolib' Vélib' Métropole"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://opendata.paris.fr/explore/dataset/velib-disponibilite-en-temps-reel/",
+			"abstract": "The availability of the docks and of the mechanical and electric bikes at the stations of Vélib' Métropole, the bike-sharing service of Paris and of the communes around it, updated every minute and published without a key, as JSON feeds in the GBFS format: the stations, their locations and capacities, and their numbers of bikes of each kind and free docks.",
+			"abstract_source": "manual",
+			"keywords": [
+				"Vélib'",
+				"bike sharing",
+				"GBFS",
+				"docking stations",
+				"Paris",
+				"real-time data"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "AW2003a",
 			"type": "article",
 			"title": "Gravity with Gravitas: A Solution to the Border Puzzle",
@@ -9826,6 +9853,37 @@
 			"keywords_source": "manual"
 		},
 		{
+			"key": "Ced2016a",
+			"type": "book",
+			"title": "Public Transit Planning and Operation: Modeling, Practice and Behavior",
+			"authors": [
+				"Ceder, Avishai"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2016,
+			"edition": "2",
+			"publisher": "CRC Press",
+			"address": "Boca Raton",
+			"doi": "10.1201/b18689",
+			"openalex": "W4254564570",
+			"keywords": [
+				"public transport planning",
+				"transit operations",
+				"transit modeling",
+				"public transport policy",
+				"passenger behavior",
+				"urban transport"
+			],
+			"keywords_source": "openalex",
+			"source": "openalex",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false,
+			"abstract": "Addresses the Challenges Facing Public Transport Policy Makers and OperatorsPublic Transit Planning and Operation: Modeling, Practice and Behavior, Second Edition offers new solutions for delivering both better services and greater efficiency, solutions which have been developed and tested by the author in over thirty years of research work with ma",
+			"abstract_source": "openalex"
+		},
+		{
 			"key": "CEGHA...2018a",
 			"type": "article",
 			"title": "Ancient lowland Maya complexity as revealed by airborne laser scanning of northern Guatemala",
@@ -13932,6 +13990,36 @@
 			"checked": true,
 			"open_access": false,
 			"legacy_key": "croston1972"
+		},
+		{
+			"key": "Dag1994a",
+			"type": "article",
+			"title": "The cell transmission model: A dynamic representation of highway traffic consistent with the hydrodynamic theory",
+			"authors": [
+				"Daganzo, Carlos F."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1994,
+			"journal": "Transportation Research Part B: Methodological",
+			"volume": "28",
+			"number": "4",
+			"pages": "269-287",
+			"doi": "10.1016/0191-2615(94)90002-7",
+			"openalex": "W2037141248",
+			"keywords": [
+				"cell transmission model",
+				"highway traffic flow",
+				"hydrodynamic traffic model",
+				"shock waves",
+				"recurrence relations",
+				"traffic density"
+			],
+			"keywords_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
 		},
 		{
 			"key": "DBKYZ...2019a",
@@ -20030,6 +20118,40 @@
 			"open_access": false
 		},
 		{
+			"key": "FWH2013a",
+			"type": "article",
+			"title": "Bike Share: A Synthesis of the Literature",
+			"authors": [
+				"Fishman, Elliot",
+				"Washington, Simon",
+				"Haworth, Narelle"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2013,
+			"journal": "Transport Reviews",
+			"volume": "33",
+			"number": "2",
+			"pages": "148-165",
+			"doi": "10.1080/01441647.2013.775612",
+			"openalex": "W1482982021",
+			"keywords": [
+				"bike sharing",
+				"sustainable transport",
+				"travel behavior",
+				"mode substitution",
+				"helmet use",
+				"transport impacts"
+			],
+			"keywords_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true,
+			"abstract": "This paper begins by providing an overview of bike share programs, followed by a critical examination of the growing body of literature on these programs. This synthesis of previous works, both peer-reviewed and gray, includes an identification of the current gaps in knowledge related to the impacts of bike sharing programs. This synthesis represents a critically needed evaluation of the current state of global bike share research, in order to better understand, and maximize the effectiveness of current and future programs. Several consistent themes have emerged within the growing body of research on bike share programs. Firstly, the importance bike share members place on convenience and value for money appears paramount in their motivation to sign up and use these programs. Secondly, and somewhat counter intuitively, scheme members are more likely to own and use private bicycles than nonmembers. Thirdly, users demonstrate a greater reluctance to wear helmets than private bicycle riders and helmets have acted as a deterrent in jurisdictions in which helmets are mandatory. Finally, and perhaps most importantly from a sustainable transport perspective, the majority of scheme users are substituting from sustainable modes of transport rather than the car.",
+			"abstract_source": "openalex"
+		},
+		{
 			"key": "FYK2017a",
 			"type": "article",
 			"title": "Multiscale Geographically Weighted Regression (MGWR)",
@@ -22723,6 +22845,35 @@
 			"open_access": false
 		},
 		{
+			"key": "Gre1935a",
+			"type": "article",
+			"title": "A Study of Traffic Capacity",
+			"authors": [
+				"Greenshields, Bruce D."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1935,
+			"journal": "Highway Research Board Proceedings",
+			"url": "https://trid.trb.org/view/120649",
+			"openalex": "W16548326",
+			"keywords": [
+				"traffic capacity",
+				"two-lane roads",
+				"vehicle speed",
+				"traffic congestion",
+				"truck speed",
+				"bus speed"
+			],
+			"keywords_source": "openalex",
+			"source": "openalex",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false,
+			"abstract": "The results of a traffic capacity study started in june 1934 by the traffic bureau of the ohio state highway department are presented. The data were collected by the photographic method described in volume 13 of the PROCEEDINGS OF THE HIGHWAY RESEARCH BOARD. After a brief description of the method of collecting and tabulating the information, certain selected data are analyzed to secure a measure of the working capacity of a two-lane roadway and the amount of vehicle time lost under varying degrees of congestion. The study of 1180 groups of 100 vehicles each, including not over 10 percent trucks, reveals the average free moving speed to be about 43 miles per hour on either a two or three lane road. When the number of vehicles exceeds 400 to 600 per hour, the average speed decreases and the effect of a few slow-moving vehicles is more pronounced. The mean speed of 859 light trucks was 41.0 miles per hour, and of 225 heavy trucks, 32.4 miles per hour. for 18 buses, the average was 41.6 miles per hour. In the discussion, Mr. Bibbins discusses the method of obtaining over-all speeds over a stretch of highway by recording the tag number of the vehicle entering the stretch and checking the same tag number on leaving. Mr. Canning describes a method of obtaining average running speed. Mr. Miller discusses measurement of traffic delay by traffic counts and the progress of an automobile in traffic. The record of progress is obtained by means of an instrument attached to the automobile which marks a graduated ribbon indicating the speed of the vehicle and the time loss due to cross traffic, stop lights, slow moving traffic, congestion, road conditions, etc. In Pennsylvania, a number of touring cars were equipped with Recordographs that indicate the speed of a car graphically on a ribbon. The Recordograph traffic analysis was found to be an accurate method of determining the traffic capacity of highways and valuable aid in determining traffic conditions.",
+			"abstract_source": "openalex"
+		},
+		{
 			"key": "GS1956a",
 			"type": "article",
 			"title": "Capital Equipment Analysis: The Required Rate of Profit",
@@ -24665,6 +24816,37 @@
 			"retrieved": "2026-11-02",
 			"checked": true,
 			"open_access": true
+		},
+		{
+			"key": "HAG1986a",
+			"type": "article",
+			"title": "Empirical analysis of freeway flow-density relationships",
+			"authors": [
+				"Hall, Fred L.",
+				"Allen, Brian L.",
+				"Gunter, Margot A."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1986,
+			"journal": "Transportation Research Part A: General",
+			"volume": "20",
+			"number": "3",
+			"pages": "197-210",
+			"doi": "10.1016/0191-2607(86)90094-4",
+			"openalex": "W2019729492",
+			"keywords": [
+				"flow-density relationship",
+				"fundamental diagram",
+				"freeway traffic",
+				"loop detectors",
+				"occupancy"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
 		},
 		{
 			"key": "HAG2018a",
@@ -40265,6 +40447,33 @@
 			"open_access": true
 		},
 		{
+			"key": "Mob2026b",
+			"type": "misc",
+			"title": "General Bikeshare Feed Specification (GBFS) Reference",
+			"authors": [
+				"MobilityData"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://gbfs.org/documentation/reference/",
+			"abstract": "The specification of the General Bikeshare Feed Specification, an open data standard for real-time shared mobility information: the gbfs.json index of a system's feeds, and the files that describe the system, its vehicle types, its stations with their locations and capacities (station_information), their current numbers of vehicles and free docks (station_status), free-floating vehicles, pricing plans, geofencing zones and alerts, with their fields, types and requirements.",
+			"abstract_source": "manual",
+			"keywords": [
+				"GBFS",
+				"bike sharing",
+				"shared mobility",
+				"micromobility",
+				"specification",
+				"open data"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "MP1967a",
 			"type": "article",
 			"title": "Distribution of Eigenvalues for Some Sets of Random Matrices",
@@ -49763,6 +49972,33 @@
 			"checked": true
 		},
 		{
+			"key": "RSM2026a",
+			"type": "misc",
+			"title": "Open data e controllo satellitare del trasporto pubblico (AVM)",
+			"authors": [
+				"Roma Servizi per la Mobilità"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://romamobilita.it/it/tecnologie/open-data",
+			"abstract": "The open data of the public transport of Rome: the scheduled service of the operators Atac, Troiani, SAP, BIS and TUSCIA as a GTFS feed (rome_static_gtfs.zip), updated almost daily with an MD5 file to detect new versions, and, for the fleets of Atac and Roma TPL, the real-time trip updates, vehicle positions and service alerts of the automatic vehicle monitoring system as GTFS Realtime feeds updated about every 60 seconds.",
+			"abstract_source": "manual",
+			"keywords": [
+				"GTFS",
+				"public transport",
+				"timetables",
+				"Rome",
+				"open data",
+				"GTFS Realtime"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "RSWFF...2018a",
 			"type": "misc",
 			"title": "QMIX: Monotonic Value Function Factorisation for Deep Multi-Agent Reinforcement Learning",
@@ -59219,6 +59455,39 @@
 			"retrieved": "2026-10-23",
 			"checked": false,
 			"open_access": true
+		},
+		{
+			"key": "Web1958a",
+			"type": "techreport",
+			"title": "Traffic Signal Settings",
+			"authors": [
+				"Webster, F. V."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1958,
+			"institution": "Road Research Laboratory",
+			"publisher": "Her Majesty's Stationery Office",
+			"address": "London",
+			"number": "39",
+			"series": "Road Research Technical Paper",
+			"url": "https://trid.trb.org/view/113579",
+			"openalex": "W138497752",
+			"keywords": [
+				"traffic signal timing",
+				"signalized intersection delay",
+				"green time allocation",
+				"cycle length optimization",
+				"lost time",
+				"intersection capacity"
+			],
+			"keywords_source": "openalex",
+			"source": "openalex",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false,
+			"abstract": "A COMPUTER SIMULATION TECHNIQUE WAS USED TO EVALUATE AND TO ASSIST IN DEVELOPING FORMULAS FOR DETERMINING OPTIMUM SIGNAL TIMING, INCLUDING SPLIT AND CYCLE LENGTH CALCULATION. THE FIRST PROBLEM APPROACHED IS THE EVALUATION OF DELAYS AT A SIGNALIZED INTERSECTION. AN APPROXIMATION FORMULA IS PRESENTED TO CALCULATE AVERAGE DELAY PER VEHICLE, ASSUMING RANDOM ARRIVALS. TO CALCULATE GREEN TIME FOR EACH PHASE, ONE INTERSECTION APPROACH FOR THE PHASE IS USED - THE ONE WITH THE HIGHEST RATIO OF FLOW TO SATURATION FLOW. CYCLE LENGTH IS CALCULATED TO MINIMIZE OVERALL DELAY USING A GIVEN FORMULA. A FORMULA, SENSITIVE TO CHANGES IN THE HIGHEST RATIO OF FLOW TO SATURATION FLOW AND THE TOTAL LOST TIME PER CYCLE IN SECONDS, IS PRESENTED TO CALCULATE THE CAPACITY OF THE INTERSECTION. INFORMATION AVAILABLE ON LOST TIME SUGGESTS A VALUE OF ABOUT 2 SECONDS PER PHASE PLUS ANY ALL- RED PERIODS. SATURATION FLOW IS DEFINED AS: WHEN THE GREEN PERIOD COMMENSES, A CERTAIN TIME ELAPSES WHILE VEHICLES ARE ACCELERATING TO NORMAL RUNNING SPEED, BUT AFTER A FEW SECONDS, THE QUEUE DISCHARGES AT A MORE OR LESS CONSTANT RATE. EMPIRICAL DATA WERE DEVELOPED FROM PREVIOUS RESEARCH TASKS AND FROM FIELD STUDIES AT THREE INTERSECTIONS IN THE LONDON AREA FOR THE PURPOSE OF VALIDATING RESULTS AND CALIBRATING THE VARIABLES.",
+			"abstract_source": "openalex"
 		},
 		{
 			"key": "WELVR2011a",
