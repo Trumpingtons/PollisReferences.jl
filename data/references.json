@@ -9225,6 +9225,36 @@
 			"open_access": true
 		},
 		{
+			"key": "Cab2004a",
+			"type": "article",
+			"title": "Participatory budgeting: a significant contribution to participatory democracy",
+			"authors": [
+				"Cabannes, Yves"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2004,
+			"journal": "Environment and Urbanization",
+			"volume": "16",
+			"number": "1",
+			"pages": "27-46",
+			"doi": "10.1630/095624704323026133",
+			"openalex": "W2024036342",
+			"abstract": "This paper describes participatory budgeting in Brazil and elsewhere as a significant area of innovation in democracy and local development. It draws on the experience of 25 municipalities in Latin America and Europe, selected based on the diversity of their participatory budgeting experience and their degree of innovation. The paper provides a systematic analysis of the range of experience that can be included in participatory budgeting – in terms of the level of funds being considered, the extent of control and mode of involvement of local citizens, the relationship with local government, the degree of institutionalization and the sustainability of the process – and it considers the questions that are raised by this diverse set of possibilities.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"participatory budgeting",
+				"participatory democracy",
+				"local government",
+				"public budgets"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "CAZC2019a",
 			"type": "inproceedings",
 			"title": "Structural Scaffolds for Citation Intent Classification in Scientific Publications",
@@ -9534,6 +9564,31 @@
 			"open_access": false
 		},
 		{
+			"key": "CC2026a",
+			"type": "misc",
+			"title": "Building Permits",
+			"authors": [
+				"City of Chicago"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu",
+			"abstract": "The building permits issued by the City of Chicago from 2006 to the present, excluding permits voided or revoked after issuance, on the Chicago Data Portal: for each permit its type, review type, work, dates of application and issue, processing time, fees, reported cost, contacts and location.",
+			"abstract_source": "manual",
+			"keywords": [
+				"building permits",
+				"Chicago",
+				"open data",
+				"processing time"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "CCB2009a",
 			"type": "inproceedings",
 			"title": "Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods",
@@ -9562,6 +9617,31 @@
 			"retrieved": "2026-10-30",
 			"checked": true,
 			"open_access": false
+		},
+		{
+			"key": "CCBD2026a",
+			"type": "misc",
+			"title": "Participatory Budgeting Final Ballot Projects",
+			"authors": [
+				"City of Cambridge Budget Department"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://data.cambridgema.gov/Budget-Finance/Participatory-Budgeting-Final-Ballot-Projects/uhwd-9y6q",
+			"abstract": "The projects on the final ballots of the participatory budgeting of the City of Cambridge, Massachusetts, from its first cycle in 2014-2015, under the Open Data Commons Public Domain Dedication and License: for each project its cycle, votes, cost estimated by City staff, whether it won, the capital budget year of a winning project and its location. Residents 12 years of age and older are eligible to vote.",
+			"abstract_source": "manual",
+			"keywords": [
+				"participatory budgeting",
+				"Cambridge",
+				"open data",
+				"ballots"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
 		},
 		{
 			"key": "CCDDH...2018a",
@@ -17953,6 +18033,40 @@
 			"open_access": true
 		},
 		{
+			"key": "EGWTS2014a",
+			"type": "article",
+			"title": "New evidence on walking distances to transit stops: identifying redundancies and gaps using variable service areas",
+			"authors": [
+				"El-Geneidy, Ahmed",
+				"Grimsrud, Michael",
+				"Wasfi, Rania",
+				"Tétreault, Paul",
+				"Surprenant-Legault, Julien"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2014,
+			"journal": "Transportation",
+			"volume": "41",
+			"number": "1",
+			"pages": "193-210",
+			"doi": "10.1007/s11116-013-9508-z",
+			"openalex": "W2063395283",
+			"abstract": "An analysis of the walking distances of transit users to bus and commuter rail stops in Montreal, from an origin-destination survey, by mode, time and characteristics of the trip, and the use of variable service areas around stops, in place of a single walking distance, to find redundancies and gaps in transit service.",
+			"abstract_source": "manual",
+			"keywords": [
+				"walking distance",
+				"transit stops",
+				"service areas",
+				"accessibility"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "EI2016a",
 			"type": "article",
 			"title": "Office Open XML File Formats — Part 1: Fundamentals and Markup Language Reference",
@@ -19960,6 +20074,37 @@
 			"keywords_source": "openalex",
 			"source": "crossref",
 			"retrieved": "2026-11-27",
+			"checked": false,
+			"open_access": false
+		},
+		{
+			"key": "FJ1981a",
+			"type": "article",
+			"title": "A generalized assignment heuristic for vehicle routing",
+			"authors": [
+				"Fisher, Marshall L.",
+				"Jaikumar, Ramchandran"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1981,
+			"journal": "Networks",
+			"volume": "11",
+			"number": "2",
+			"pages": "109-124",
+			"doi": "10.1002/net.3230110205",
+			"openalex": "W2172122819",
+			"abstract": "We consider a common variant of the vehicle routing problem in which a vehicle fleet delivers products stored at a central depot to satisfy customer orders. Each vehicle has a fixed capacity, and each order uses a fixed portion of vehicle capacity. The routing decision involves determining which of the demands will be satisfied by each vehicle and what route each vehicle will follow in servicing its assigned demand in order to minimize total delivery cost. We present a heuristic for this problem in which an assignment of customers to vehicles is obtained by solving a generalized assignment problem with an objective function that approximates delivery cost. This heuristic has many attractive features. It has outperformed the best existing heuristics on a sample of standard test problems. It will always find a feasible solution if one exists, something no other existing heuristic can guarantee. It can be easily adapted to accommodate many additional problem complexities. By parametrically varying the number of vehicles in the fleet, our method can be used to optimally solve the problem of finding the minimum size fleet that can feasibly service the specified demand.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"vehicle routing",
+				"cluster first route second",
+				"generalized assignment",
+				"heuristics"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
 			"checked": false,
 			"open_access": false
 		},
@@ -22572,6 +22717,39 @@
 			"checked": false
 		},
 		{
+			"key": "GKSA2019a",
+			"type": "article",
+			"title": "Knapsack Voting for Participatory Budgeting",
+			"authors": [
+				"Goel, Ashish",
+				"Krishnaswamy, Anilesh K.",
+				"Sakshuwong, Sukolsak",
+				"Aitamurto, Tanja"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2019,
+			"journal": "ACM Transactions on Economics and Computation",
+			"volume": "7",
+			"number": "2",
+			"pages": "1-27",
+			"doi": "10.1145/3340230",
+			"openalex": "W2958191092",
+			"abstract": "We address the question of aggregating the preferences of voters in the context of participatory budgeting. We scrutinize the voting method currently used in practice, underline its drawbacks, and introduce a novel scheme tailored to this setting, which we call “Knapsack Voting.” We study its strategic properties—we show that it is strategy-proof under a natural model of utility (a dis-utility given by the ℓ 1 distance between the outcome and the true preference of the voter) and “partially” strategy-proof under general additive utilities. We extend Knapsack Voting to more general settings with revenues, deficits, or surpluses and prove a similar strategy-proofness result. To further demonstrate the applicability of our scheme, we discuss its implementation on the digital voting platform that we have deployed in partnership with the local government bodies in many cities across the nation. From voting data thus collected, we present empirical evidence that Knapsack Voting works well in practice.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"participatory budgeting",
+				"knapsack voting",
+				"social choice",
+				"voting rules"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "GKX2020a",
 			"type": "article",
 			"title": "Empirical Asset Pricing via Machine Learning",
@@ -23085,6 +23263,34 @@
 			"keywords_source": "openalex",
 			"source": "crossref",
 			"retrieved": "2026-11-18",
+			"checked": false,
+			"open_access": false
+		},
+		{
+			"key": "Gon1985a",
+			"type": "article",
+			"title": "Clustering to minimize the maximum intercluster distance",
+			"authors": [
+				"Gonzalez, Teofilo F."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1985,
+			"journal": "Theoretical Computer Science",
+			"volume": "38",
+			"pages": "293-306",
+			"doi": "10.1016/0304-3975(85)90224-5",
+			"openalex": "W1973264045",
+			"abstract": "The clustering of points into a given number of clusters so as to minimise the largest distance between two points of a cluster: an algorithm that picks the heads of the clusters one by one, each the point farthest from those already picked, and assigns every point to its nearest head, giving a solution within twice the optimum, and a proof that no polynomial-time algorithm comes closer unless P = NP.",
+			"abstract_source": "manual",
+			"keywords": [
+				"clustering",
+				"farthest-first traversal",
+				"approximation algorithms"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
 			"checked": false,
 			"open_access": false
 		},
@@ -32489,6 +32695,36 @@
 			"open_access": true
 		},
 		{
+			"key": "KH2021c",
+			"type": "article",
+			"title": "Bias in smart city governance: How socio-spatial disparities in 311 complaint behavior impact the fairness of data-driven decisions",
+			"authors": [
+				"Kontokosta, Constantine E.",
+				"Hong, Boyeong"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2021,
+			"journal": "Sustainable Cities and Society",
+			"volume": "64",
+			"pages": "102503",
+			"doi": "10.1016/j.scs.2020.102503",
+			"openalex": "W3092047133",
+			"abstract": "A study of the socio-spatial disparities in the complaints made to New York City's 311 and of how they affect the fairness of decisions that city agencies base on complaint data, with a model of the propensity of a neighbourhood to report a problem given the problem's actual occurrence.",
+			"abstract_source": "manual",
+			"keywords": [
+				"311",
+				"smart city governance",
+				"bias",
+				"complaint behaviour"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "KHA2024a",
 			"type": "misc",
 			"title": "Interpolations.jl: Fast, Flexible Interpolations",
@@ -34243,6 +34479,38 @@
 			"retrieved": "2026-11-12",
 			"checked": true,
 			"open_access": true
+		},
+		{
+			"key": "KWV1997a",
+			"type": "article",
+			"title": "Socioeconomic inequalities in health: Measurement, computation, and statistical inference",
+			"authors": [
+				"Kakwani, Nanak",
+				"Wagstaff, Adam",
+				"van Doorslaer, Eddy"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1997,
+			"journal": "Journal of Econometrics",
+			"volume": "77",
+			"number": "1",
+			"pages": "87-103",
+			"doi": "10.1016/S0304-4076(96)01807-6",
+			"openalex": "W2104590203",
+			"abstract": "The measurement of socioeconomic inequalities in health by the concentration index: its computation from grouped and from individual data, among them as twice the covariance between health and the fractional rank of individuals in the distribution of income, divided by mean health, its standard error, and tests of the differences between concentration indices.",
+			"abstract_source": "manual",
+			"keywords": [
+				"concentration index",
+				"inequality",
+				"health",
+				"statistical inference"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
 		},
 		{
 			"key": "KWW2022a",
@@ -40131,6 +40399,36 @@
 			"open_access": true
 		},
 		{
+			"key": "Min2016a",
+			"type": "article",
+			"title": "NYC 311: A Tract-Level Analysis of Citizen–Government Contacting in New York City",
+			"authors": [
+				"Minkoff, Scott L."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2016,
+			"journal": "Urban Affairs Review",
+			"volume": "52",
+			"number": "2",
+			"pages": "211-246",
+			"doi": "10.1177/1078087415577796",
+			"openalex": "W2045837898",
+			"abstract": "311 is a telephone and web service that allows residents of many cities to report nonemergency concerns and problems with city services to their local government. This article explores the Census-tract-level variation in 311 contacting volume within New York City. Drawing on previous research on citizen–government interaction, service delivery, and civic engagement, the article focuses on how contacting propensity and condition both explain spatial variations in contacting volume. These explanations are tested using indicators that describe the people who live and work in the space, the housing in the space, the economic development of the space, and the space’s representation in city government. 311 contacting is divided into three categories (government-provided goods, graffiti, and noise) that are separately analyzed using regression models that account for spatial and serial dependence. The article also discusses the theoretical and methodological challenges of using 311 data to understand the distribution of problems within a city.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"311",
+				"citizen-government contacting",
+				"New York City",
+				"census tracts"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "MKPAP...2020a",
 			"type": "article",
 			"title": "The Building Data Genome Project 2, energy meter data from the ASHRAE Great Energy Predictor III competition",
@@ -44730,6 +45028,31 @@
 			"abstract_source": "openalex",
 			"source": "manual",
 			"retrieved": "2026-11-25",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "NYC2026a",
+			"type": "misc",
+			"title": "311 Service Requests from 2020 to Present",
+			"authors": [
+				"NYC 311"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2010-to-Present/erm2-nwe9",
+			"abstract": "The service requests made to New York City's 311 that can be directed to specific agencies, updated daily on NYC Open Data: for each request its complaint type, descriptor, the agency it was routed to, its dates of creation and closing, its status and resolution, its location, community board and borough, and the channel through which it was made.",
+			"abstract_source": "manual",
+			"keywords": [
+				"311",
+				"service requests",
+				"New York City",
+				"open data"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
 			"checked": false,
 			"open_access": true
 		},
@@ -57895,6 +58218,37 @@
 			"open_access": true
 		},
 		{
+			"key": "TA1998a",
+			"type": "article",
+			"title": "Assessing Spatial Equity: An Evaluation of Measures of Accessibility to Public Playgrounds",
+			"authors": [
+				"Talen, Emily",
+				"Anselin, Luc"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1998,
+			"journal": "Environment and Planning A: Economy and Space",
+			"volume": "30",
+			"number": "4",
+			"pages": "595-613",
+			"doi": "10.1068/a300595",
+			"openalex": "W2171405196",
+			"abstract": "Geographical and political research on urban service delivery—who benefits and why—has proliferated during the past two decades. Overall, this literature is not characterized by a particular attention to the importance of method in drawing conclusions about spatial equity based on empirical studies. Specifically, there has been scant interest in the effect of geographic methodology on assessing the relationship between access and socioeconomic characteristics that are spatially defined. In this paper we take a spatial analytical perspective to evaluate the importance of methodology in assessing whether or not, or to what degree the distribution of urban public services is equitable. We approach this issue by means of an empirical case study of the spatial distribution of playgrounds in Tulsa, Oklahoma, relative to that of the targeted constituencies (children) and other socioeconomic indicators. In addition to the ‘traditional’ measure (count of facilities in an areal unit), we consider a potential measure (based on the gravity model), average travel distance, and distance to the nearest playground as indicators of accessibility. We find significant differences between the spatial patterns in these measures that are suggested by local indicators of spatial association and other techniques of exploratory spatial data analysis. The choice of access measure not only implies a particular treatment of spatial externalities but also affects conclusions about the existence of spatial mismatch and inequity.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"spatial equity",
+				"accessibility",
+				"public facilities",
+				"playgrounds"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "TB1997a",
 			"type": "book",
 			"title": "Numerical Linear Algebra",
@@ -58777,6 +59131,31 @@
 			"source": "crossref",
 			"retrieved": "2026-11-02",
 			"checked": true,
+			"open_access": true
+		},
+		{
+			"key": "TT2026a",
+			"type": "misc",
+			"title": "Socrata Open Data API (SODA): Queries using SODA",
+			"authors": [
+				"Tyler Technologies"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://dev.socrata.com/docs/queries/",
+			"abstract": "The documentation of the Socrata Open Data API: the SoQL clauses $select, $where, $group, $order, $limit and $offset with which the datasets of a Socrata open data portal are queried over HTTP, as JSON or CSV, and the paging of large results.",
+			"abstract_source": "manual",
+			"keywords": [
+				"Socrata",
+				"SODA",
+				"SoQL",
+				"open data API"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
 			"open_access": true
 		},
 		{
@@ -59750,6 +60129,56 @@
 			"keywords_source": "manual",
 			"source": "manual",
 			"retrieved": "2026-11-20",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "USCB2026b",
+			"type": "misc",
+			"title": "TIGERweb REST Services",
+			"authors": [
+				"United States Census Bureau"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://tigerweb.geo.census.gov/tigerwebmain/TIGERweb_restmapservice.html",
+			"abstract": "The REST map services of TIGERweb, the Census Bureau's web map of its TIGER geographic database: the boundaries of states, counties, census tracts, block groups and blocks and other geographies, with their codes, land and water areas and internal points, queried by attribute and returned as JSON or GeoJSON.",
+			"abstract_source": "manual",
+			"keywords": [
+				"TIGERweb",
+				"census tracts",
+				"boundaries",
+				"United States Census Bureau"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "USCB2026c",
+			"type": "misc",
+			"title": "American Community Survey 5-Year Table-Based Summary File",
+			"authors": [
+				"United States Census Bureau"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://www.census.gov/programs-surveys/acs/data/summary-file.html",
+			"abstract": "The table-based summary files of the American Community Survey: for each detailed table, as B19013 (median household income in the past 12 months) or B01003 (total population), a pipe-delimited file of the estimates and margins of error of every geography of the United States, from the nation to block groups, downloadable without an API key.",
+			"abstract_source": "manual",
+			"keywords": [
+				"American Community Survey",
+				"summary file",
+				"median household income",
+				"census tracts"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
 			"checked": false,
 			"open_access": true
 		},
@@ -61064,6 +61493,37 @@
 			"open_access": true
 		},
 		{
+			"key": "WBN2014a",
+			"type": "article",
+			"title": "Urban green space, public health, and environmental justice: The challenge of making cities ‘just green enough’",
+			"authors": [
+				"Wolch, Jennifer R.",
+				"Byrne, Jason",
+				"Newell, Joshua P."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2014,
+			"journal": "Landscape and Urban Planning",
+			"volume": "125",
+			"pages": "234-244",
+			"doi": "10.1016/j.landurbplan.2014.01.017",
+			"openalex": "W2054054553",
+			"abstract": "A review of research on urban green space, public health and environmental justice: the uneven access to green space of neighbourhoods by income and ethnicity, its benefits for health, and the risk that new green space raises property values and displaces the residents it was meant to serve, with the strategy of making cities 'just green enough'.",
+			"abstract_source": "manual",
+			"keywords": [
+				"urban green space",
+				"environmental justice",
+				"public health",
+				"parks"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "WC2026a",
 			"type": "misc",
 			"title": "Commons:When to use the PD-Art tag",
@@ -61922,6 +62382,38 @@
 			"retrieved": "2026-11-20",
 			"checked": false,
 			"open_access": true
+		},
+		{
+			"key": "WPV1991a",
+			"type": "article",
+			"title": "On the measurement of inequalities in health",
+			"authors": [
+				"Wagstaff, Adam",
+				"Paci, Pierella",
+				"van Doorslaer, Eddy"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1991,
+			"journal": "Social Science & Medicine",
+			"volume": "33",
+			"number": "5",
+			"pages": "545-557",
+			"doi": "10.1016/0277-9536(91)90212-U",
+			"openalex": "W2009288217",
+			"abstract": "A comparison of measures of inequality in health between socioeconomic groups, the range, the Gini coefficient, the pseudo-Lorenz curve, the index of dissimilarity, the slope and relative indices of inequality and the concentration index, by whether they reflect the socioeconomic dimension of inequalities in health, include the whole population and are sensitive to changes in the distribution of the population across groups.",
+			"abstract_source": "manual",
+			"keywords": [
+				"concentration index",
+				"inequality",
+				"health",
+				"measurement"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
 		},
 		{
 			"key": "WR2015a",
