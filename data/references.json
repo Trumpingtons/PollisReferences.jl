@@ -1746,6 +1746,40 @@
 			"open_access": true
 		},
 		{
+			"key": "APRS1998a",
+			"type": "techreport",
+			"title": "Crop Evapotranspiration: Guidelines for Computing Crop Water Requirements",
+			"authors": [
+				"Allen, Richard G.",
+				"Pereira, Luis S.",
+				"Raes, Dirk",
+				"Smith, Martin"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1998,
+			"publisher": "Food and Agriculture Organization of the United Nations",
+			"address": "Rome",
+			"institution": "FAO Irrigation and Drainage Paper 56",
+			"isbn": "9251042195",
+			"url": "https://www.fao.org/4/x0490e/x0490e00.htm",
+			"openalex": "W1487923163",
+			"abstract": "(First edition: 1998, this reprint: 2004). This publication presents an updated procedure for calculating reference and crop evapotranspiration from meteorological data and crop coefficients. The procedure, first presented in FAO Irrigation and Drainage Paper No. 24, Crop water requirements, in 1977, allows estimation of the amount of water used by a crop, taking into account the effect of the climate and the crop characteristics. The publication incorporates advances in research and more accurate procedures for determining crop water use as recommended by a panel of high-level experts organised by FAO in May 1990. The first part of the guidelines includes procedures for determining reference crop evapotranspiration according to the FAO Penman-Monteith method. These are followed by updated procedures for estimating the evapotranspiration of different crops for different growth stages and ecological conditions.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"evapotranspiration",
+				"FAO Penman-Monteith",
+				"crop coefficient",
+				"irrigation",
+				"soil water balance"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "AR1949a",
 			"type": "article",
 			"title": "Estimation of the Parameters of a Single Equation in a Complete System of Stochastic Equations",
@@ -26072,6 +26106,79 @@
 			"openalex": "W4399637217"
 		},
 		{
+			"key": "HBBHH...2020a",
+			"type": "article",
+			"title": "The ERA5 global reanalysis",
+			"authors": [
+				"Hersbach, Hans",
+				"Bell, Bill",
+				"Berrisford, Paul",
+				"Hirahara, Shoji",
+				"Horányi, András",
+				"Muñoz-Sabater, Joaquín",
+				"Nicolas, Julien",
+				"Peubey, Carole",
+				"Radu, Raluca",
+				"Schepers, Dinand",
+				"Simmons, Adrian",
+				"Soci, Cornel",
+				"Abdalla, Saleh",
+				"Abellan, Xavier",
+				"Balsamo, Gianpaolo",
+				"Bechtold, Peter",
+				"Biavati, Gionata",
+				"Bidlot, Jean",
+				"Bonavita, Massimo",
+				"De Chiara, Giovanna",
+				"Dahlgren, Per",
+				"Dee, Dick",
+				"Diamantakis, Michail",
+				"Dragani, Rossana",
+				"Flemming, Johannes",
+				"Forbes, Richard",
+				"Fuentes, Manuel",
+				"Geer, Alan",
+				"Haimberger, Leo",
+				"Healy, Sean",
+				"Hogan, Robin J.",
+				"Hólm, Elías",
+				"Janisková, Marta",
+				"Keeley, Sarah",
+				"Laloyaux, Patrick",
+				"Lopez, Philippe",
+				"Lupu, Cristina",
+				"Radnoti, Gabor",
+				"de Rosnay, Patricia",
+				"Rozum, Iryna",
+				"Vamborg, Freja",
+				"Villaume, Sebastien",
+				"Thépaut, Jean-Noël"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2020,
+			"journal": "Quarterly Journal of the Royal Meteorological Society",
+			"volume": "146",
+			"number": "730",
+			"pages": "1999-2049",
+			"doi": "10.1002/qj.3803",
+			"openalex": "W3025949386",
+			"abstract": "Within the Copernicus Climate Change Service (C3S), ECMWF is producing the ERA5 reanalysis which, once completed, will embody a detailed record of the global atmosphere, land surface and ocean waves from 1950 onwards. This new reanalysis replaces the ERA‐Interim reanalysis (spanning 1979 onwards) which was started in 2006. ERA5 is based on the Integrated Forecasting System (IFS) Cy41r2 which was operational in 2016. ERA5 thus benefits from a decade of developments in model physics, core dynamics and data assimilation. In addition to a significantly enhanced horizontal resolution of 31 km, compared to 80 km for ERA‐Interim, ERA5 has hourly output throughout, and an uncertainty estimate from an ensemble (3‐hourly at half the horizontal resolution). This paper describes the general set‐up of ERA5, as well as a basic evaluation of characteristics and performance, with a focus on the dataset from 1979 onwards which is currently publicly available. Re‐forecasts from ERA5 analyses show a gain of up to one day in skill with respect to ERA‐Interim. Comparison with radiosonde and PILOT data prior to assimilation shows an improved fit for temperature, wind and humidity in the troposphere, but not the stratosphere. A comparison with independent buoy data shows a much improved fit for ocean wave height. The uncertainty estimate reflects the evolution of the observing systems used in ERA5. The enhanced temporal and spatial resolution allows for a detailed evolution of weather systems. For precipitation, global‐mean correlation with monthly‐mean GPCP data is increased from 67% to 77%. In general, low‐frequency variability is found to be well represented and from 10 hPa downwards general patterns of anomalies in temperature match those from the ERA‐Interim, MERRA‐2 and JRA‐55 reanalyses.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"reanalysis",
+				"ERA5",
+				"climate",
+				"data assimilation",
+				"Copernicus Climate Change Service"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "HBBZM...2021a",
 			"type": "inproceedings",
 			"title": "Measuring Massive Multitask Language Understanding",
@@ -28236,6 +28343,38 @@
 			"open_access": true
 		},
 		{
+			"key": "HSS1982a",
+			"type": "article",
+			"title": "Techniques of Trend Analysis for Monthly Water Quality Data",
+			"authors": [
+				"Hirsch, Robert M.",
+				"Slack, James R.",
+				"Smith, Richard A."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1982,
+			"journal": "Water Resources Research",
+			"volume": "18",
+			"number": "1",
+			"pages": "107-121",
+			"doi": "10.1029/wr018i001p00107",
+			"openalex": "W2137595065",
+			"abstract": "Some of the characteristics that complicate the analysis of water quality time series are non‐normal distributions, seasonality, flow relatedness, missing values, values below the limit of detection, and serial correlation. Presented here are techniques that are suitable in the face of the complications listed above for the exploratory analysis of monthly water quality data for monotonie trends. The first procedure described is a nonparametric test for trend applicable to data sets with seasonality, missing values, or values reported as ‘less than’: the seasonal Kendall test. Under realistic stochastic processes (exhibiting seasonality, skewness, and serial correlation), it is robust in comparison to parametric alternatives, although neither the seasonal Kendall test nor the alternatives can be considered an exact test in the presence of serial correlation. The second procedure, the seasonal Kendall slope estimator, is an estimator of trend magnitude. It is an unbiased estimator of the slope of a linear trend and has considerably higher precision than a regression estimator where data are highly skewed but somewhat lower precision where the data are normal. The third procedure provides a means for testing for change over time in the relationship between constituent concentration and flow, thus avoiding the problem of identifying trends in water quality that are artifacts of the particular sequence of discharges observed (e.g., drought effects). In this method a flow‐adjusted concentration is defined as the residual (actual minus conditional expectation) based on a regression of concentration on some function of discharge. These flow‐adjusted concentrations, which may also be seasonal and non‐normal, can then be tested for trend by using the seasonal Kendall test.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"trend analysis",
+				"seasonal Kendall test",
+				"water quality",
+				"time series"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "HSS2004a",
 			"type": "article",
 			"title": "Canonical Correlation Analysis: An Overview with Application to Learning Methods",
@@ -28449,6 +28588,87 @@
 			"retrieved": "2026-12-03",
 			"checked": false,
 			"open_access": true
+		},
+		{
+			"key": "Hub2026b",
+			"type": "misc",
+			"title": "API Piézométrie",
+			"authors": [
+				"Hub'Eau"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://hubeau.eaufrance.fr/page/api-piezometrie",
+			"abstract": "Les données de l'API \"Piézométrie\" sont issues du portail ADES (portail national d'accès aux données sur les eaux souterraines). Elles portent sur les mesures de piézométrie (niveau d'eau dans les nappes d'eau souterraine), France entière, en provenance de tous les partenaires du système d'information sur l'eau. Les mises à jour de la banque ADES sont intégrées quotidiennement à l'API. Les données sont exprimées en mètres NGF pour les niveaux (ou cotes) ; en mètres par rapport au repère de mesure pour les profondeurs.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"groundwater",
+				"piezometry",
+				"ADES",
+				"France",
+				"open data"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-03",
+			"note": "Dataset, updated continuously"
+		},
+		{
+			"key": "Hub2026c",
+			"type": "misc",
+			"title": "API Hydrométrie",
+			"authors": [
+				"Hub'Eau"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://hubeau.eaufrance.fr/page/api-hydrometrie",
+			"abstract": "Les données de l'API \"Hydrométrie\" sont issues de la plate-forme HYDRO Centrale (PHyC), opérée par le Service Central Vigicrues. L'API permet d'interroger le référentiel hydrométrique (sites et stations d'observations du réseau français de mesures) ainsi que les observations de hauteur d'eau et de débit. Depuis le 24 novembre 2021, deux types d'observations élaborées (débits moyens journaliers et débits moyens mensuels) sont disponibles sur tout l'historique (depuis 1900 pour certaines stations).",
+			"abstract_source": "publisher",
+			"keywords": [
+				"river flow",
+				"hydrometry",
+				"streamflow",
+				"France",
+				"open data"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-03",
+			"note": "Dataset, updated continuously"
+		},
+		{
+			"key": "Hub2026d",
+			"type": "misc",
+			"title": "API Prélèvements en eau",
+			"authors": [
+				"Hub'Eau"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://hubeau.eaufrance.fr/page/api-prelevements-eau",
+			"abstract": "L'API Prélèvements en eau fournit des informations sur les volumes annuels directement prélevés sur la ressource en eau, déclinés par localisation et catégorie d'usage de l'eau. Les données sont issues de la Banque Nationale des Prélèvements quantitatifs en Eau (BNPE) et de la gestion des redevances par les agences et offices de l'eau : les volumes prélevés pour des usages exonérés de redevance ne sont pas connus ; les petits volumes de prélèvement sont peu connus (les volumes inférieurs à 10 000 m3 n'étant pas déclarés au titre de la redevance pour prélèvement).",
+			"abstract_source": "publisher",
+			"keywords": [
+				"water withdrawals",
+				"irrigation",
+				"BNPE",
+				"France",
+				"open data"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-03",
+			"note": "Dataset, updated continuously"
 		},
 		{
 			"key": "HW1987a",
@@ -32630,6 +32850,32 @@
 			"open_access": true
 		},
 		{
+			"key": "Ken1975a",
+			"type": "book",
+			"title": "Rank Correlation Methods",
+			"authors": [
+				"Kendall, Maurice G."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1975,
+			"edition": "4",
+			"publisher": "Charles Griffin",
+			"address": "London",
+			"abstract": "The fourth edition of Kendall's book on the theory and use of rank correlation, among them Kendall's tau, its distribution and tests of significance, with ties.",
+			"abstract_source": "manual",
+			"keywords": [
+				"rank correlation",
+				"Kendall tau",
+				"nonparametric statistics"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "KES2001a",
 			"type": "book",
 			"title": "Swarm Intelligence",
@@ -35900,6 +36146,32 @@
 			"open_access": true
 		},
 		{
+			"key": "Lan2017a",
+			"type": "techreport",
+			"title": "Fiche 6.3 : Débit caractéristique d'étiage par corrélation linéaire",
+			"authors": [
+				"Lang, Michel"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2017,
+			"institution": "Document associé à la Charte Qualité de l'hydrométrie 2017, chapitre 6",
+			"url": "https://ofb.gouv.fr/sites/ofb-gouv-fr/files/pdf/Fiche%206-3-etiage_VF.pdf",
+			"abstract": "Le débit moyen mensuel minimum annuel de fréquence quinquennale sèche (couramment noté QMNA5) est, avec le dixième du module, un indicateur statistique relatif aux étiages, officiellement défini dans la réglementation française sur l'eau (cf. article R214-1 du code de l'environnement). La connaissance du QMNA5 reste réduite le long du réseau hydrographique car elle requiert l'existence de chroniques longues (de plus de 25 ans) pour calculer cette grandeur de manière fiable.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"low flows",
+				"QMNA5",
+				"hydrometry",
+				"France"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "LB1978a",
 			"type": "article",
 			"title": "On a measure of lack of fit in time series models",
@@ -38026,6 +38298,37 @@
 			"open_access": true
 		},
 		{
+			"key": "LS2002a",
+			"type": "article",
+			"title": "A Drought Climatology for Europe",
+			"authors": [
+				"Lloyd-Hughes, Benjamin",
+				"Saunders, Mark A."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2002,
+			"journal": "International Journal of Climatology",
+			"volume": "22",
+			"number": "13",
+			"pages": "1571-1592",
+			"doi": "10.1002/joc.846",
+			"openalex": "W1996836686",
+			"abstract": "We present a high spatial resolution, multi‐temporal climatology for the incidence of 20th century European drought. The climatology provides, for a given location or region, the time series of drought strength, the number, the mean duration, and the maximum duration of droughts of a given intensity, and the trend in drought incidence. The drought climatology is based on monthly standardized precipitation indices (SPIs) calculated on a 0.5° grid over the European region 35–70 °N and 35 °E–10 °W at time scales of 3, 6, 9, 12, 18, and 24 months for the period 1901–99. The standardized property facilitates the quantitative comparison of drought incidence at different locations and over different time scales. The standardization procedure (probability transformation) has been tested rigorously assuming normal, log–normal, and gamma statistics for precipitation. Near equivalence is demonstrated between the Palmer drought severity index (PDSI) and SPIs on time scales of 9 to 12 months. The mean number and duration by grid cell of extreme European drought events (SPI ≤ −2) on a time scale of 12 months is 6 ± 2 months and 27 ± 8 months respectively. The mean maximum drought duration is 48 ± 17 months. Trends in SPI and PDSI values indicate that the proportion of Europe experiencing extreme and/or moderate drought conditions has changed insignificantly during the 20th century. We hope the climatology will provide a useful resource for assessing both the regional vulnerability to drought and the seasonal predictability of the phenomenon. Copyright © 2002 Royal Meteorological Society.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"drought",
+				"Standardized Precipitation Index",
+				"Europe",
+				"climatology"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "LS2017a",
 			"type": "inproceedings",
 			"title": "Targeted property-based testing",
@@ -39723,6 +40026,33 @@
 			"open_access": true
 		},
 		{
+			"key": "Man1945a",
+			"type": "article",
+			"title": "Nonparametric Tests Against Trend",
+			"authors": [
+				"Mann, Henry B."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1945,
+			"journal": "Econometrica",
+			"volume": "13",
+			"number": "3",
+			"pages": "245-259",
+			"doi": "10.2307/1907187",
+			"openalex": "W2318680928",
+			"keywords": [
+				"trend test",
+				"nonparametric statistics",
+				"rank correlation"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "MAPKW...2024a",
 			"type": "article",
 			"title": "2021 Amazon Last Mile Routing Research Challenge: Data Set",
@@ -40372,6 +40702,36 @@
 			"retrieved": "2026-10-23",
 			"checked": false,
 			"open_access": true
+		},
+		{
+			"key": "MDK1993a",
+			"type": "inproceedings",
+			"title": "The Relationship of Drought Frequency and Duration to Time Scales",
+			"authors": [
+				"McKee, Thomas B.",
+				"Doesken, Nolan J.",
+				"Kleist, John"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1993,
+			"booktitle": "Proceedings of the 8th Conference on Applied Climatology",
+			"publisher": "American Meteorological Society",
+			"pages": "179-184",
+			"openalex": "W2153179024",
+			"abstract": "Five practical issues become important in any analysis of drought. These include: 1) time scale, 2) probability, 3) precipitation deficit, 4) application of the definition to precipitation and to the five water supply variables, and 5) the relationship of the definition to the impacts of drought. Frequency, duration and intensity of drought all become functions that depend on the implicitly or explicitly established time scales. Our experience in providing drought information to a collection of decision makers in Colorado is that they have a need for current conditions expressed in terms of probability, water deficit, and water supply as a percent of average using recent climatic history (the last 30 to 100 years) as the basis for comparison. No single drought definition or analysis method has emerged that addresses all these issues well.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"drought",
+				"Standardized Precipitation Index",
+				"time scales",
+				"precipitation deficit"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
 		},
 		{
 			"key": "MDSG2020a",
@@ -46076,6 +46436,32 @@
 			"open_access": true
 		},
 		{
+			"key": "OFB2026a",
+			"type": "misc",
+			"title": "Débit moyen minimal annuel (Minimum annual mean flow), Glossaire eau, milieu marin et biodiversité",
+			"authors": [
+				"Office français de la biodiversité"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://glossaire.eauetbiodiversite.fr/en/concept/minimum-annual-mean-flow",
+			"abstract": "Minimum annual mean flow calculated for n consecutive days. The VCN3 is used to characterize a situation of severe low water over a short period (3 days). The VCN30 gives information on the minimum resource over a month. Unlike low-flow (QMNA), it is calculated over a period of any 30 consecutive days. Using a sample of values of a parameter (e.g. VCN3), we calculate, for certain return periods, the statistic values of this parameter (e.g. biennial VCN3 or 2 years). Source: according to SCHAPI.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"low flows",
+				"VCN3",
+				"QMNA",
+				"hydrology",
+				"France"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-03"
+		},
+		{
 			"key": "OG1995a",
 			"type": "article",
 			"title": "Local Spatial Autocorrelation Statistics: Distributional Issues and an Application",
@@ -46659,6 +47045,33 @@
 			"retrieved": "2026-11-26",
 			"checked": false,
 			"open_access": true
+		},
+		{
+			"key": "Ope2026b",
+			"type": "misc",
+			"title": "Historical Weather API",
+			"authors": [
+				"Open-Meteo"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://open-meteo.com/en/docs/historical-weather-api",
+			"note": "Dataset, updated continuously",
+			"abstract": "Gap-free and consistent historical weather data using weather reanalysis from ERA5 (0.25°, from 1940) and ERA5-Land (0.1°, from 1950) and ECMWF IFS (9 km, from 2017). ERA5 is global, of 0.25° (~25 km), hourly, from 1940 to the present, and updated daily with 5 days delay.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"weather",
+				"reanalysis",
+				"ERA5",
+				"precipitation",
+				"API"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-03"
 		},
 		{
 			"key": "OSC2015a",
@@ -54394,6 +54807,36 @@
 			"keywords_source": "manual"
 		},
 		{
+			"key": "Sen1968a",
+			"type": "article",
+			"title": "Estimates of the Regression Coefficient Based on Kendall's Tau",
+			"authors": [
+				"Sen, Pranab Kumar"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1968,
+			"journal": "Journal of the American Statistical Association",
+			"volume": "63",
+			"number": "324",
+			"pages": "1379-1389",
+			"doi": "10.1080/01621459.1968.10480934",
+			"openalex": "W2018764772",
+			"abstract": "The least squares estimator of a regression coefficient β is vulnerable to gross errors and the associated confidence interval is, in addition, sensitive to non-normality of the parent distribution. In this paper, a simple and robust (point as well as interval) estimator of β based on Kendall's [6] rank correlation tau is studied. The point estimator is the median of the set of slopes (Yj - Yi )/(tj-ti ) joining pairs of points with ti ≠ ti , and is unbiased. The confidence interval is also determined by two order statistics of this set of slopes. Various properties of these estimators are studied and compared with those of the least squares and some other nonparametric estimators.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"robust regression",
+				"Kendall tau",
+				"slope estimator",
+				"nonparametric statistics"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "SF2016a",
 			"type": "article",
 			"title": "The Multiple Testing Issue in Geographically Weighted Regression",
@@ -54732,6 +55175,37 @@
 			"legacy_key": "silver2018",
 			"source": "crossref",
 			"retrieved": "2026-10-23",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "SHW2012a",
+			"type": "techreport",
+			"title": "Standardized Precipitation Index User Guide",
+			"authors": [
+				"Svoboda, Mark",
+				"Hayes, Michael",
+				"Wood, Deborah"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2012,
+			"publisher": "World Meteorological Organization",
+			"address": "Geneva",
+			"institution": "WMO-No. 1090",
+			"isbn": "9789263110916",
+			"url": "https://library.wmo.int/idurl/4/39629",
+			"abstract": "The SPI is based on the probability of precipitation for any time scale. The probability of observed precipitation is then transformed into an index. Precipitation is the only input parameter. The SPI can be computed for different time scales, provide early warning of drought and help assess drought severity. This SPI user guide describes how to calculate and use the SPI, with its classification of values and the definition of a drought event.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"drought",
+				"Standardized Precipitation Index",
+				"drought monitoring",
+				"precipitation"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
 			"checked": false,
 			"open_access": true
 		},
@@ -55195,6 +55669,34 @@
 			"retrieved": "2026-11-20",
 			"checked": false,
 			"open_access": true
+		},
+		{
+			"key": "Sma2001a",
+			"type": "article",
+			"title": "Low Flow Hydrology: A Review",
+			"authors": [
+				"Smakhtin, V. U."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2001,
+			"journal": "Journal of Hydrology",
+			"volume": "240",
+			"number": "3-4",
+			"pages": "147-186",
+			"doi": "10.1016/s0022-1694(00)00340-1",
+			"openalex": "W2142936519",
+			"keywords": [
+				"low flows",
+				"flow-duration curve",
+				"drought",
+				"streamflow"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
 		},
 		{
 			"key": "SMLC2026a",
@@ -55678,6 +56180,38 @@
 			"source": "crossref",
 			"retrieved": "2026-11-02",
 			"checked": true,
+			"open_access": false
+		},
+		{
+			"key": "SR2006a",
+			"type": "article",
+			"title": "Soil Water Characteristic Estimates by Texture and Organic Matter for Hydrologic Solutions",
+			"authors": [
+				"Saxton, K. E.",
+				"Rawls, W. J."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2006,
+			"journal": "Soil Science Society of America Journal",
+			"volume": "70",
+			"number": "5",
+			"pages": "1569-1578",
+			"doi": "10.2136/sssaj2005.0117",
+			"openalex": "W2083735459",
+			"abstract": "Hydrologic analyses often involve the evaluation of soil water infiltration, conductivity, storage, and plant‐water relationships. To define the hydrologic soil water effects requires estimating soil water characteristics for water potential and hydraulic conductivity using soil variables such as texture, organic matter (OM), and structure. Field or laboratory measurements are difficult, costly, and often impractical for many hydrologic analyses. Statistical correlations between soil texture, soil water potential, and hydraulic conductivity can provide estimates sufficiently accurate for many analyses and decisions. This study developed new soil water characteristic equations from the currently available USDA soil database using only the readily available variables of soil texture and OM. These equations are similar to those previously reported by Saxton et al. but include more variables and application range. They were combined with previously reported relationships for tensions and conductivities and the effects of density, gravel, and salinity to form a comprehensive predictive system of soil water characteristics for agricultural water management and hydrologic analyses. Verification was performed using independent data sets for a wide range of soil textures. The predictive system was programmed for a graphical computerized model to provide easy application and rapid solutions and is available at http://hydrolab.arsusda.gov/soilwater/Index.htm",
+			"abstract_source": "openalex",
+			"keywords": [
+				"soil water",
+				"pedotransfer functions",
+				"field capacity",
+				"wilting point",
+				"soil texture"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
 			"open_access": false
 		},
 		{
@@ -58908,6 +59442,36 @@
 			"open_access": true
 		},
 		{
+			"key": "Tho1958a",
+			"type": "article",
+			"title": "A Note on the Gamma Distribution",
+			"authors": [
+				"Thom, H. C. S."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1958,
+			"journal": "Monthly Weather Review",
+			"volume": "86",
+			"number": "4",
+			"pages": "117-122",
+			"doi": "10.1175/1520-0493(1958)086<0117:anotgd>2.0.co;2",
+			"openalex": "W2012402158",
+			"abstract": "The general properties of the gamma distribution, which has several applications in meteorology, are discussed. A short review of the general properties of good statistical estimators is given. This is applied to the gamma distribution to show that the maximum likelihood estimators are jointly sufficient. A new, simple approximation of the likelihood solutions is given, and the efficiency of the fitting procedure is computed.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"gamma distribution",
+				"maximum likelihood",
+				"precipitation",
+				"climatology"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "TIONM...2014a",
 			"type": "article",
 			"title": "Precise Global DEM Generation by ALOS PRISM",
@@ -60889,6 +61453,37 @@
 			"source": "manual",
 			"retrieved": "2026-10-31",
 			"checked": true
+		},
+		{
+			"key": "VF1994a",
+			"type": "article",
+			"title": "Flow-Duration Curves. I: New Interpretation and Confidence Intervals",
+			"authors": [
+				"Vogel, Richard M.",
+				"Fennessey, Neil M."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1994,
+			"journal": "Journal of Water Resources Planning and Management",
+			"volume": "120",
+			"number": "4",
+			"pages": "485-504",
+			"doi": "10.1061/(asce)0733-9496(1994)120:4(485)",
+			"openalex": "W2057385875",
+			"abstract": "A flow‐duration curve (FDC) is simply the complement of the cumulative distribution function of daily, weekly, monthly (or some other time interval of) streamflow. Applications of FDCs include, but are not limited to, hydropower planning, water‐quality management, river and reservoir sedimentation studies, habitat suitability, and low‐flow augmentation. Although FDCs have a long and rich history in the field of hydrology, they are sometimes criticized because, traditionally, their interpretation depends on the particular period of record on which they are based. If one considers n individual FDCs, each corresponding to one of the individual n years of record, then one may treat those n annual FDCs in much the same way one treats a sequence of annual maximum or annual minimum streamflows. This new annual‐based interpretation enables confidence intervals and recurrence intervals to be associated with FDCs in a nonparametric framework.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"flow-duration curve",
+				"streamflow",
+				"quantiles",
+				"confidence intervals"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
 		},
 		{
 			"key": "VFWHB2019a",
@@ -64855,6 +65450,33 @@
 			],
 			"keywords_source": "openalex",
 			"retrieved": "2026-11-18",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "Zip2024a",
+			"type": "misc",
+			"title": "Open-Meteo.com Weather API",
+			"authors": [
+				"Zippenfenig, Patrick"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2024,
+			"publisher": "Zenodo",
+			"doi": "10.5281/zenodo.7970649",
+			"url": "https://github.com/open-meteo/open-meteo",
+			"abstract": "Free Weather Forecast API for non-commercial use",
+			"abstract_source": "github",
+			"keywords": [
+				"weather API",
+				"reanalysis",
+				"ERA5",
+				"open data"
+			],
+			"keywords_source": "manual",
+			"source": "datacite",
+			"retrieved": "2026-12-03",
 			"checked": false,
 			"open_access": true
 		},
