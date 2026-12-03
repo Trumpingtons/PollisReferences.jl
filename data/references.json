@@ -4068,6 +4068,34 @@
 			"keywords_source": "pdf"
 		},
 		{
+			"key": "Bez1981a",
+			"type": "book",
+			"title": "Pattern Recognition with Fuzzy Objective Function Algorithms",
+			"authors": [
+				"Bezdek, James C."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1981,
+			"publisher": "Springer",
+			"doi": "10.1007/978-1-4757-0450-1",
+			"url": "https://doi.org/10.1007/978-1-4757-0450-1",
+			"openalex": "W2113076747",
+			"abstract": "A book on fuzzy clustering by objective functions: the fuzzy c-means algorithm, its convergence, and measures of the validity of a fuzzy partition, among them the partition coefficient and the partition entropy.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"fuzzy c-means",
+				"fuzzy clustering",
+				"partition coefficient",
+				"partition entropy"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "BFB2015a",
 			"type": "article",
 			"title": "Numerical Analysis",
@@ -20109,6 +20137,41 @@
 			"open_access": false
 		},
 		{
+			"key": "FKSDW...2004a",
+			"type": "article",
+			"title": "Management Zone Analyst (MZA)",
+			"authors": [
+				"Fridgen, Jon J.",
+				"Kitchen, Newell R.",
+				"Sudduth, Kenneth A.",
+				"Drummond, Scott T.",
+				"Wiebold, William J.",
+				"Fraisse, Clyde W."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2004,
+			"journal": "Agronomy Journal",
+			"volume": "96",
+			"number": "1",
+			"pages": "100-108",
+			"doi": "10.2134/agronj2004.0100",
+			"openalex": "W2020909248",
+			"abstract": "Producers using site-specific crop management (SSCM) have a need for strategies to delineate areas within fields to which management can be tailored. These areas are often referred to as management zones Quick and automated procedures are desirable for creating management zones and for testing the question of the number of zones to create. A software program called Management Zone Analyst (MZA) was developed using a fuzzy c-means unsupervised clustering algorithm that assigns field information into like classes, or potential management zones. An advantage of MZA over many other software programs is that it provides concurrent output for a range of cluster numbers so that the user can evaluate how many management zones should be used. Management Zone Analyst was developed using Microsoft Visual Basic 6.0 and operates on any computer with Microsoft Windows (95 or newer). Concepts and theory behind MZA are presented as are the sequential steps of the program. Management Zone Analyst calculates descriptive statistics, performs the unsupervised fuzzy classification procedure for a range of cluster numbers, and provides the user with two performance indices [fuzziness performance index (FPI) and normalized classification entropy (NCE)] to aid in deciding how many clusters are most appropriate for creating management zones. Example MZA output is provided for two Missouri claypan soil fields using soil electrical conductivity, slope, and elevation as clustering variables. Management Zone Analyst performance indices indicated that one field should be divided into either two (using NCE) or four (using FPI) management zones and the other field should be divided into four (using NCE or FPI) management zones.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"management zones",
+				"fuzzy c-means",
+				"precision agriculture",
+				"number of zones"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "FL2002a",
 			"type": "article",
 			"title": "Nonlinear Programming without a Penalty Function",
@@ -23005,6 +23068,35 @@
 			"retrieved": "2026-11-27",
 			"checked": false,
 			"open_access": true
+		},
+		{
+			"key": "GM1994a",
+			"type": "article",
+			"title": "Spectral Reflectance Changes Associated with Autumn Senescence of Aesculus hippocastanum L. and Acer platanoides L. Leaves. Spectral Features and Relation to Chlorophyll Estimation",
+			"authors": [
+				"Gitelson, Anatoly",
+				"Merzlyak, Mark N."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1994,
+			"journal": "Journal of Plant Physiology",
+			"volume": "143",
+			"number": "3",
+			"pages": "286-292",
+			"doi": "10.1016/s0176-1617(11)81633-0",
+			"openalex": "W1985555755",
+			"keywords": [
+				"red edge",
+				"chlorophyll",
+				"vegetation index",
+				"leaf reflectance"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
 		},
 		{
 			"key": "GMBAJ...2020a",
@@ -30207,6 +30299,32 @@
 			"open_access": true
 		},
 		{
+			"key": "IGN2026c",
+			"type": "misc",
+			"title": "Registre parcellaire graphique (RPG)",
+			"authors": [
+				"Institut national de l'information géographique et forestière"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://geoservices.ign.fr/rpg",
+			"note": "Dataset, a vintage each year",
+			"abstract": "The Registre parcellaire graphique (RPG) is the database of the agricultural parcels that farmers in France declare each year for the aid of the Common Agricultural Policy, published anonymised by IGN. From 2015 it gives each parcel's outline, area, declared crop and crop group, a vintage for each year, under the Licence Ouverte Etalab 2.0; the vintages are also served by the WFS of IGN's Géoplateforme.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"agricultural parcels",
+				"crops",
+				"common agricultural policy",
+				"France"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-03"
+		},
+		{
 			"key": "IGR2024a",
 			"type": "inproceedings",
 			"title": "Hybrid Symbolic-Numeric and Numerically-Assisted Symbolic Integration",
@@ -30666,6 +30784,32 @@
 			"retrieved": "2026-11-02",
 			"checked": true,
 			"open_access": false
+		},
+		{
+			"key": "ISRIC2026a",
+			"type": "misc",
+			"title": "SoilGrids: Web Coverage Services",
+			"authors": [
+				"ISRIC – World Soil Information"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://maps.isric.org/",
+			"note": "Dataset, version 2.0",
+			"abstract": "SoilGrids is ISRIC's system of global maps of soil properties on cells of 250 m, predicted by machine learning from soil profiles and environmental covariates, for six standard depths down to 2 m: for each property the mean, the median and the 0.05 and 0.95 quantiles of the prediction. The maps are served without an account as OGC Web Coverage Services and as Cloud-Optimised GeoTIFFs, under CC BY 4.0.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"soil properties",
+				"digital soil mapping",
+				"soil texture",
+				"soil organic carbon"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-03"
 		},
 		{
 			"key": "ITLFO...2020a",
@@ -36559,6 +36703,40 @@
 			"retrieved": "2026-11-18",
 			"checked": false,
 			"open_access": true
+		},
+		{
+			"key": "LHLQO2006a",
+			"type": "article",
+			"title": "Adaptation of a crop sequence indicator based on a land parcel management system",
+			"authors": [
+				"Leteinturier, B.",
+				"Herman, J. L.",
+				"de Longueville, F.",
+				"Quintin, L.",
+				"Oger, R."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2006,
+			"journal": "Agriculture, Ecosystems & Environment",
+			"volume": "112",
+			"number": "4",
+			"pages": "324-334",
+			"doi": "10.1016/j.agee.2005.07.011",
+			"openalex": "W2091675565",
+			"abstract": "The agro-environmental advantages of a good crop sequence system are widely recognised. Crop rotation is considered to be a cornerstone of 'integrated farming', particularly in view of its ability to maintain soil fertility and increase productivity. This paper focuses initially on the implementation of a crop sequence indicator (using a Geographic Information System allowing successive land parcel plans to be superimposed) developed using the Indigo method [Bockstaller, C., Girardin, P., 1996. The crop sequence indicator: a tool to evaluate crop rotations in relation to the requirements of integrated Arable Farming Systems. Aspects Appl. Biol. 47, 405-408] and it then discusses possible improvements and adaptations of this indicator to pedoclimatic conditions that differ from the original ones. An illustration of both these aspects is provided by the example of Wallonia in Belgium. The results were mapped for the whole Walloon region, allowing many common rotation types to be assessed from an agro-environmental perspective. A system enabling the regional authorities to monitor and, above all, to promote ways of managing crop sequences that are compatible with environmental protection is put forward for the Agricultural Areas concerned.",
+			"abstract_source": "europepmc",
+			"keywords": [
+				"crop sequence",
+				"crop rotation",
+				"land parcel identification system",
+				"agri-environmental indicator"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
 		},
 		{
 			"key": "LHPHE...2015a",
@@ -42935,6 +43113,36 @@
 			"checked": true
 		},
 		{
+			"key": "Mul2013a",
+			"type": "article",
+			"title": "Twenty five years of remote sensing in precision agriculture: Key advances and remaining knowledge gaps",
+			"authors": [
+				"Mulla, David J."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2013,
+			"journal": "Biosystems Engineering",
+			"volume": "114",
+			"number": "4",
+			"pages": "358-371",
+			"doi": "10.1016/j.biosystemseng.2012.08.009",
+			"openalex": "W2038782607",
+			"abstract": "Precision agriculture dates back to the middle of the 1980's. Remote sensing applications in precision agriculture began with sensors for soil organic matter, and have quickly diversified to include satellite, aerial, and hand held or tractor mounted sensors. Wavelengths of electromagnetic radiation initially focused on a few key visible or near infrared bands. Today, electromagnetic wavelengths in use range from the ultraviolet to microwave portions of the spectrum, enabling advanced applications such as light detection and ranging (LiDAR), fluorescence spectroscopy, and thermal spectroscopy, along with more traditional applications in the visible and near infrared portions of the spectrum. Spectral bandwidth has decreased dramatically with the advent of hyperspectral remote sensing, allowing improved analysis of specific compounds, molecular interactions, crop stress, and crop biophysical or biochemical characteristics. A variety of spectral indices now exist for various precision agriculture applications, rather than a focus on only normalised difference vegetation indices. Spatial resolution of aerial and satellite remote sensing imagery has improved from 100's of m to sub-metre accuracy, allowing evaluation of soil and crop properties at fine spatial resolution at the expense of increased data storage and processing requirements. Temporal frequency of remote sensing imagery has also improved dramatically. At present there is considerable interest in collecting remote sensing data at multiple times in order to conduct near real time soil, crop and pest management.",
+			"abstract_source": "europepmc",
+			"keywords": [
+				"precision agriculture",
+				"remote sensing",
+				"vegetation indices",
+				"management zones"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "MV1999a",
 			"type": "article",
 			"title": "The Numerical Reliability of Econometric Software",
@@ -42998,6 +43206,35 @@
 			"source": "crossref",
 			"retrieved": "2026-10-30",
 			"checked": true,
+			"open_access": false
+		},
+		{
+			"key": "MW1997a",
+			"type": "article",
+			"title": "Growing degree-days: one equation, two interpretations",
+			"authors": [
+				"McMaster, Gregory S.",
+				"Wilhelm, W. W."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1997,
+			"journal": "Agricultural and Forest Meteorology",
+			"volume": "87",
+			"number": "4",
+			"pages": "291-300",
+			"doi": "10.1016/s0168-1923(97)00027-0",
+			"openalex": "W1970004911",
+			"keywords": [
+				"growing degree-days",
+				"thermal time",
+				"base temperature",
+				"crop phenology"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
 			"open_access": false
 		},
 		{
@@ -44287,6 +44524,33 @@
 			"open_access": true,
 			"abstract_source": "manual",
 			"keywords_source": "manual"
+		},
+		{
+			"key": "NASA2026b",
+			"type": "misc",
+			"title": "POWER: Prediction Of Worldwide Energy Resources, Daily API",
+			"authors": [
+				"NASA Langley Research Center"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://power.larc.nasa.gov/docs/services/api/temporal/daily/",
+			"note": "Dataset, updated continuously",
+			"abstract": "The POWER project of NASA's Langley Research Center gives solar and meteorological data for any point of the globe through an API without an account: daily, monthly and climatological values of parameters such as the daily maximum and minimum temperature at 2 m and the corrected precipitation. Its meteorological parameters come from the GMAO MERRA-2 reanalysis, on cells of 0.5° of latitude by 0.625° of longitude, from 1981 to near real time.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"weather",
+				"temperature",
+				"precipitation",
+				"reanalysis",
+				"agroclimatology"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-03"
 		},
 		{
 			"key": "NASEM2019a",
@@ -48350,6 +48614,42 @@
 			],
 			"keywords_source": "openalex",
 			"retrieved": "2026-11-22",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "PSBHK...2021a",
+			"type": "article",
+			"title": "SoilGrids 2.0: producing soil information for the globe with quantified spatial uncertainty",
+			"authors": [
+				"Poggio, Laura",
+				"de Sousa, Luis M.",
+				"Batjes, Niels H.",
+				"Heuvelink, Gerard B. M.",
+				"Kempen, Bas",
+				"Ribeiro, Eloi",
+				"Rossiter, David"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2021,
+			"journal": "SOIL",
+			"volume": "7",
+			"number": "1",
+			"pages": "217-240",
+			"doi": "10.5194/soil-7-217-2021",
+			"openalex": "W3166420679",
+			"abstract": "SoilGrids produces maps of soil properties for the entire globe at medium spatial resolution (250 m cell size) using state-of-the-art machine learning methods to generate the necessary models. It takes as inputs soil observations from about 240 000 locations worldwide and over 400 global environmental covariates describing vegetation, terrain morphology, climate, geology and hydrology. The aim of this work was the production of global maps of soil properties, with cross-validation, hyper-parameter selection and quantification of spatially explicit uncertainty, as implemented in the SoilGrids version 2.0 product incorporating state-of-the-art practices and adapting them for global digital soil mapping with legacy data. The paper presents the evaluation of the global predictions produced for soil organic carbon content, total nitrogen, coarse fragments, pH (water), cation exchange capacity, bulk density and texture fractions at six standard depths (up to 200 cm). The quantitative evaluation showed metrics in line with previous global, continental and large-region studies. The qualitative evaluation showed that coarse-scale patterns are well reproduced. The spatial uncertainty at global scale highlighted the need for more soil observations, especially in high-latitude regions.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"SoilGrids",
+				"digital soil mapping",
+				"soil properties",
+				"prediction uncertainty"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
 			"checked": false,
 			"open_access": true
 		},
@@ -55659,6 +55959,36 @@
 			"open_access": false
 		},
 		{
+			"key": "SS2018a",
+			"type": "article",
+			"title": "Identifying crop rotation practice by the typification of crop sequence patterns for arable farming systems – A case study from Central Europe",
+			"authors": [
+				"Stein, Susanne",
+				"Steinmann, Horst-Henning"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2018,
+			"journal": "European Journal of Agronomy",
+			"volume": "92",
+			"pages": "30-40",
+			"doi": "10.1016/j.eja.2017.09.010",
+			"openalex": "W2763045862",
+			"abstract": "During the last decades crop rotation practice in conventional farming systems was subjected to fundamental changes. This process was forced by agronomical innovations, market preferences and specialist food processing chains and resulted in the dominance of a few cash crops and short-term management plans. Classical crop rotation patterns became uncommon while short rotations and flexible sequence cropping characterize the standard crop rotation practice. The great variety and flexibility in cropping management as a reaction to economic demands and climatic challenges complicate the systematization of crop rotation practice and make historical systematization approaches less suitable. We present a generic typology approach for the analysis of crop rotation practice in a defined region based on administrative time series data. The typology forgoes the detection of fixed defined crop rotations but has its focus on crop sequence properties and a consideration of the main characteristics of crop rotation practice: i) the transition frequency of different crops and ii) the appropriate combination of crops with different physical properties (e.g. root system, nutritional needs) and growing seasons. The presented approach combines these characteristics and offers a diversity-related typology approach for the differentiation and localization of crop sequence patterns. The typology was successfully applied and examined with a data set of annual arable crop information available in the form of seven-year sequences for Lower Saxony in the north-western part of Germany. About 60% of the investigated area was cropped with the ten largest crop sequence types, which represent the full range of crop pattern diversity from continuous cropping to extreme diversified crop sequences. Maize played an ambivalent role as driver for simplified rotation practice in permanent cropping on the one hand and as element of diversified sequences on the other hand. It could be verified that the less diverse crop sequence types were more strongly related to explicit environmental and socio-economic factors than the widespread diverse sequence types.",
+			"abstract_source": "europepmc",
+			"keywords": [
+				"crop rotation",
+				"crop sequence",
+				"IACS",
+				"arable farming"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "SS2019a",
 			"type": "book",
 			"title": "Applied Stochastic Differential Equations",
@@ -55763,6 +56093,39 @@
 			"retrieved": "2026-10-23",
 			"checked": false,
 			"open_access": true
+		},
+		{
+			"key": "SSDS2017a",
+			"type": "misc",
+			"title": "Soil Survey Manual",
+			"authors": [
+				"Soil Science Division Staff"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2017,
+			"url": "https://www.nrcs.usda.gov/resources/guides-and-instructions/soil-survey-manual",
+			"editor": [
+				"Ditzler, C.",
+				"Scheffe, K.",
+				"Monger, H. C."
+			],
+			"publisher": "United States Department of Agriculture",
+			"series": "USDA Handbook",
+			"number": "18",
+			"abstract": "The manual of the soil survey of the United States Department of Agriculture: the methods and standards for describing and mapping soils in the field, among them the classes of soil texture, defined by the shares of sand, silt and clay of the fine earth and shown in the soil texture triangle.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"soil survey",
+				"soil texture",
+				"texture triangle",
+				"soil description"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-03"
 		},
 		{
 			"key": "SSEKX2017a",
@@ -65253,6 +65616,38 @@
 			"retrieved": "2026-11-02",
 			"checked": true,
 			"open_access": true
+		},
+		{
+			"key": "ZWW2002a",
+			"type": "article",
+			"title": "Precision agriculture—a worldwide overview",
+			"authors": [
+				"Zhang, Naiqian",
+				"Wang, Maohua",
+				"Wang, Ning"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2002,
+			"journal": "Computers and Electronics in Agriculture",
+			"volume": "36",
+			"number": "2-3",
+			"pages": "113-132",
+			"doi": "10.1016/s0168-1699(02)00096-0",
+			"openalex": "W2011325105",
+			"abstract": "This article provides an overview of worldwide development and current status of precision-agriculture technologies based on literatures generated mainly during the past 2 years. The topics include natural-resource variability; variability management; management zone; impact of precision-agriculture technologies on farm profitability and environment; engineering innovations in sensors, controls, and remote sensing; information management; worldwide applications and adoption trend of precision-agriculture technologies; and potentials of the technologies in modernizing the agriculture in China.",
+			"abstract_source": "europepmc",
+			"keywords": [
+				"precision agriculture",
+				"site-specific management",
+				"within-field variability",
+				"yield mapping"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
 		},
 		{
 			"key": "ZWZZ2016a",
