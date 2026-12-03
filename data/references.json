@@ -1808,6 +1808,60 @@
 			"open_access": true
 		},
 		{
+			"key": "Arc2026a",
+			"type": "misc",
+			"title": "Ma connexion internet : données ouvertes",
+			"authors": [
+				"Arcep"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://data.arcep.fr/fixe/maconnexioninternet/",
+			"note": "Dataset, updated quarterly",
+			"abstract": "The open data of Arcep's Ma connexion internet, the eligibility of premises in France to fixed internet access, by commune, department and region, quarter by quarter since the third quarter of 2020: the number of premises; the share of them eligible to each technology, optical fibre to the premises, cable, copper lines (DSL), very-high-speed radio, fixed 4G, high-speed radio and satellite; and the share eligible to rates above 0.512, 3, 8, 30, 100 and 1000 Mbit/s, with all technologies, with terrestrial technologies and with wired ones, under the Licence Ouverte.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"fixed broadband",
+				"eligibility",
+				"optical fibre",
+				"France",
+				"open data"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-03"
+		},
+		{
+			"key": "Arc2026b",
+			"type": "misc",
+			"title": "Sites fournissant un service mobile",
+			"authors": [
+				"Arcep"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://data.arcep.fr/mobile/sites/documentation_sites.md",
+			"note": "Dataset, updated quarterly",
+			"abstract": "Les \"sites\" désignent les équipements, généralement placés sur des points hauts, nécessaires à la transmission radio des réseaux mobiles. Un site comporte d'ordinaire plusieurs antennes et peut comporter plusieurs technologies (2G, 3G, 4G, 5G). Certains sites sont partagés entre plusieurs opérateurs : on dit alors que le site est \"mutualisé\". Les données sont collectées tous les trimestres par l'Arcep auprès des opérateurs. Liste des sites 2G/3G/4G/5G ouverts commercialement en France, dont la puissance isotrope rayonnée équivalente (PIRE) est supérieure à 5W, avec les sites issus du programme \"zones blanches – centres-bourgs\", du \"Dispositif de Couverture Ciblée\" et du programme \"France Mobile\".",
+			"abstract_source": "publisher",
+			"keywords": [
+				"mobile networks",
+				"antenna sites",
+				"5G",
+				"France",
+				"open data"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-03"
+		},
+		{
 			"key": "AS1994a",
 			"type": "inproceedings",
 			"title": "Fast Algorithms for Mining Association Rules",
@@ -14981,6 +15035,42 @@
 			"open_access": true
 		},
 		{
+			"key": "DFFKM...2021a",
+			"type": "article",
+			"title": "Applying the Degree of Urbanisation to the Globe: A New Harmonised Definition Reveals a Different Picture of Global Urbanisation",
+			"authors": [
+				"Dijkstra, Lewis",
+				"Florczyk, Aneta J.",
+				"Freire, Sergio",
+				"Kemper, Thomas",
+				"Melchiorri, Michele",
+				"Pesaresi, Martino",
+				"Schiavina, Marcello"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2021,
+			"journal": "Journal of Urban Economics",
+			"volume": "125",
+			"pages": "103312",
+			"doi": "10.1016/j.jue.2020.103312",
+			"openalex": "W3108189576",
+			"abstract": "The Degree of Urbanisation is a new definition of cities, towns and semi-dense areas, and rural areas endorsed by the UN Statistical Commission. The urban population share according to the Degree of Urbanisation is similar to the one based on national definitions in the Americas, Europe and Oceania, but considerably higher in Africa and Asia. An empirical analysis and a comparison of concepts suggest that towns are likely to be classified as rural areas in Africa and Asia and as urban areas in other parts of the world. The paper shows that cities cover only a small share of land, but this share doubled over the past forty years, as has the number of cities. Although cities have expanded rapidly, their population grew even faster leading to higher densities. The paper tests two classic urban facts: 1) the cities and towns as defined by the Degree of Urbanisation closely follow Zipf's law 2) the population shares in urban areas, cities and especially metropolitan areas are positively and significantly correlated with the level of economic development. Lastly, the sensitivity of the classification of population and land are tested by varying the population size and density thresholds as well using a different global population grid.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"Degree of Urbanisation",
+				"urbanisation",
+				"cities",
+				"rural areas",
+				"population grid"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "DFG2001a",
 			"type": "book",
 			"title": "Sequential Monte Carlo Methods in Practice",
@@ -19170,6 +19260,35 @@
 			"retrieved": "2026-10-23",
 			"checked": false,
 			"open_access": false
+		},
+		{
+			"key": "Eur2021a",
+			"type": "book",
+			"title": "Applying the Degree of Urbanisation: A Methodological Manual to Define Cities, Towns and Rural Areas for International Comparisons, 2021 Edition",
+			"authors": [
+				"Eurostat"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2021,
+			"publisher": "Publications Office of the European Union",
+			"address": "Luxembourg",
+			"doi": "10.2785/706535",
+			"url": "https://doi.org/10.2785/706535",
+			"abstract": "The methodological manual of the Degree of Urbanisation, developed by the European Commission with FAO, ILO, OECD, UN-Habitat and the World Bank and endorsed by the United Nations Statistical Commission in March 2020: it classifies the 1 km cells of a population grid into urban centres, urban clusters and rural grid cells by their density, contiguity and population, and from them the local units into cities, towns and semi-dense areas, and rural areas, so that countries can be compared on the same definitions.",
+			"abstract_source": "manual",
+			"keywords": [
+				"Degree of Urbanisation",
+				"urban clusters",
+				"rural areas",
+				"population grid",
+				"territorial typologies"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
 		},
 		{
 			"key": "Eur2026d",
@@ -30461,6 +30580,42 @@
 			"open_access": false
 		},
 		{
+			"key": "IAADM...2016a",
+			"type": "techreport",
+			"title": "New Rural Access Index: Main Determinants and Correlation to Poverty",
+			"authors": [
+				"Iimi, Atsushi",
+				"Ahmed, Farhad",
+				"Anderson, Edward Charles",
+				"Diehl, Adam Stone",
+				"Maiyo, Laban",
+				"Peralta-Quirós, Tatiana",
+				"Rao, Kulwinder Singh"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2016,
+			"number": "Policy Research Working Paper 7876",
+			"doi": "10.1596/1813-9450-7876",
+			"openalex": "W2548445321",
+			"abstract": "Transport connectivity is essential to sustain inclusive growth in developing countries, where many rural populations and businesses are still considered to be unconnected to the domestic, regional, or global market. The Rural Access Index is among the most important global indicators for measuring people?s transport accessibility in rural areas where the majority of the poor live. A new method to calculate the Rural Access Index was recently developed using spatial data and techniques. The characteristics of subnational Rural Access Index estimates were investigated in eight countries: Bangladesh, Ethiopia, Kenya, Mozambique, Nepal, Tanzania, Uganda, and Zambia. It was found that for the countries in Africa, road density and road condition are important determinants of the Rural Access Index. For the South Asian countries, improvement of road condition is particularly relevant. The evidence suggests that significant resources are likely to be required to achieve universal access through rehabilitating the existing road network and expanding the road network.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"Rural Access Index",
+				"road condition",
+				"spatial data",
+				"poverty",
+				"rural transport"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true,
+			"institution": "World Bank",
+			"address": "Washington, DC"
+		},
+		{
 			"key": "IGN2026a",
 			"type": "misc",
 			"title": "API Géoplateforme – Diffusion d'images tuilées WMTS",
@@ -40937,6 +41092,32 @@
 			"open_access": true
 		},
 		{
+			"key": "Mic2018a",
+			"type": "misc",
+			"title": "Bing Maps Tile System",
+			"authors": [
+				"Microsoft"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2018,
+			"url": "https://learn.microsoft.com/en-us/bingmaps/articles/bing-maps-tile-system",
+			"abstract": "Bing Maps provides a world map that users can directly manipulate to pan and zoom. To make this interaction as fast and responsive as possible, we chose to pre-render the map at many different levels of detail, and to cut each map into tiles for quick retrieval and display. This document describes the projection, coordinate systems, and addressing scheme of the map tiles, which collectively are called the Bing Maps Tile System.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"map tiles",
+				"Web Mercator",
+				"quadkey",
+				"tile coordinates",
+				"projection"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-03"
+		},
+		{
 			"key": "Min2016a",
 			"type": "article",
 			"title": "NYC 311: A Tract-Level Analysis of Citizen–Government Contacting in New York City",
@@ -47011,6 +47192,33 @@
 			"open_access": true
 		},
 		{
+			"key": "Ook2026a",
+			"type": "misc",
+			"title": "Speedtest by Ookla Global Fixed and Mobile Network Performance Map Tiles",
+			"authors": [
+				"Ookla"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://github.com/teamookla/ookla-open-data",
+			"note": "Dataset, updated quarterly; CC BY-NC-SA 4.0",
+			"abstract": "This dataset provides global fixed broadband and mobile (cellular) network performance metrics in zoom level 16 web mercator tiles (approximately 610.8 meters by 610.8 meters at the equator). Data is provided in both Shapefile format as well as Apache Parquet with geometries represented in Well Known Text (WKT) projected in EPSG:4326. Download speed, upload speed, and latency are collected via the Speedtest by Ookla applications for Android and iOS and averaged for each tile. Measurements are filtered to results containing GPS-quality location accuracy. The tile aggregates start in Q1 2019, are updated quarterly, and are licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"broadband speed",
+				"mobile networks",
+				"Speedtest",
+				"map tiles",
+				"open data"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-03"
+		},
+		{
 			"key": "OP2018a",
 			"type": "article",
 			"title": "Multi-scale relief model (MSRM): a new algorithm for the visualization of subtle topographic change of variable size in digital elevation models",
@@ -52570,6 +52778,37 @@
 			"open_access": true
 		},
 		{
+			"key": "RSR2006a",
+			"type": "techreport",
+			"title": "Rural Access Index: A Key Development Indicator",
+			"authors": [
+				"Roberts, Peter",
+				"Shyam, K. C.",
+				"Rastogi, Cordula"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2006,
+			"address": "Washington, DC",
+			"institution": "World Bank",
+			"url": "http://documents.worldbank.org/curated/en/721501468330324068",
+			"abstract": "This paper describes the establishment of the Rural Access Index, one of several Transport Headline Indicators endorsed by the World Bank Transport Sector Board in 2003. The index has been adopted for the Results Measurement System (RMS) of the 14th round of the International Development Association (IDA-14) which was launched in July, 2005. The Index was developed in response to the consensus led by borrowers that it identifies an important priority for poverty reduction strategies in view of the established links between physical isolation and poverty. This provides stronger linkage to the Millennium Development Goals (MDG) and better assesses the contribution of IDA assistance to the sustainable development of the beneficiary countries. The Rural Access Index provides a consistent basis for estimating the proportion of the rural population which has adequate access to the transport system.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"Rural Access Index",
+				"rural transport",
+				"all-season road",
+				"poverty",
+				"transport indicators"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true,
+			"number": "Transport Papers TP-10"
+		},
+		{
 			"key": "RSWFF...2018a",
 			"type": "misc",
 			"title": "QMIX: Monotonic Value Function Factorisation for Deep Multi-Agent Reinforcement Learning",
@@ -54981,6 +55220,36 @@
 			"checked": false,
 			"open_access": true,
 			"pages": "1-13"
+		},
+		{
+			"key": "SFM2023a",
+			"type": "misc",
+			"title": "GHS-POP R2023A - GHS population grid multitemporal (1975-2030)",
+			"authors": [
+				"Schiavina, Marcello",
+				"Freire, Sergio",
+				"MacManus, Kytt"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2023,
+			"publisher": "European Commission, Joint Research Centre (JRC)",
+			"doi": "10.2905/2ff68a52-5b5b-4a22-8f40-c41da8332cfe",
+			"url": "https://doi.org/10.2905/2ff68a52-5b5b-4a22-8f40-c41da8332cfe",
+			"abstract": "The spatial raster dataset depicts the distribution of population, expressed as the number of people per cell. Residential population estimates between 1975 and 2020 in 5 years intervals and projections to 2025 and 2030 derived from CIESIN GPWv4.11 were disaggregated from census or administrative units to grid cells, informed by the distribution, density, and classification of built-up as mapped in the Global Human Settlement Layer (GHSL) global layer per corresponding epoch. This dataset is an update of the product released in 2022. Major improvements are the following: use of built-up volume maps (GHS-BUILT-V R2022A); use of more recent and detailed population estimates derived from GPWv4.11 integrating both UN World Population Prospects 2022 country population data and World Urbanisation Prospects 2018 data on Cities; revision of GPWv4.11 population growthrates by convergence to upper administrative level growthrates; systematic improvement of census coastlines; systematic revision of census units declared as unpopulated; integration of non-residential built-up volume information (GHS-BUILT-V_NRES R2023A); spatial resolution of 100m Mollweide (and 3 arcseconds in WGS84); projections to 2030.",
+			"abstract_source": "datacite",
+			"keywords": [
+				"population grid",
+				"Global Human Settlement Layer",
+				"GHS-POP",
+				"census disaggregation",
+				"open data"
+			],
+			"keywords_source": "manual",
+			"source": "datacite",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true
 		},
 		{
 			"key": "SGH2010a",
@@ -60983,6 +61252,33 @@
 			"open_access": true
 		},
 		{
+			"key": "UNH2025b",
+			"type": "misc",
+			"title": "SDG indicator metadata: Indicator 11.2.1, Proportion of population that has convenient access to public transport, by sex, age and persons with disabilities",
+			"authors": [
+				"United Nations Human Settlements Programme"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2025,
+			"url": "https://unstats.un.org/sdgs/metadata/files/Metadata-11-02-01.pdf",
+			"note": "Last updated 2025-04-23",
+			"abstract": "The metadata of indicator 11.2.1 of the Sustainable Development Goals, of which UN-Habitat is the custodian: access to public transport is convenient when an officially recognised stop is within a walking distance along the street network of 500 m from a reference point to a low-capacity system, such as a bus or Bus Rapid Transit, or 1 km to a high-capacity system, such as rail, metro or ferry; additional criteria are access for special-needs customers, frequent service during peak travel times, and a safe and comfortable station environment; cities are delineated by the Degree of Urbanisation, endorsed by the United Nations Statistical Commission in March 2020.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"SDG 11.2.1",
+				"public transport",
+				"walking distance",
+				"accessibility",
+				"indicator metadata"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-03"
+		},
+		{
 			"key": "UO1930a",
 			"type": "article",
 			"title": "On the Theory of the Brownian Motion",
@@ -62339,6 +62635,34 @@
 			"open_access": false
 		},
 		{
+			"key": "WB2016a",
+			"type": "techreport",
+			"title": "Measuring Rural Access: Using New Technologies",
+			"authors": [
+				"World Bank"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2016,
+			"address": "Washington, DC",
+			"url": "http://documents.worldbank.org/curated/en/367391472117815229",
+			"abstract": "Transport connectivity is an essential part of the enabling environment for inclusive and sustained growth. In many developing countries, particularly in Africa, the vast majority of farmers are still disconnected from local, regional, and global markets. To reduce poverty and support inclusive economic growth, rural access is key. The Sustainable Development Goals (SDGs) aim to build resilient infrastructure, promote inclusive and sustainable industrialization, and foster innovation (Goal 9), for which Target 9.1 is to develop quality, reliable, sustainable and resilient infrastructure to support economic development and human well-being, with a focus on affordable and equitable access for all. The Rural Access Index (RAI) is proposed as an indicator to measure this target. The definition is also simple enough to understand and use not only in transport, but also in the broader development context, such as poverty alleviation. In the initial study, the RAI was estimated at 68.3 percent based on household surveys, leaving a rural population of about one billion unconnected to a good quality road network. It is important to update the RAI in a timely manner and use it in actual operations. Unfortunately, however, the previous methodology has several disadvantages, such as inconsistency across countries, lack of sustainability of regular updates, and weak operational relevance and client ownership. In particular, it is generally costly to rely on a household survey, which limits the sustainability of the index. In addition, the household-based approach cannot be spatially representative enough, limiting operational usefulness. With different tools and innovative technologies, it is now becoming easier and very possible to collect data, update the condition of the road network, and revise the RAI more regularly.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"Rural Access Index",
+				"SDG 9.1.1",
+				"road condition",
+				"spatial data",
+				"rural transport"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true,
+			"institution": "World Bank"
+		},
+		{
 			"key": "WB2019a",
 			"type": "misc",
 			"title": "whitebox: 'WhiteboxTools' R Frontend",
@@ -62394,6 +62718,33 @@
 			"source": "manual",
 			"checked": false,
 			"open_access": true
+		},
+		{
+			"key": "WB2024b",
+			"type": "misc",
+			"title": "SDG indicator metadata: Indicator 9.1.1, Proportion of the rural population who live within 2 km of an all-season road",
+			"authors": [
+				"World Bank"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2024,
+			"url": "https://unstats.un.org/sdgs/metadata/files/Metadata-09-01-01.pdf",
+			"note": "Last updated 2024-09-27",
+			"abstract": "The metadata of indicator 9.1.1 of the Sustainable Development Goals, commonly known as the Rural Access Index, of which the World Bank is the custodian: the share of the rural population that lives within 2 km of an all-season road, measured by combining where people live, the road network and road passability; the need for a consistent urban and rural definition to exclude urban areas, whose inclusion would bias the index upward; road data from governments or OpenStreetMap; and the all-season road, motorable all year round by the prevailing means of rural transport, a road likely to be impassable for 7 days or more a year not being all-season.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"SDG 9.1.1",
+				"Rural Access Index",
+				"all-season road",
+				"rural population",
+				"indicator metadata"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-03"
 		},
 		{
 			"key": "WB2026a",
@@ -63259,6 +63610,115 @@
 			"retrieved": "2026-11-06",
 			"checked": true,
 			"open_access": true
+		},
+		{
+			"key": "WNGTP...2018a",
+			"type": "article",
+			"title": "A Global Map of Travel Time to Cities to Assess Inequalities in Accessibility in 2015",
+			"authors": [
+				"Weiss, D. J.",
+				"Nelson, A.",
+				"Gibson, H. S.",
+				"Temperley, W.",
+				"Peedell, S.",
+				"Lieber, A.",
+				"Hancher, M.",
+				"Poyart, E.",
+				"Belchior, S.",
+				"Fullman, N.",
+				"Mappin, B.",
+				"Dalrymple, U.",
+				"Rozier, J.",
+				"Lucas, T. C. D.",
+				"Howes, R. E.",
+				"Tusting, L. S.",
+				"Kang, S. Y.",
+				"Cameron, E.",
+				"Bisanzio, D.",
+				"Battle, K. E.",
+				"Bhatt, S.",
+				"Gething, P. W."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2018,
+			"journal": "Nature",
+			"volume": "553",
+			"number": "7688",
+			"pages": "333-336",
+			"doi": "10.1038/nature25181",
+			"openalex": "W2783065878",
+			"abstract": "The economic and man-made resources that sustain human wellbeing are not distributed evenly across the world, but are instead heavily concentrated in cities. Poor access to opportunities and services offered by urban centres (a function of distance, transport infrastructure, and the spatial distribution of cities) is a major barrier to improved livelihoods and overall development. Advancing accessibility worldwide underpins the equity agenda of 'leaving no one behind' established by the Sustainable Development Goals of the United Nations. This has renewed international efforts to accurately measure accessibility and generate a metric that can inform the design and implementation of development policies. The only previous attempt to reliably map accessibility worldwide, which was published nearly a decade ago, predated the baseline for the Sustainable Development Goals and excluded the recent expansion in infrastructure networks, particularly in lower-resource settings. In parallel, new data sources provided by Open Street Map and Google now capture transportation networks with unprecedented detail and precision. Here we develop and validate a map that quantifies travel time to cities for 2015 at a spatial resolution of approximately one by one kilometre by integrating ten global-scale surfaces that characterize factors affecting human movement rates and 13,840 high-density urban centres within an established geospatial-modelling framework. Our results highlight disparities in accessibility relative to wealth as 50.9% of individuals living in low-income settings (concentrated in sub-Saharan Africa) reside within an hour of a city compared to 90.7% of individuals in high-income settings. By further triangulating this map against socioeconomic datasets, we demonstrate how access to urban centres stratifies the economic, educational, and health status of humanity.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"accessibility",
+				"travel time",
+				"cities",
+				"friction surface",
+				"Sustainable Development Goals"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
+			"key": "WNVGB...2020a",
+			"type": "article",
+			"title": "Global Maps of Travel Time to Healthcare Facilities",
+			"authors": [
+				"Weiss, D. J.",
+				"Nelson, A.",
+				"Vargas-Ruiz, C. A.",
+				"Gligorić, K.",
+				"Bavadekar, S.",
+				"Gabrilovich, E.",
+				"Bertozzi-Villa, A.",
+				"Rozier, J.",
+				"Gibson, H. S.",
+				"Shekel, T.",
+				"Kamath, C.",
+				"Lieber, A.",
+				"Schulman, K.",
+				"Shao, Y.",
+				"Qarkaxhija, V.",
+				"Nandi, A. K.",
+				"Keddie, S. H.",
+				"Rumisha, S.",
+				"Amratia, P.",
+				"Arambepola, R.",
+				"Chestnutt, E. G.",
+				"Millar, J. J.",
+				"Symons, T. L.",
+				"Cameron, E.",
+				"Battle, K. E.",
+				"Bhatt, S.",
+				"Gething, P. W."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2020,
+			"journal": "Nature Medicine",
+			"volume": "26",
+			"number": "12",
+			"pages": "1835-1838",
+			"doi": "10.1038/s41591-020-1059-1",
+			"openalex": "W3089440935",
+			"abstract": "Access to healthcare is a requirement for human well-being that is constrained, in part, by the allocation of healthcare resources relative to the geographically dispersed human population. Quantifying access to care globally is challenging due to the absence of a comprehensive database of healthcare facilities. We harness major data collection efforts underway by OpenStreetMap, Google Maps and academic researchers to compile the most complete collection of facility locations to date. Leveraging the geographically variable strengths of our facility datasets, we use an established methodology to characterize travel time to healthcare facilities in unprecedented detail. We produce maps of travel time with and without access to motorized transport, thus characterizing travel time to healthcare for populations distributed across the wealth spectrum. We find that just 8.9% of the global population (646 million people) cannot reach healthcare within one hour if they have access to motorized transport, and that 43.3% (3.16 billion people) cannot reach a healthcare facility by foot within one hour. Our maps highlight an additional vulnerability faced by poorer individuals in remote areas and can help to estimate whether individuals will seek healthcare when it is needed, as well as providing an evidence base for efficiently distributing limited healthcare and transportation resources to underserved populations both now and in the future.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"healthcare access",
+				"travel time",
+				"accessibility",
+				"OpenStreetMap",
+				"friction surface"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
 		},
 		{
 			"key": "WOBGG2007a",
