@@ -349,6 +349,43 @@
 			"open_access": true
 		},
 		{
+			"key": "ABDKM...2013a",
+			"type": "article",
+			"title": "GloFAS – Global Ensemble Streamflow Forecasting and Flood Early Warning",
+			"authors": [
+				"Alfieri, L.",
+				"Burek, P.",
+				"Dutra, E.",
+				"Krzeminski, B.",
+				"Muraro, D.",
+				"Thielen, J.",
+				"Pappenberger, F."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2013,
+			"journal": "Hydrology and Earth System Sciences",
+			"volume": "17",
+			"number": "3",
+			"pages": "1161-1175",
+			"doi": "10.5194/hess-17-1161-2013",
+			"openalex": "W2043607614",
+			"abstract": "Anticipation and preparedness for large-scale flood events have a key role in mitigating their impact and optimizing the strategic planning of water resources. Although several developed countries have well-established systems for river monitoring and flood early warning, figures of populations affected every year by floods in developing countries are unsettling. This paper presents the Global Flood Awareness System (GloFAS), which has been set up to provide an overview on upcoming floods in large world river basins. GloFAS is based on distributed hydrological simulation of numerical ensemble weather predictions with global coverage. Streamflow forecasts are compared statistically to climatological simulations to detect probabilistic exceedance of warning thresholds. In this article, the system setup is described, together with an evaluation of its performance over a two-year test period and a qualitative analysis of a case study for the Pakistan flood, in summer 2010. It is shown that hazardous events in large river basins can be skilfully detected with a forecast horizon of up to 1 month. In addition, results suggest that an accurate simulation of initial model conditions and an improved parameterization of the hydrological model are key components to reproduce accurately the streamflow variability in the many different runoff regimes of the earth.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"flood forecasting",
+				"early warning",
+				"ensemble",
+				"streamflow",
+				"GloFAS"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "ABDLZ2014a",
 			"type": "article",
 			"title": "Bayesian Inference of Epidemics on Networks via Belief Propagation",
@@ -6735,6 +6772,42 @@
 			"open_access": false
 		},
 		{
+			"key": "BPRLV...2010a",
+			"type": "article",
+			"title": "Rainfall Thresholds for the Possible Occurrence of Landslides in Italy",
+			"authors": [
+				"Brunetti, M. T.",
+				"Peruccacci, S.",
+				"Rossi, M.",
+				"Luciani, S.",
+				"Valigi, D.",
+				"Guzzetti, F."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2010,
+			"journal": "Natural Hazards and Earth System Sciences",
+			"volume": "10",
+			"number": "3",
+			"pages": "447-458",
+			"doi": "10.5194/nhess-10-447-2010",
+			"openalex": "W2004580578",
+			"abstract": "In Italy, rainfall is the primary trigger of landslides that frequently cause fatalities and large economic damage. Using a variety of information sources, we have compiled a catalogue listing 753 rainfall events that have resulted in landslides in Italy. For each event in the catalogue, the exact or approximate location of the landslide and the time or period of initiation of the slope failure is known, together with information on the rainfall duration D, and the rainfall mean intensity I, that have resulted in the slope failure. The catalogue represents the single largest collection of information on rainfall-induced landslides in Italy, and was exploited to determine the minimum rainfall conditions necessary for landslide occurrence in Italy, and in the Abruzzo Region, central Italy. For the purpose, new national rainfall thresholds for Italy and new regional rainfall thresholds for the Abruzzo Region were established, using two independent statistical methods, including a Bayesian inference method and a new Frequentist approach. The two methods proved complementary, with the Bayesian method more suited to analyze small data sets, and the Frequentist method performing better when applied to large data sets. The new regional thresholds for the Abruzzo Region are lower than the new national thresholds for Italy, and lower than the regional thresholds proposed in the literature for the Piedmont and Lombardy Regions in northern Italy, and for the Campania Region in southern Italy. This is important, because it shows that landslides in Italy can be triggered by less severe rainfall conditions than previously recognized. The Frequentist method experimented in this work allows for the definition of multiple minimum rainfall thresholds, each based on a different exceedance probability level. This makes the thresholds suited for the design of probabilistic schemes for the prediction of rainfall-induced landslides. A scheme based on four probabilistic thresholds is proposed. The four thresholds separate five fields, each characterized by different rainfall intensity-duration conditions, and corresponding different probability of possible landslide occurrence. The scheme can be implemented in landslide warning systems that operate on rainfall thresholds, and on precipitation measurements or forecasts.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"rainfall thresholds",
+				"landslides",
+				"frequentist method",
+				"event rainfall",
+				"Italy"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "BPRS2018a",
 			"type": "article",
 			"title": "Automatic Differentiation in Machine Learning: a Survey",
@@ -9403,6 +9476,37 @@
 			"keywords_source": "manual",
 			"source": "crossref",
 			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
+			"key": "Cai1980a",
+			"type": "article",
+			"title": "The Rainfall Intensity - Duration Control of Shallow Landslides and Debris Flows",
+			"authors": [
+				"Caine, Nel"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1980,
+			"journal": "Geografiska Annaler: Series A, Physical Geography",
+			"volume": "62",
+			"number": "1-2",
+			"pages": "23-27",
+			"doi": "10.1080/04353676.1980.11879996",
+			"openalex": "W2314389726",
+			"abstract": "Published records of the rainfall intensities and durations associated with shallow landsliding and debris flow activity suggests a limiting threshold for this type of slope instability. The limit has the general form:I = 14.82 D-0.39and is best defined for rainfall durations between 10 minutes and 10 days.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"rainfall intensity",
+				"duration",
+				"shallow landslides",
+				"debris flows",
+				"thresholds"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
 			"checked": false,
 			"open_access": false
 		},
@@ -18648,6 +18752,32 @@
 			"open_access": true
 		},
 		{
+			"key": "EMSC2026a",
+			"type": "misc",
+			"title": "Seismic Portal: FDSN Event Web Service",
+			"authors": [
+				"European-Mediterranean Seismological Centre"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://www.seismicportal.eu/fdsn-wsevent.html",
+			"abstract": "This HTTP web service implements the FDSN WS-EVENT specification and provides access to the EMSC event catalogue. Event information can include all origins and all arrivals if requested. Output formats can be QuakeML, JSON or text (CSV). The data provided by this service is distributed under the Creative Commons Attribution 4.0 International (CC BY 4.0) license.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"earthquake catalogue",
+				"EMSC",
+				"FDSN",
+				"web service",
+				"seismicity"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-04"
+		},
+		{
 			"key": "EMSZL...2020a",
 			"type": "misc",
 			"title": "AutoGluon-Tabular: Robust and Accurate AutoML for Structured Data",
@@ -22015,6 +22145,40 @@
 			"open_access": false
 		},
 		{
+			"key": "GBRHJ2018a",
+			"type": "article",
+			"title": "The Collection 6 MODIS Burned Area Mapping Algorithm and Product",
+			"authors": [
+				"Giglio, Louis",
+				"Boschetti, Luigi",
+				"Roy, David P.",
+				"Humber, Michael L.",
+				"Justice, Christopher O."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2018,
+			"journal": "Remote Sensing of Environment",
+			"volume": "217",
+			"pages": "72-85",
+			"doi": "10.1016/j.rse.2018.08.005",
+			"openalex": "W2887685367",
+			"abstract": "The two Moderate Resolution Imaging Spectroradiometer (MODIS) instruments on-board NASA's Terra and Aqua satellites have provided nearly two decades of global fire data. Here, we describe refinements made to the 500-m global burned area mapping algorithm that were implemented in late 2016 as part of the MODIS Collection 6 (C6) land-product reprocessing. The updated algorithm improves upon the heritage Collection 5.1 (C5.1) MCD64A1 and MCD45A1 algorithms by oﬀering significantly better detection of small burns, a modest reduction in burn-date temporal uncertainty, and a large reduction in the extent of unmapped areas. Comparison of the C6 and C5.1 MCD64A1 products for fifteen years (2002-2016) on a regional basis shows that the C6 product detects considerably more burned area globally (26%) and in almost every region considered. The sole exception was in Boreal North America, where the mean annual area burned was 6% lower for C6, primarily as a result of a large increase in the number of small lakes mapped (and subsequently masked) at high latitudes in the upstream C6 input data. With respect to temporal reporting accuracy, 44% of the C6 MCD64A1 burned grid cells were de-tected on the same day as an active fire, and 68% within 2 days, which represents a substantial reduction in temporal uncertainty compared to the C5.1 MCD64A1 and MCD45A1 products. In addition, an areal accuracy assessment of the C6 burned area product undertaken using high resolution burned area reference maps derived from 108 Landsat image pairs is reported.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"burned area",
+				"MODIS",
+				"MCD64A1",
+				"fire",
+				"remote sensing"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "GBS2024a",
 			"type": "article",
 			"title": "BilevelJuMP.jl: Modeling and Solving Bilevel Optimization Problems in Julia",
@@ -22820,6 +22984,37 @@
 			"abstract": "We develop hierarchical Poisson matrix factorization (HPF), a novel method for providing users with high quality recommendations based on implicit feedback, such as views, clicks, or purchases. In contrast to existing recommendation models, HPF has a number of desirable properties. First, we show that HPF more accurately captures the long-tailed user activity found in most consumption data by explicitly considering the fact that users have finite attention budgets. This leads to better estimates of users' latent preferences, and therefore superior recommendations, compared to competing methods. Second, HPF learns these latent factors by only explicitly considering positive examples, eliminating the often costly step of generating artificial negative examples when fitting to implicit data. Third, HPF is more than just one method—it is the simplest in a class of probabilistic models with these properties, and can easily be extended to include more complex structure and assumptions. We develop a variational algorithm for approximate posterior inference for HPF that scales up to large data sets, and we demonstrate its performance on a wide variety of real-world recommendation problems—users rating movies, listening to songs, reading scientific papers, and reading news articles. Our study reveals that hierarchical Poisson factorization definitively outperforms previous methods, including nonnegative matrix factorization, topic models, and probabilistic matrix factorization techniques.",
 			"abstract_source": "author",
 			"oa_url": "https://auai.org/uai2015/proceedings/papers/208.pdf"
+		},
+		{
+			"key": "GJBR2021a",
+			"type": "misc",
+			"title": "MODIS/Terra+Aqua Burned Area Monthly L3 Global 500m SIN Grid V061",
+			"authors": [
+				"Giglio, Louis",
+				"Justice, Christopher",
+				"Boschetti, Luigi",
+				"Roy, David"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2021,
+			"url": "https://doi.org/10.5067/MODIS/MCD64A1.061",
+			"doi": "10.5067/modis/mcd64a1.061",
+			"publisher": "NASA Land Processes Distributed Active Archive Center",
+			"abstract": "The Terra and Aqua combined MCD64A1 Version 6.1 Burned Area data product is a monthly, global gridded 500 meter (m) product containing per-pixel burned-area and quality information. The MCD64A1 burned-area mapping approach employs 500 m Moderate Resolution Imaging Spectroradiometer (MODIS) Surface Reflectance imagery coupled with 1 kilometer (km) MODIS active fire observations. The algorithm uses a burn sensitive Vegetation Index (VI) to create dynamic thresholds that are applied to the composite data. The VI is derived from MODIS shortwave infrared atmospherically corrected surface reflectance bands 5 and 7 with a measure of temporal texture. The algorithm identifies the date of burn for the 500 m grid cells within each individual MODIS tile. The date is encoded in a single data layer as the ordinal day of the calendar year on which the burn occurred with values assigned to unburned land pixels and additional special values reserved for missing data and water grid cells. The data layers provided in the MCD64A1 product include Burn Date, Burn Data Uncertainty, Quality Assurance, along with First Day and Last Day of reliable change detection of the year.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"burned area",
+				"MODIS",
+				"MCD64A1",
+				"fire",
+				"monthly"
+			],
+			"keywords_source": "manual",
+			"source": "datacite",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-04"
 		},
 		{
 			"key": "GJL1990a",
@@ -23660,6 +23855,103 @@
 			"keywords_source": "manual",
 			"source": "crossref",
 			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
+			"key": "GPRS2008a",
+			"type": "article",
+			"title": "The Rainfall Intensity–Duration Control of Shallow Landslides and Debris Flows: An Update",
+			"authors": [
+				"Guzzetti, Fausto",
+				"Peruccacci, Silvia",
+				"Rossi, Mauro",
+				"Stark, Colin P."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2008,
+			"journal": "Landslides",
+			"volume": "5",
+			"number": "1",
+			"pages": "3-17",
+			"doi": "10.1007/s10346-007-0112-1",
+			"openalex": "W2044622173",
+			"keywords": [
+				"rainfall thresholds",
+				"intensity-duration",
+				"shallow landslides",
+				"debris flows",
+				"global"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
+			"checked": false,
+			"open_access": false,
+			"abstract": "An update of the rainfall intensity–duration thresholds for the possible initiation of shallow landslides and debris flows. The authors compile from the literature a worldwide set of rainfall events that resulted in shallow landslides and debris flows, and from it determine new global intensity–duration thresholds, which they compare with the thresholds published for local, regional and global areas, including that of Caine (1980).",
+			"abstract_source": "manual"
+		},
+		{
+			"key": "GR1944a",
+			"type": "article",
+			"title": "Frequency of Earthquakes in California",
+			"authors": [
+				"Gutenberg, B.",
+				"Richter, C. F."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1944,
+			"journal": "Bulletin of the Seismological Society of America",
+			"volume": "34",
+			"number": "4",
+			"pages": "185-188",
+			"doi": "10.1785/bssa0340040185",
+			"openalex": "W1904429860",
+			"abstract": "Estimates of the frequency of destructive shocks in California have usually been based on the very imperfect historical record. The present note attempts to revise these estimates by statistical comparison of earthquake frequency in California with that of the world as a whole.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"magnitude-frequency",
+				"Gutenberg-Richter",
+				"earthquakes",
+				"California",
+				"seismicity"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
+			"checked": false,
+			"open_access": false
+		},
+		{
+			"key": "Gri1963a",
+			"type": "article",
+			"title": "A Plotting Rule for Extreme Probability Paper",
+			"authors": [
+				"Gringorten, Irving I."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1963,
+			"journal": "Journal of Geophysical Research",
+			"volume": "68",
+			"number": "3",
+			"pages": "813-814",
+			"doi": "10.1029/jz068i003p00813",
+			"openalex": "W1966262860",
+			"abstract": "A primary purpose in plotting a set of ordered observations on probability paper is to simplify the inspection of their distribution. With this limited objective a plotting rule for the ith of n ordered observations from a double exponential distribution is obtained as i = (i - 0.44)/(n + 0.12), where n is the number of observations, i is the order of the observation from the smallest, and i is the estimate of the cumulative frequency of the ith term.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"plotting position",
+				"extreme values",
+				"Gumbel distribution",
+				"return period",
+				"probability paper"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
 			"checked": false,
 			"open_access": false
 		},
@@ -27991,6 +28283,37 @@
 			"open_access": false
 		},
 		{
+			"key": "Hos1990a",
+			"type": "article",
+			"title": "L-Moments: Analysis and Estimation of Distributions Using Linear Combinations of Order Statistics",
+			"authors": [
+				"Hosking, J. R. M."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1990,
+			"journal": "Journal of the Royal Statistical Society: Series B (Methodological)",
+			"volume": "52",
+			"number": "1",
+			"pages": "105-124",
+			"doi": "10.1111/j.2517-6161.1990.tb01775.x",
+			"openalex": "W1481794564",
+			"abstract": "SUMMARY L-moments are expectations of certain linear combinations of order statistics. They can be defined for any random variable whose mean exists and form the basis of a general theory which covers the summarization and description of theoretical probability distributions, the summarization and description of observed data samples, estimation of parameters and quantiles of probability distributions, and hypothesis tests for probability distributions. The theory involves such established procedures as the use of order statistics and Gini's mean difference statistic, and gives rise to some promising innovations such as the measures of skewness and kurtosis described in Section 2, and new methods of parameter estimation for several distributions. The theory of L-moments parallels the theory of (conventional) moments, as this list of applications might suggest. The main advantage of L-moments over conventional moments is that L-moments, being linear functions of the data, suffer less from the effects of sampling variability: L-moments are more robust than conventional moments to outliers in the data and enable more secure inferences to be made from small samples about an underlying probability distribution. L-moments sometimes yield more efficient parameter estimates than the maximum likelihood estimates.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"L-moments",
+				"order statistics",
+				"probability-weighted moments",
+				"distribution fitting",
+				"extreme values"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "HP1990a",
 			"type": "article",
 			"title": "Finite-dimensional variational inequality and nonlinear complementarity problems: A survey of theory, algorithms and applications",
@@ -29327,6 +29650,45 @@
 			"url": "https://proceedings.mlr.press/v80/haarnoja18b.html",
 			"legacy_key": "haarnoja2018",
 			"source": "manual",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "HZAPS...2020a",
+			"type": "article",
+			"title": "GloFAS-ERA5 Operational Global River Discharge Reanalysis 1979–Present",
+			"authors": [
+				"Harrigan, Shaun",
+				"Zsoter, Ervin",
+				"Alfieri, Lorenzo",
+				"Prudhomme, Christel",
+				"Salamon, Peter",
+				"Wetterhall, Fredrik",
+				"Barnard, Christopher",
+				"Cloke, Hannah",
+				"Pappenberger, Florian"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2020,
+			"journal": "Earth System Science Data",
+			"volume": "12",
+			"number": "3",
+			"pages": "2043-2060",
+			"doi": "10.5194/essd-12-2043-2020",
+			"openalex": "W2999232952",
+			"abstract": "Estimating how much water is flowing through rivers at the global scale is challenging due to a lack of observations in space and time. A way forward is to optimally combine the global network of earth system observations with advanced numerical weather prediction (NWP) models to generate consistent spatio-temporal maps of land, ocean, and atmospheric variables of interest, which is known as a reanalysis. While the current generation of NWP models output runoff at each grid cell, they currently do not produce river discharge at catchment scales directly and thus have limited utility in hydrological applications such as flood and drought monitoring and forecasting. This is overcome in the Global Flood Awareness System (GloFAS; http://www.globalfloods.eu/, last access: 28 June 2020) by coupling surface and sub-surface runoff from the Hydrology Tiled ECMWF Scheme for Surface Exchanges over Land (HTESSEL) land surface model used within ECMWF's latest global atmospheric reanalysis (ERA5) with the LISFLOOD hydrological and channel routing model. The aim of this paper is to describe and evaluate the GloFAS-ERA5 global river discharge reanalysis dataset launched on 5 November 2019 (version 2.1 release). The river discharge reanalysis is a global gridded dataset with a horizontal resolution of 0.1 ∘ at a daily time step. An innovative feature is that it is produced in an operational environment so is available to users from 1 January 1979 until near real time (2 to 5 d behind real time). The reanalysis was evaluated against a global network of 1801 daily river discharge observation stations. Results found that the GloFAS-ERA5 reanalysis was skilful against a mean flow benchmark in 86 % of catchments according to the modified Kling–Gupta efficiency skill score, although the strength of skill varied considerably with location. The global median Pearson correlation coefficient was 0.61 with an interquartile range of 0.44 to 0.74. The long-term and operational nature of the GloFAS-ERA5 reanalysis dataset provides a valuable dataset to the user community for applications ranging from monitoring global flood and drought conditions to the identification of hydroclimatic variability and change and as raw input for post-processing and machine learning methods that can add further value. The dataset is openly available from the Copernicus Climate Change Service Climate Data Store: https://cds.climate.copernicus.eu/cdsapp#!/dataset/cems-glofas-historical?tab=overview (last access: 28 June 2020) with the following DOI: https://doi.org/10.24381/cds.a4fdd6b9 (C3S, 2019).",
+			"abstract_source": "openalex",
+			"keywords": [
+				"river discharge",
+				"reanalysis",
+				"GloFAS",
+				"ERA5",
+				"hydrological modelling"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
 			"checked": false,
 			"open_access": true
 		},
@@ -30785,6 +31147,32 @@
 			"address": "Washington, DC"
 		},
 		{
+			"key": "IFDSN2026a",
+			"type": "misc",
+			"title": "FDSN Web Services",
+			"authors": [
+				"International Federation of Digital Seismograph Networks"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://www.fdsn.org/webservices/",
+			"abstract": "This specification defines RESTful web service interfaces for accessing common FDSN data types. This specification serves as a baseline level of compatibility allowing data request tools to work with any FDSN data center implementing these services. The full definition of FDSN web services are the combination of common characteristics and interface specific details, among them fdsnws-event, for access to event parameters.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"FDSN",
+				"web services",
+				"earthquake catalogue",
+				"seismology",
+				"fdsnws-event"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-04"
+		},
+		{
 			"key": "IGN2026a",
 			"type": "misc",
 			"title": "API Géoplateforme – Diffusion d'images tuilées WMTS",
@@ -31578,6 +31966,34 @@
 			"retrieved": "2026-11-02",
 			"checked": true,
 			"open_access": true
+		},
+		{
+			"key": "IWG2007a",
+			"type": "misc",
+			"title": "Italian Seismological Instrumental and Parametric Database (ISIDe)",
+			"authors": [
+				"ISIDe Working Group"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2007,
+			"url": "https://doi.org/10.13127/ISIDE",
+			"doi": "10.13127/iside",
+			"publisher": "Istituto Nazionale di Geofisica e Vulcanologia (INGV)",
+			"abstract": "ISIDe, the Italian Seismological Instrumental and Parametric Database, contains parameters of earthquake locations performed by the INGV surveillance service. It consists of hundreds thousands events occurred in the Italian region since January 1985. To locate earthquakes more than 500 stations of the National Seismic Network (RSN) were used, a network operated by Istituto Nazionale di Geofisica e Vulcanologia (INGV) with the contribution from other regional and international networks operated by several providers.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"earthquake catalogue",
+				"Italy",
+				"INGV",
+				"seismicity",
+				"database"
+			],
+			"keywords_source": "manual",
+			"source": "datacite",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-04"
 		},
 		{
 			"key": "Jae2000a",
@@ -33030,6 +33446,72 @@
 			"open_access": false
 		},
 		{
+			"key": "KAHLL2010a",
+			"type": "article",
+			"title": "A Global Landslide Catalog for Hazard Applications: Method, Results, and Limitations",
+			"authors": [
+				"Kirschbaum, Dalia Bach",
+				"Adler, Robert",
+				"Hong, Yang",
+				"Hill, Stephanie",
+				"Lerner-Lam, Arthur"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2010,
+			"journal": "Natural Hazards",
+			"volume": "52",
+			"number": "3",
+			"pages": "561-575",
+			"doi": "10.1007/s11069-009-9401-4",
+			"openalex": "W2153656222",
+			"abstract": "A systematic inventory of landslide events over the globe is valuable for estimating human and economic losses, quantifying the relationship between landslide occurrences and climate variations and for evaluating emerging global landslide prediction efforts based on remote sensing data. This study compiles a landslide catalog for rainfall-triggered events for several years, drawing upon news reports, scholarly articles, and other hazard databases to provide a landslide catalog at the global scale. While this database may only represent a subset of rainfall-triggered landslides globally, due to lack of reports, it presents a lower boundary on the number of events globally and provides initial insight into the spatiotemporal statistical trends in landslide distribution and impact. This article develops a methodology for landslide event compilation that can be used in evaluating global landslide forecasting initiatives and assessing patterns in landslide distribution and frequency worldwide.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"landslides",
+				"global catalog",
+				"rainfall-triggered",
+				"hazard",
+				"news reports"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
+			"checked": false,
+			"open_access": false
+		},
+		{
+			"key": "KB2006a",
+			"type": "techreport",
+			"title": "Landscape Assessment (LA): Sampling and Analysis Methods",
+			"authors": [
+				"Key, Carl H.",
+				"Benson, Nathan C."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2006,
+			"url": "https://research.fs.usda.gov/treesearch/24066",
+			"abstract": "Landscape Assessment primarily addresses the need to identify and quantify fire effects over large areas, at times involving many burns. In contrast to individual case studies, the ability to compare results is emphasized along with the capacity to aggregate information across broad regions and over time. Results show the spatial heterogeneity of burns and how fire interacts with vegetation and topography. The quantity measured and mapped is \"burn severity,\" defined here as a scaled index gauging the magnitude of ecological change caused by fire. In the process, two methodologies are integrated. Burn Remote Sensing (BR) involves remote sensing with Landsat 30-meter data and a derived radiometric value called the Normalized Burn Ratio (NBR). The NBR is temporally differenced between pre- and postfire datasets to determine the extent and degree of change detected from burning. Two timeframes of acquisition identify effects soon after fire and during the next growing season for Initial and Extended Assessments, respectively. The latter includes vegetative recovery potential and delayed mortality. The Burn Index (BI) adds a complementary field sampling approach, called the Composite Burn Index (CBI). It entails a relatively large plot, independent severity ratings for individual strata, and a synoptic rating for the whole plot area. Plot sampling may be used to calibrate and validate remote sensing results, to relate detected radiometric change to actual fire effects on the ground. Alternatively, plot sampling may be implemented in stand-alone field surveys for individual site assessment.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"burn severity",
+				"Normalized Burn Ratio",
+				"dNBR",
+				"Composite Burn Index",
+				"Landsat"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-04",
+			"number": "RMRS-GTR-164-CD",
+			"institution": "USDA Forest Service, Rocky Mountain Research Station",
+			"address": "Fort Collins, CO",
+			"note": "In: Lutes, D. C. et al., FIREMON: Fire Effects Monitoring and Inventory System, LA-1–LA-55"
+		},
+		{
 			"key": "KB2007a",
 			"type": "article",
 			"title": "A Powerful and Efficient Algorithm for Numerical Function Optimization: Artificial Bee Colony (ABC) Algorithm",
@@ -33244,6 +33726,38 @@
 			"retrieved": "2026-11-20",
 			"checked": false,
 			"open_access": false
+		},
+		{
+			"key": "KDKKS2019a",
+			"type": "misc",
+			"title": "International Best Track Archive for Climate Stewardship (IBTrACS) Project, Version 4",
+			"authors": [
+				"Knapp, Kenneth R.",
+				"Diamond, Howard J.",
+				"Kossin, James P.",
+				"Kruk, Michael C.",
+				"Schreck, Carl J."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2019,
+			"url": "https://doi.org/10.25921/82ty-9e16",
+			"doi": "10.25921/82ty-9e16",
+			"publisher": "NOAA National Centers for Environmental Information",
+			"abstract": "The International Best Track Archive for Climate Stewardship (IBTrACS) provides location and intensity for global tropical cyclones. The data span from the 1840s to present, generally providing data at 3-hour intervals. While the best track data is focused on position and intensity (maximum sustained wind speed or minimum central pressure), other parameters are provided by some agencies (e.g., radius of maximum winds, environmental pressure, radius of hurricane force winds, etc.) and are likewise provided in IBTrACS. Files are available subset by Basin or time period.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"tropical cyclones",
+				"best track",
+				"IBTrACS",
+				"hurricanes",
+				"climate data"
+			],
+			"keywords_source": "manual",
+			"source": "datacite",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-04"
 		},
 		{
 			"key": "KE1995a",
@@ -33757,6 +34271,41 @@
 			"source": "crossref",
 			"retrieved": "2026-11-09",
 			"checked": true,
+			"open_access": true
+		},
+		{
+			"key": "KKLDN2010a",
+			"type": "article",
+			"title": "The International Best Track Archive for Climate Stewardship (IBTrACS): Unifying Tropical Cyclone Data",
+			"authors": [
+				"Knapp, Kenneth R.",
+				"Kruk, Michael C.",
+				"Levinson, David H.",
+				"Diamond, Howard J.",
+				"Neumann, Charles J."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2010,
+			"journal": "Bulletin of the American Meteorological Society",
+			"volume": "91",
+			"number": "3",
+			"pages": "363-376",
+			"doi": "10.1175/2009bams2755.1",
+			"openalex": "W1645858368",
+			"abstract": "The goal of the International Best Track Archive for Climate Stewardship (IBTrACS) project is to collect the historical tropical cyclone best-track data from all available Regional Specialized Meteorological Centers (RSMCs) and other agencies, combine the disparate datasets into one product, and disseminate in formats used by the tropical cyclone community. Each RSMC forecasts and monitors storms for a specific region and annually archives best-track data, which consist of information on a storm's position, intensity, and other related parameters. IBTrACS is a new dataset based on the best-track data from numerous sources. Moreover, rather than preferentially selecting one track and intensity for each storm, the mean position, the original intensities from the agencies, and summary statistics are provided. This article discusses the dataset construction, explores the tropical cyclone climatology from IBTrACS, and concludes with an analysis of uncertainty in the tropical cyclone intensity record.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"tropical cyclones",
+				"best track",
+				"IBTrACS",
+				"climate data",
+				"intensity"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
+			"checked": false,
 			"open_access": true
 		},
 		{
@@ -35083,6 +35632,38 @@
 			"retrieved": "2026-10-23",
 			"checked": false,
 			"open_access": false
+		},
+		{
+			"key": "KSZ2015a",
+			"type": "article",
+			"title": "Spatial and Temporal Analysis of a Global Landslide Catalog",
+			"authors": [
+				"Kirschbaum, Dalia",
+				"Stanley, Thomas",
+				"Zhou, Yaping"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2015,
+			"journal": "Geomorphology",
+			"volume": "249",
+			"pages": "4-15",
+			"doi": "10.1016/j.geomorph.2015.03.016",
+			"openalex": "W2061940746",
+			"keywords": [
+				"landslides",
+				"global catalog",
+				"spatial analysis",
+				"temporal analysis",
+				"rainfall"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
+			"checked": false,
+			"open_access": true,
+			"abstract": "Landslide inventories are critical to support investigations of where and when landslides have happened and may occur in the future; however, there is surprisingly little information on the historical occurrence of landslides at the global scale. This paper presents a new publicly available global landslide catalog (GLC), which is based on media reports, online databases, and other sources. This database is currently available at http://ojo-streamer.herokuapp.com/ . The 5741 points in the GLC provide a foundation for evaluating spatial and temporal trends in landslide activity from 2007 to 2013. Globally, landslides were reported most frequently from July to September. Most events occurred in Asia, North America and Southeast Asia. In contrast, fewer than 5% of the fatalities were reported in North America, suggesting a significant amount of under-reporting in other regions as well as potential discrepancies between developing and developed regions. Reported landslide events were also compared to satellite-based precipitation estimates from the Tropical Rainfall Measuring Mission (TRMM) to evaluate the co-occurrence of extreme precipitation and landslide activity. Of the 3550 points considered in a subset of the GLC, approximately 60% of the reported landslides have daily precipitation exceeding the 95th percentile of precipitation calculated over a 14-year TRMM record for the same location. This study also investigated how the recurrence interval of extreme precipitation corresponded to some of the most catastrophic landslide events. In spite of several reporting and cataloging biases, spatial and temporal analysis of the GLC suggests that it is a valuable database for characterizing global patterns of landslide occurrence and evaluating relationships with extreme precipitation at regional and global scales.",
+			"abstract_source": "semanticscholar"
 		},
 		{
 			"key": "KT1951a",
@@ -38480,6 +39061,38 @@
 			"abstract_source": "openalex"
 		},
 		{
+			"key": "LP2007a",
+			"type": "article",
+			"title": "Landslide Hazard Mapping at Selangor, Malaysia Using Frequency Ratio and Logistic Regression Models",
+			"authors": [
+				"Lee, Saro",
+				"Pradhan, Biswajeet"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2007,
+			"journal": "Landslides",
+			"volume": "4",
+			"number": "1",
+			"pages": "33-41",
+			"doi": "10.1007/s10346-006-0047-y",
+			"openalex": "W2057039778",
+			"keywords": [
+				"frequency ratio",
+				"landslide hazard",
+				"logistic regression",
+				"GIS",
+				"Malaysia"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
+			"checked": false,
+			"open_access": false,
+			"abstract": "Landslide hazard is mapped for Selangor, Malaysia, from landslide locations identified in aerial photographs and field surveys and from factors taken from topographic and geological maps and satellite images. The relation between the landslides and each factor is measured by the frequency ratio and by logistic regression, and the two resulting hazard maps are verified against the landslide locations and compared.",
+			"abstract_source": "manual"
+		},
+		{
 			"key": "LP2008a",
 			"type": "article",
 			"title": "Spatial Econometric Modeling of Origin-Destination Flows",
@@ -41485,6 +42098,32 @@
 			"retrieved": "2026-12-03"
 		},
 		{
+			"key": "Mic2026a",
+			"type": "misc",
+			"title": "Planetary Computer: MODIS Burned Area Monthly",
+			"authors": [
+				"Microsoft"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://planetarycomputer.microsoft.com/dataset/modis-64A1-061",
+			"abstract": "The Terra and Aqua combined MCD64A1 Version 6.1 Burned Area data product is a monthly, global gridded 500 meter (m) product containing per-pixel burned-area and quality information, served by the Microsoft Planetary Computer as Cloud-Optimized GeoTIFFs through its STAC API.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"burned area",
+				"MODIS",
+				"STAC",
+				"cloud-optimized GeoTIFF",
+				"Planetary Computer"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-04"
+		},
+		{
 			"key": "Min2016a",
 			"type": "article",
 			"title": "NYC 311: A Tract-Level Analysis of Citizen–Government Contacting in New York City",
@@ -43589,6 +44228,38 @@
 			"open_access": false
 		},
 		{
+			"key": "MS2003a",
+			"type": "article",
+			"title": "A Review and New Insights on the Estimation of the b-Value and Its Uncertainty",
+			"authors": [
+				"Marzocchi, W.",
+				"Sandri, L."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2003,
+			"journal": "Annals of Geophysics",
+			"volume": "46",
+			"number": "6",
+			"pages": "1271-1282",
+			"doi": "10.4401/ag-3472",
+			"openalex": "W2320274497",
+			"abstract": "The estimation of the b-value of the Gutenberg-Richter Law and its uncertainty is crucial in seismic hazard studies, as well as in verifying theoretical assertions, such as, for example, the universality of the Gutenberg-Richter Law. In spite of the importance of this issue, many scientific papers still adopt formulas that lead to different estimations. The aim of this paper is to review the main concepts relative to the estimation of the b-value and its uncertainty, and to provide some new analytical and numerical insights on the biases introduced by the unavoidable use of binned magnitudes, and by the measurement errors on the magnitude. It is remarked that, although corrections for binned magnitudes were suggested in the past, they are still very often neglected in the estimation of the b-value, implicitly by assuming that the magnitude is a continuous random variable. In particular, we show that: i) the assumption of continuous magnitude can lead to strong bias in the b-value estimation, and to a significant underestimation of its uncertainty, also for binning of ?M = 0.1; ii) a simple correction applied to the continuous formula causes a drastic reduction of both biases; iii) very simple formulas, until now mostly ignored, provide estimations without significant biases; iv) the effect on the bias due to the measurement errors is negligible compared to the use of binned magnitudes.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"b-value",
+				"Gutenberg-Richter",
+				"maximum likelihood",
+				"magnitude binning",
+				"uncertainty"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "MSA2003a",
 			"type": "article",
 			"title": "The complex-step derivative approximation",
@@ -45492,6 +46163,32 @@
 			"retrieved": "2026-12-03"
 		},
 		{
+			"key": "NASA2026c",
+			"type": "misc",
+			"title": "Global Landslide Catalog Export",
+			"authors": [
+				"NASA Goddard Space Flight Center"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://catalog.data.gov/dataset/global-landslide-catalog-export",
+			"abstract": "The Global Landslide Catalog (GLC) was developed with the goal of identifying rainfall-triggered landslide events around the world, regardless of size, impacts or location. The GLC considers all types of mass movements triggered by rainfall, which have been reported in the media, disaster databases, scientific reports, or other sources. The GLC has been compiled since 2007 at NASA Goddard Space Flight Center. This dataset on data.nasa.gov was a one-time export from the Global Landslide Catalog maintained separately.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"landslides",
+				"global catalog",
+				"rainfall-triggered",
+				"open data",
+				"NASA"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-04"
+		},
+		{
 			"key": "NASEM2019a",
 			"type": "book",
 			"title": "Reproducibility and Replicability in Science",
@@ -45659,6 +46356,32 @@
 			"retrieved": "2026-11-02",
 			"checked": true,
 			"open_access": true
+		},
+		{
+			"key": "NHC2026a",
+			"type": "misc",
+			"title": "Saffir-Simpson Hurricane Wind Scale",
+			"authors": [
+				"National Hurricane Center"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://www.nhc.noaa.gov/aboutsshws.php",
+			"abstract": "The Saffir-Simpson Hurricane Wind Scale is a 1 to 5 rating based only on a hurricane's maximum sustained wind speed. This scale does not take into account other potentially deadly hazards such as storm surge, rainfall flooding, and tornadoes. The Saffir-Simpson Hurricane Wind Scale estimates potential property damage. While all hurricanes produce life-threatening winds, hurricanes rated Category 3 and higher are known as major hurricanes.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"Saffir-Simpson scale",
+				"hurricanes",
+				"wind speed",
+				"categories",
+				"tropical cyclones"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-04"
 		},
 		{
 			"key": "NJKC2019a",
@@ -47143,6 +47866,37 @@
 			"open_access": true
 		},
 		{
+			"key": "Oga1983a",
+			"type": "article",
+			"title": "Estimation of the Parameters in the Modified Omori Formula for Aftershock Frequencies by the Maximum Likelihood Procedure",
+			"authors": [
+				"Ogata, Yosihiko"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1983,
+			"journal": "Journal of Physics of the Earth",
+			"volume": "31",
+			"number": "2",
+			"pages": "115-124",
+			"doi": "10.4294/jpe1952.31.115",
+			"openalex": "W2075751550",
+			"abstract": "This paper proposes the maximum likelihood method to estimate the parameters of the modified Omori formula for aftershock sequences directly based on a time series of aftershocks. The likelihood function is derived by assuming that the aftershocks are distributed according to a certain non-stationary Poisson process. This method incidentally provides the asymptotic error distribution of the estimates. Statistical comparison of the characteristic parameters between two aftershock sequences, parameter estimation in case of the existence of the secondary aftershocks and other related problems are also discussed. As illustrative examples of calculations, some aftershock data are analyzed.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"aftershocks",
+				"modified Omori formula",
+				"maximum likelihood",
+				"point process",
+				"seismicity"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "OGC2006a",
 			"type": "misc",
 			"title": "OpenGIS Web Map Service (WMS) Implementation Specification, Version 1.3.0",
@@ -47747,6 +48501,32 @@
 			"checked": false,
 			"open_access": true,
 			"retrieved": "2026-12-03"
+		},
+		{
+			"key": "Ope2026c",
+			"type": "misc",
+			"title": "Flood API",
+			"authors": [
+				"Open-Meteo"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://open-meteo.com/en/docs/flood-api",
+			"abstract": "Simulated river discharge at 5 km resolution from 1984 up to 7 months forecast. This API uses reanalysis and forecast data from the Global Flood Awareness System (GloFAS). Per default, GloFAS version 4 with seamless data from 1984 until 7 months of forecast is used. Please note: Due to the 5 km resolution the closest river might not be selected correctly. Varying coordinates by 0.1° can help to get a more representable discharge rate.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"river discharge",
+				"GloFAS",
+				"flood",
+				"API",
+				"open data"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-04"
 		},
 		{
 			"key": "OSC2015a",
@@ -54873,6 +55653,38 @@
 			"checked": false
 		},
 		{
+			"key": "SB1982a",
+			"type": "article",
+			"title": "The Standard Error of the Magnitude-Frequency b Value",
+			"authors": [
+				"Shi, Yaolin",
+				"Bolt, Bruce A."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1982,
+			"journal": "Bulletin of the Seismological Society of America",
+			"volume": "72",
+			"number": "5",
+			"pages": "1677-1687",
+			"doi": "10.1785/bssa0720051677",
+			"openalex": "W1923991055",
+			"abstract": "Estimated b values in log N = a − bM are widely used in seismicity comparisons and risk analysis, but uncertainties have been little explored. In this paper, the usual F probability density distribution for b is given and compared with an asymptotic form for temporally varying b. Convenient tables for the standard error of b are given that allow statistical tests to accompany investigations of both temporal and spatial variations of b. With large samples and slow temporal changes in b, the standard error of b is σ ( b ^ ) = 2.30 b 2 σ ( M _ ) , where σ 2 ( M _ ) = ∑ i − 1 n ( M i − M _ ) 2 / n ( n − 1 ) . In an example from central California, stable estimates of b require a space-time window containing about 100 earthquakes. From 1952 to 1978, the average b and 90 per cent confidence limits are 0.95 (+0.94, −0.30). Some fluctuations of b are statistically significant but some are not. Within 90 per cent confidence limits, b changes from a low of 0.60 (+0.11, −0.09) in 1955 to a high of 1.39 (+0.25, −0.21) in 1967 and drops to 0.72 (+0.13, −0.10) in 1975. In this example, no correlation between large earthquakes (M > 5) and b variations occurred.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"b-value",
+				"standard error",
+				"magnitude-frequency",
+				"maximum likelihood",
+				"seismicity"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "SB1988a",
 			"type": "article",
 			"title": "Term-Weighting Approaches in Automatic Text Retrieval",
@@ -61975,6 +62787,39 @@
 			"open_access": false
 		},
 		{
+			"key": "UOM1995a",
+			"type": "article",
+			"title": "The Centenary of the Omori Formula for a Decay Law of Aftershock Activity",
+			"authors": [
+				"Utsu, Tokuji",
+				"Ogata, Yosihiko",
+				"Matsu'ura, Ritsuko S."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1995,
+			"journal": "Journal of Physics of the Earth",
+			"volume": "43",
+			"number": "1",
+			"pages": "1-33",
+			"doi": "10.4294/jpe1952.43.1",
+			"openalex": "W1999287311",
+			"abstract": "The Omori formula n(t)=K(t+c) -1 and its modified form n(t)=K(t+c) -P have been successfully applied to many aftershock sequences since the former was proposed just 100 years ago. This paper summarizes studies using these formulae. The problems of fitting these formulae and related point process models to observational data are discussed mainly. Studies published during the last 1/3 century confirmed that the modified Omori formula generally provides an appropriate representation of the temporal variation of aftershock activity. Although no systematic dependence of the index p has been found on the magnitude of the main shock and on the lowest limit of magnitude above which aftershocks are counted, this index (usually p = 0.9-1.5) differs from sequence to. sequence. This variability may be related to the tectonic condition of the region such as structural heterogeneity, stress, and temperature, but it is not clear which factor is most significant in controlling the p value. The constant c is a controversial quantity. It is strongly influenced by incomplete detection of small aftershocks in the early stage of sequence. Careful analyses indicate that c is positive at least for some sequences. Point process models for the temporal pattern of shallow seismicity must include the existence of aftershocks, most suitably expressed by the modified Omori law. Among such models, the ETAS model seems to best represent the main features of seismicity with only five parameters. An anomalous decrease in aftershock activity below the level predicted by the modified Omori formula sometimes precedes a large aftershock. An anomalous decrease in seismic activity of a region below the level predicted by the ETAS model is sometimes followed by a large earthquake in the same or in a neighboring region.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"aftershocks",
+				"Omori formula",
+				"decay law",
+				"p-value",
+				"seismicity"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "URA2026a",
 			"type": "misc",
 			"title": "Master Plan 2025 Planning Area Boundary (No Sea)",
@@ -62077,6 +62922,34 @@
 			"retrieved": "2026-12-03",
 			"checked": false,
 			"open_access": true
+		},
+		{
+			"key": "USGS2017a",
+			"type": "misc",
+			"title": "Advanced National Seismic System (ANSS) Comprehensive Catalog",
+			"authors": [
+				"U.S. Geological Survey"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2017,
+			"url": "https://doi.org/10.5066/F7MS3QZH",
+			"doi": "10.5066/f7ms3qzh",
+			"publisher": "U.S. Geological Survey",
+			"abstract": "The ANSS Comprehensive Earthquake Catalog (ComCat) contains earthquake source parameters and related products contributed by seismic networks around the world.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"earthquake catalogue",
+				"ComCat",
+				"ANSS",
+				"seismicity",
+				"USGS"
+			],
+			"keywords_source": "manual",
+			"source": "datacite",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-04"
 		},
 		{
 			"key": "USGS2024a",
@@ -64862,6 +65735,70 @@
 			"retrieved": "2026-11-02",
 			"checked": true,
 			"open_access": true
+		},
+		{
+			"key": "WW2000a",
+			"type": "article",
+			"title": "Minimum Magnitude of Completeness in Earthquake Catalogs: Examples from Alaska, the Western United States, and Japan",
+			"authors": [
+				"Wiemer, Stefan",
+				"Wyss, Max"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2000,
+			"journal": "Bulletin of the Seismological Society of America",
+			"volume": "90",
+			"number": "4",
+			"pages": "859-869",
+			"doi": "10.1785/0119990114",
+			"openalex": "W2163379050",
+			"abstract": "We mapped the minimum magnitude of complete reporting, M c , for Alaska, the western United States, and for the JUNEC earthquake catalog of Japan. Mc was estimated based on its departure from the linear frequency-magnitude relation of the 250 closest earthquakes to grid nodes, spaced 10 km apart. In all catalogs studied, Mc was strongly heterogeneous. In offshore areas the Mc was typically one unit of magnitude higher than onshore. On land also, Mc can vary by one order of magnitude over distance less than 50 km. We recommend that seismicity studies that depend on complete sets of small earthquakes should be limited to areas with similar Mc, or the minimum magnitude for the analysis has to be raised to the highest common value of Mc. We believe that the data quality, as reflected by the Mc level, should be used to define the spatial extent of seismicity studies where Mc plays a role. The method we use calculates the goodness of fit between a power law fit to the data and the observed frequency-magnitude distribution as a function of a lower cutoff of the magnitude data. Mc is defined as the magnitude at which 90% of the data can be modeled by a power law fit. Mc in the 1990s is approximately 1.2 0.4 in most parts of California, 1.8 0.4 in most of Alaska (Aleutians and Panhandle excluded), and at a higher level in the JUNEC catalog for Japan. Various sources, such as explosions and earthquake families beneath volcanoes, can lead to distributions that cannot be fit well by power laws. For the Hokkaido region we demonstrate how neglecting the spatial variability of M c can lead to erroneous assumptions about deviations from self-similarity of earthquake scaling.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"magnitude of completeness",
+				"earthquake catalogue",
+				"maximum curvature",
+				"b-value",
+				"seismicity"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
+			"checked": false,
+			"open_access": false
+		},
+		{
+			"key": "WW2005a",
+			"type": "article",
+			"title": "Assessing the Quality of Earthquake Catalogues: Estimating the Magnitude of Completeness and Its Uncertainty",
+			"authors": [
+				"Woessner, Jochen",
+				"Wiemer, Stefan"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2005,
+			"journal": "Bulletin of the Seismological Society of America",
+			"volume": "95",
+			"number": "2",
+			"pages": "684-698",
+			"doi": "10.1785/0120040007",
+			"openalex": "W2104292910",
+			"abstract": "Abstract We introduce a new method to determine the magnitude of completeness M c and its uncertainty. Our method models the entire magnitude range (EMR method) consisting of the self-similar complete part of the frequency-magnitude distribution and the incomplete portion, thus providing a comprehensive seismicity model. We compare the EMR method with three existing techniques, finding that EMR shows a superior performance when applied to synthetic test cases or real data from regional and global earthquake catalogues. This method, however, is also the most computationally intensive. Accurate knowledge of M c is essential for many seismicity-based studies, and particularly for mapping out seismicity parameters such as the b-value of the Gutenberg-Richter relationship. By explicitly computing the uncertainties in M c using a bootstrap approach, we show that uncertainties in b-values are larger than traditionally assumed, especially when considering small sample sizes. As examples, we investigated temporal variations of M c for the 1992 Landers aftershock sequence and found that it was underestimated on average by 0.2 with former techniques. Mapping M c on a global scale, M c reveals considerable spatial variations for the Harvard Centroid Moment Tensor (CMT) (5.3 � M c � 6.0) and the International Seismological Centre (ISC) catalogue (4.3 � M c � 5.0).",
+			"abstract_source": "openalex",
+			"keywords": [
+				"magnitude of completeness",
+				"earthquake catalogue",
+				"bootstrap",
+				"uncertainty",
+				"b-value"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
+			"checked": false,
+			"open_access": false
 		},
 		{
 			"key": "WWSHL...2024a",
