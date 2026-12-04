@@ -3725,6 +3725,42 @@
 			"open_access": true
 		},
 		{
+			"key": "BCDMS...2019a",
+			"type": "techreport",
+			"title": "IEA Wind TCP Task 37: Systems Engineering in Wind Energy - WP2.1 Reference Wind Turbines",
+			"authors": [
+				"Bortolotti, Pietro",
+				"Canet Tarres, Helena",
+				"Dykes, Katherine",
+				"Merz, Karl",
+				"Sethuraman, Latha",
+				"Verelst, David",
+				"Zahle, Frederik"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2019,
+			"doi": "10.2172/1529216",
+			"openalex": "W2955101994",
+			"abstract": "This report describes two wind turbine models developed within the second work package (WP2) of IEA Wind Task 37 on Wind Energy Systems Engineering: Integrated RD&D. The wind turbine models aim at acting as references for future research projects on wind energy, representing a modern land-based wind turbine and a next generation offshore wind turbine. The land-based design is a class IIIA geared configuration with a rated electrical power of 3.4-megawatts, a rotor diameter of 130 meters (m), and a hub height of 110 m. The offshore design is a class IA configuration with a rated electrical power of 10.0 megawatts, a rotor diameter of 198 m, and a hub height of 119 m. The offshore turbine adopts a direct-drive generator.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"reference wind turbine",
+				"IEA Wind Task 37",
+				"land-based turbine",
+				"offshore turbine",
+				"systems engineering"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
+			"checked": false,
+			"open_access": true,
+			"number": "NREL/TP-5000-73492",
+			"institution": "National Renewable Energy Laboratory",
+			"address": "Golden, CO"
+		},
+		{
 			"key": "BCH2022a",
 			"type": "article",
 			"title": "Survival Regression with Accelerated Failure Time Model in XGBoost",
@@ -16702,6 +16738,35 @@
 			"open_access": false
 		},
 		{
+			"key": "Duf2020a",
+			"type": "misc",
+			"title": "turbine-models: NLR Wind Turbine Power Curve Archive",
+			"authors": [
+				"Duffy, Patrick"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2020,
+			"url": "https://github.com/NatLabRockies/turbine-models",
+			"doi": "10.11578/dc.20210112.1",
+			"note": "Software and data; BSD 3-Clause",
+			"abstract": "The (wind) turbine-models GitHub repo hosts an archive/database of turbine models already in the public domain. This includes mainly tabular power and thrust (when available) curve data in .csv files, other technical data, as well as documentation and references built with Sphinx/GitHub Pages. There is a script called \"curve_parser.py\" to assist with the parsing of power and thrust curves, but this repo is mostly a central location for turbine model data.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"wind turbines",
+				"power curves",
+				"open data",
+				"NREL",
+				"turbine models"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-04",
+			"publisher": "National Renewable Energy Laboratory"
+		},
+		{
 			"key": "DV2003a",
 			"type": "book",
 			"title": "An Introduction to the Theory of Point Processes, Vol. I: Elementary Theory and Methods",
@@ -20177,6 +20242,38 @@
 			"retrieved": "2026-11-18",
 			"checked": false,
 			"open_access": false
+		},
+		{
+			"key": "FH2012a",
+			"type": "article",
+			"title": "Distance Transforms of Sampled Functions",
+			"authors": [
+				"Felzenszwalb, Pedro F.",
+				"Huttenlocher, Daniel P."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2012,
+			"journal": "Theory of Computing",
+			"volume": "8",
+			"number": "1",
+			"pages": "415-428",
+			"doi": "10.4086/toc.2012.v008a019",
+			"openalex": "W1518641734",
+			"abstract": "We describe linear-time algorithms for solving a class of problems that involve transforming a cost function on a grid using spatial information. These problems can be viewed as a generalization of classical distance transforms of binary images, where the binary image is replaced by an arbitrary function on a grid. Alternatively they can be viewed in terms of the minimum convolution of two functions, which is an important operation in grayscale morphology. A consequence of our techniques is a simple and fast method for computing the Euclidean distance transform of a binary image. Our algorithms are also applicable to Viterbi decoding, belief propagation, and optimal control.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"distance transform",
+				"Euclidean distance",
+				"lower envelope",
+				"image processing",
+				"linear-time algorithm"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
+			"checked": false,
+			"open_access": true
 		},
 		{
 			"key": "FHM2018a",
@@ -31635,6 +31732,40 @@
 			"open_access": true
 		},
 		{
+			"key": "JCKGB2020a",
+			"type": "article",
+			"title": "A Review on the Complementarity of Renewable Energy Sources: Concept, Metrics, Application and Future Research Directions",
+			"authors": [
+				"Jurasz, J.",
+				"Canales, F. A.",
+				"Kies, A.",
+				"Guezgouz, M.",
+				"Beluco, A."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2020,
+			"journal": "Solar Energy",
+			"volume": "195",
+			"pages": "703-724",
+			"doi": "10.1016/j.solener.2019.11.087",
+			"openalex": "W2933024154",
+			"abstract": "Global and regional trends indicate that energy demand will soon be covered by a widespread deployment of renewable energy sources. However, the weather and climate driven energy sources are characterized by a significant spatial and temporal variability. One of the commonly mentioned solutions to overcome the mismatch between demand and supply provided by renewable generation is a hybridization of two or more energy sources into a single power station (like wind-solar, solar-hydro or solar-wind-hydro). The operation of hybrid energy sources is based on the complementary nature of renewable sources. Considering the growing importance of such systems and increasing number of research activities in this area this paper presents a comprehensive review of studies which investigated, analyzed, quantified and utilized the effect of temporal, spatial and spatiotemporal complementarity between renewable energy sources. The review starts with a brief overview of available research papers, formulates detailed definition of major concepts, summarizes current research directions and ends with prospective future research activities. The review provides a chronological and spatial information with regard to the studies on the complementarity concept.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"complementarity",
+				"renewable energy",
+				"hybrid power systems",
+				"solar and wind",
+				"correlation"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "JDLCL2019a",
 			"type": "inproceedings",
 			"title": "PubMedQA: A Dataset for Biomedical Research Question Answering",
@@ -31858,6 +31989,40 @@
 			],
 			"keywords_source": "openalex",
 			"retrieved": "2026-11-20",
+			"checked": false,
+			"open_access": false
+		},
+		{
+			"key": "JHMG1978a",
+			"type": "article",
+			"title": "Methods for Estimating Wind Speed Frequency Distributions",
+			"authors": [
+				"Justus, C. G.",
+				"Hargraves, W. R.",
+				"Mikhail, Amir",
+				"Graber, Denise"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1978,
+			"journal": "Journal of Applied Meteorology",
+			"volume": "17",
+			"number": "3",
+			"pages": "350-353",
+			"doi": "10.1175/1520-0450(1978)017<0350:mfewsf>2.0.co;2",
+			"openalex": "W2179417658",
+			"abstract": "The Weibull function is discussed for representation of the wind speed frequency distribution. Methods are presented for estimating the two Weibull parameters (scale factor c and shape factor k) from simple wind statistics. Comparison is made with a recently proposed method based on the “square-root-normal” distribution with mean wind speed and fastest mile data as input statistics. The Weibull distribution is shown to give smaller root-mean-square errors than the square-root-normal distribution when fitting actual distributions of observed wind speed. Another advantage of the Weibull distribution is the available methodology for projecting to another height the observed Weibull distribution parameters at anemometer height.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"Weibull distribution",
+				"wind speed",
+				"frequency distribution",
+				"wind energy",
+				"parameter estimation"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
 			"checked": false,
 			"open_access": false
 		},
@@ -46708,6 +46873,40 @@
 			"open_access": true
 		},
 		{
+			"key": "OCDMH2013a",
+			"type": "techreport",
+			"title": "Land-Use Requirements for Solar Power Plants in the United States",
+			"authors": [
+				"Ong, Sean",
+				"Campbell, Clinton",
+				"Denholm, Paul",
+				"Margolis, Robert",
+				"Heath, Garvin"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2013,
+			"doi": "10.2172/1086349",
+			"openalex": "W2217934143",
+			"abstract": "This report provides data and analysis of the land use associated with utility-scale ground-mounted solar facilities, defined as installations greater than 1 MW. We begin by discussing standard land-use metrics as established in the life-cycle assessment literature and then discuss their applicability to solar power plants. We present total and direct land-use results for various solar technologies and system configurations, on both a capacity and an electricity-generation basis. The total area corresponds to all land enclosed by the site boundary. The direct area comprises land directly occupied by solar arrays, access roads, substations, service buildings, and other infrastructure. As of the third quarter of 2012, the solar projects we analyze represent 72% of installed and under-construction utility-scale PV and CSP capacity in the United States.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"land use",
+				"solar power plants",
+				"photovoltaics",
+				"concentrating solar power",
+				"capacity density"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
+			"checked": false,
+			"open_access": true,
+			"number": "NREL/TP-6A20-56290",
+			"institution": "National Renewable Energy Laboratory",
+			"address": "Golden, CO"
+		},
+		{
 			"key": "OCPB2016a",
 			"type": "article",
 			"title": "Conic Optimization via Operator Splitting and Homogeneous Self-Dual Embedding",
@@ -48796,6 +48995,38 @@
 			"retrieved": "2026-11-18",
 			"checked": false,
 			"open_access": true
+		},
+		{
+			"key": "PH1978a",
+			"type": "article",
+			"title": "On the Use of Power Laws for Estimates of Wind Power Potential",
+			"authors": [
+				"Peterson, Ernest W.",
+				"Hennessey, Joseph P."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1978,
+			"journal": "Journal of Applied Meteorology",
+			"volume": "17",
+			"number": "3",
+			"pages": "390-394",
+			"doi": "10.1175/1520-0450(1978)017<0390:otuopl>2.0.co;2",
+			"openalex": "W2166163865",
+			"abstract": "The evaluation of wind power potential at a proposed aerogenerator site by extrapolation from measured winds at a reference level is investigated. It is shown that the total mean wind power density is not particularly sensitive to the selection of roughness length or power law exponent; over the entire likely range of these parameters the wind power in the mean flow at typical aerogenerator hub heights is within 1.4–4 times the power at a reference height of about 10 m. In lieu of in situ profile measurements, it is suggested that a power law exponent of 1/7 is adequate for realistic but conservative estimates of the available wind power except at extremely rough sites where the estimates may only be conservative.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"wind shear",
+				"power law",
+				"wind power potential",
+				"hub height",
+				"extrapolation"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
+			"checked": false,
+			"open_access": false
 		},
 		{
 			"key": "PHLLU...2024a",
@@ -52373,6 +52604,52 @@
 			"retrieved": "2026-10-23",
 			"checked": false,
 			"open_access": false
+		},
+		{
+			"key": "RNTSZ...2019a",
+			"type": "article",
+			"title": "ENSPRESO - An Open, EU-28 Wide, Transparent and Coherent Database of Wind, Solar and Biomass Energy Potentials",
+			"authors": [
+				"Ruiz, P.",
+				"Nijs, W.",
+				"Tarvydas, D.",
+				"Sgobbi, A.",
+				"Zucker, A.",
+				"Pilli, R.",
+				"Jonsson, R.",
+				"Camia, A.",
+				"Thiel, C.",
+				"Hoyer-Klick, C.",
+				"Dalla Longa, F.",
+				"Kober, T.",
+				"Badger, J.",
+				"Volker, P.",
+				"Elbersen, B. S.",
+				"Brosowski, A.",
+				"Thrän, D."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2019,
+			"journal": "Energy Strategy Reviews",
+			"volume": "26",
+			"pages": "100379",
+			"doi": "10.1016/j.esr.2019.100379",
+			"openalex": "W2968313839",
+			"abstract": "Data on the potential generation of energy from wind, solar and biomass is crucial for analysing their development, as it sets the limits on how much additional capacity it is feasible to install. This paper presents the methodologies used for the development of ENSPRESO, ENergy System Potentials for Renewable Energy SOurces, an EU-28 wide, open dataset for energy models on renewable energy potentials, at national and regional levels for the 2010–2050 period. In ENSPRESO, coherent GIS-based land-restriction scenarios are developed. For wind, resource evaluation also considers setback distances, as well as high resolution geo-spatial wind speed data. For solar, potentials are derived from irradiation data and available area for solar applications. Both wind and solar have separately a potential electricity production which is equivalent to three times the EU's 2016 electricity demand, with wind onshore and solar requiring 16% and 1.4% of total land, respectively. For biomass, agriculture, forestry and waste sectors are considered. Their respective sustainable potentials are equivalent to a minimum 10%, 1.5% and 1% of the total EU primary energy use. ENSPRESO can enrich the results of any energy model (e.g. JRC-EU-TIMES) by improving its analyses of the competition and complementarity of energy technologies.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"renewable energy potentials",
+				"land restriction scenarios",
+				"wind",
+				"solar",
+				"GIS"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
+			"checked": false,
+			"open_access": true
 		},
 		{
 			"key": "RP2002a",
@@ -56079,6 +56356,38 @@
 			"source": "crossref",
 			"retrieved": "2026-11-02",
 			"checked": true,
+			"open_access": false
+		},
+		{
+			"key": "SL2000a",
+			"type": "article",
+			"title": "Modern Estimation of the Parameters of the Weibull Wind Speed Distribution for Wind Energy Analysis",
+			"authors": [
+				"Seguro, J. V.",
+				"Lambert, T. W."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2000,
+			"journal": "Journal of Wind Engineering and Industrial Aerodynamics",
+			"volume": "85",
+			"number": "1",
+			"pages": "75-84",
+			"doi": "10.1016/s0167-6105(99)00122-1",
+			"openalex": "W1964342496",
+			"abstract": "Three methods of estimating the shape and scale parameters of the Weibull distribution of wind speed for wind energy analysis are compared on a sample of wind speed data: the maximum likelihood method, a modified maximum likelihood method for wind speeds given as a frequency distribution, and the graphical method. The maximum likelihood method is recommended for time series of wind speed, and the modified maximum likelihood method for wind speeds in the form of a frequency distribution.",
+			"abstract_source": "manual",
+			"keywords": [
+				"Weibull distribution",
+				"maximum likelihood",
+				"wind speed",
+				"wind energy",
+				"parameter estimation"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-04",
+			"checked": false,
 			"open_access": false
 		},
 		{
