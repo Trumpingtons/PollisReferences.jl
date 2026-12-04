@@ -23184,6 +23184,33 @@
 			"checked": true
 		},
 		{
+			"key": "Glo2025a",
+			"type": "misc",
+			"title": "Global Forest Change 2000-2024, Version 1.12: Data Download",
+			"authors": [
+				"Global Land Analysis and Discovery laboratory, University of Maryland"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2025,
+			"url": "https://storage.googleapis.com/earthenginepartners-hansen/GFC-2024-v1.12/download.html",
+			"note": "Dataset, version 1.12; CC BY 4.0",
+			"abstract": "Results from time-series analysis of Landsat images in characterizing global forest extent and change from 2000 through 2024. The Global Land Analysis and Discovery (GLAD) laboratory at the University of Maryland, in partnership with Global Forest Watch (GFW), provides annually updated global-scale forest loss data, derived using Landsat time-series imagery. These data are a relative indicator of spatiotemporal trends in forest loss dynamics globally; inconsistencies exist due to differences in Landsat sensor technology, data richness and algorithm adjustments. Definitive area estimation should not be made using pixel counts from the forest loss layers; the maps may be used as a stratifier in sample-based area estimation. Tree cover in the year 2000 is defined as canopy closure for all vegetation taller than 5 m in height; forest loss as a stand-replacement disturbance, or a change from a forest to non-forest state; forest gain 2000-2012 as the inverse of loss. Licensed under a Creative Commons Attribution 4.0 International License.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"forest loss",
+				"tree cover",
+				"Landsat",
+				"Global Forest Change",
+				"open data"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-03"
+		},
+		{
 			"key": "GLSML2019a",
 			"type": "article",
 			"title": "A two-stage method for text line detection in historical documents",
@@ -28046,6 +28073,51 @@
 			"publisher": "Zenodo"
 		},
 		{
+			"key": "HPMHT...2013a",
+			"type": "article",
+			"title": "High-Resolution Global Maps of 21st-Century Forest Cover Change",
+			"authors": [
+				"Hansen, M. C.",
+				"Potapov, P. V.",
+				"Moore, R.",
+				"Hancher, M.",
+				"Turubanova, S. A.",
+				"Tyukavina, A.",
+				"Thau, D.",
+				"Stehman, S. V.",
+				"Goetz, S. J.",
+				"Loveland, T. R.",
+				"Kommareddy, A.",
+				"Egorov, A.",
+				"Chini, L.",
+				"Justice, C. O.",
+				"Townshend, J. R. G."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2013,
+			"journal": "Science",
+			"volume": "342",
+			"number": "6160",
+			"pages": "850-853",
+			"doi": "10.1126/science.1244693",
+			"openalex": "W1981213426",
+			"abstract": "Quantification of global forest change has been lacking despite the recognized importance of forest ecosystem services. In this study, Earth observation satellite data were used to map global forest loss (2.3 million square kilometers) and gain (0.8 million square kilometers) from 2000 to 2012 at a spatial resolution of 30 meters. The tropics were the only climate domain to exhibit a trend, with forest loss increasing by 2101 square kilometers per year. Brazil's well-documented reduction in deforestation was offset by increasing forest loss in Indonesia, Malaysia, Paraguay, Bolivia, Zambia, Angola, and elsewhere. Intensive forestry practiced within subtropical forests resulted in the highest rates of forest change globally. Boreal forest loss due largely to fire and forestry was second to that in the tropics in absolute and proportional terms. These results depict a globally consistent and locally relevant record of forest change.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"forest loss",
+				"forest gain",
+				"Landsat",
+				"global forest change",
+				"deforestation"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "HPY2000a",
 			"type": "inproceedings",
 			"title": "Mining Frequent Patterns without Candidate Generation",
@@ -30917,6 +30989,35 @@
 			"legacy_key": "IMCGJMR2022a"
 		},
 		{
+			"key": "IME2026a",
+			"type": "misc",
+			"title": "10m Annual Land Use Land Cover (9-class) V2",
+			"authors": [
+				"Impact Observatory",
+				"Microsoft",
+				"Esri"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://planetarycomputer.microsoft.com/dataset/io-lulc-annual-v02",
+			"note": "Dataset on the Microsoft Planetary Computer; CC BY 4.0",
+			"abstract": "Time series of annual global maps of land use and land cover (LULC). It currently has data from 2017-2023. The maps are derived from ESA Sentinel-2 imagery at 10m resolution. Each map is a composite of LULC predictions for 9 classes throughout the year in order to generate a representative snapshot of each year. This dataset was generated by Impact Observatory, which used billions of human-labeled pixels (curated by the National Geographic Society) to train a deep learning model for land classification. Each global map was produced by applying this model to the Sentinel-2 annual scene collections from the Microsoft Planetary Computer. Each of the maps has an assessed average accuracy of over 75%. These maps have been improved from Impact Observatory’s previous release and provide a relative reduction in the amount of anomalous change between classes, particularly between “Bare” and any of the vegetative classes “Trees,” “Crops,” “Flooded Vegetation,” and “Rangeland”. All years are available under a Creative Commons BY-4.0.",
+			"abstract_source": "publisher",
+			"keywords": [
+				"land use and land cover",
+				"Sentinel-2",
+				"annual maps",
+				"Planetary Computer",
+				"open data"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"checked": false,
+			"open_access": true,
+			"retrieved": "2026-12-03"
+		},
+		{
 			"key": "IMF2025a",
 			"type": "misc",
 			"title": "IMF Data: API Documentation",
@@ -31380,6 +31481,37 @@
 			"retrieved": "2026-11-02",
 			"checked": true,
 			"open_access": true
+		},
+		{
+			"key": "Jae2000a",
+			"type": "article",
+			"title": "Landscape Division, Splitting Index, and Effective Mesh Size: New Measures of Landscape Fragmentation",
+			"authors": [
+				"Jaeger, Jochen A. G."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2000,
+			"journal": "Landscape Ecology",
+			"volume": "15",
+			"number": "2",
+			"pages": "115-130",
+			"doi": "10.1023/a:1008129329289",
+			"openalex": "W2105259992",
+			"abstract": "Three new measures of landscape fragmentation: the degree of landscape division, the splitting index and the effective mesh size, built on the probability that two points chosen at random in a region lie in the same patch, that is, are connected. The effective mesh size, that probability multiplied by the total area of the region, is the area reachable from a point chosen at random without crossing a barrier, and is suited to comparing the fragmentation of regions of different total size.",
+			"abstract_source": "manual",
+			"keywords": [
+				"landscape fragmentation",
+				"effective mesh size",
+				"landscape division",
+				"splitting index",
+				"habitat connectivity"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
 		},
 		{
 			"key": "JB1987a",
@@ -33461,6 +33593,42 @@
 			"retrieved": "2026-11-09",
 			"checked": true,
 			"open_access": true
+		},
+		{
+			"key": "KKSMM...2021a",
+			"type": "inproceedings",
+			"title": "Global Land Use / Land Cover with Sentinel 2 and Deep Learning",
+			"authors": [
+				"Karra, Krishna",
+				"Kontgis, Caitlin",
+				"Statman-Weil, Zoe",
+				"Mazzariello, Joseph C.",
+				"Mathis, Mark",
+				"Brumby, Steven P."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2021,
+			"pages": "4704-4707",
+			"doi": "10.1109/igarss47720.2021.9553499",
+			"openalex": "W3207200417",
+			"abstract": "Land use/land cover (LULC) maps are foundational geospatial data products needed by analysts and decision makers across governments, civil society, industry, and finance to monitor global environmental change and measure risk to sustainable livelihoods and development. There is a strong need for high-level, automated geospatial analysis products that turn these pixels into actionable insights for non-geospatial experts. The Sentinel 2 satellites, first launched in mid-2015, are excellent candidates for LULC mapping due to their high spatial, spectral, and temporal resolution. Advances in deep learning and scalable cloud-based compute now provide the analysis capability required to unlock the value in global satellite imagery observations. Based on a novel, very large dataset of over 5 billion human-labeled Sentinel-2 pixels, we developed and deployed a deep learning segmentation model on Sentinel-2 data to create a global LULC map at 10m resolution that achieves state-of-the-art accuracy and enables automated LULC mapping from time series observations.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"land use and land cover",
+				"Sentinel-2",
+				"deep learning",
+				"global mapping",
+				"10 m"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false,
+			"booktitle": "2021 IEEE International Geoscience and Remote Sensing Symposium IGARSS",
+			"publisher": "IEEE",
+			"address": "Brussels"
 		},
 		{
 			"key": "KKSP2017a",
@@ -37763,6 +37931,40 @@
 			"checked": true
 		},
 		{
+			"key": "LMBM2004a",
+			"type": "article",
+			"title": "Change Detection Techniques",
+			"authors": [
+				"Lu, D.",
+				"Mausel, P.",
+				"Brondízio, E.",
+				"Moran, E."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2004,
+			"journal": "International Journal of Remote Sensing",
+			"volume": "25",
+			"number": "12",
+			"pages": "2365-2401",
+			"doi": "10.1080/0143116031000139863",
+			"openalex": "W2165577558",
+			"abstract": "Timely and accurate change detection of Earth's surface features is extremely important for understanding relationships and interactions between human and natural phenomena in order to promote better decision making. Remote sensing data are primary sources extensively used for change detection in recent decades. Many change detection techniques have been developed. This paper summarizes and reviews these techniques. Previous literature has shown that image differencing, principal component analysis and post-classification comparison are the most common methods used for change detection. In recent years, spectral mixture analysis, artificial neural networks and integration of geographical information system and remote sensing data have become important techniques for change detection applications. Different change detection algorithms have their own merits and no single approach is optimal and applicable to all cases. In practice, different algorithms are often compared to find the best change detection results for a specific application. Research of change detection techniques is still an active topic and new techniques are needed to effectively use the increasingly diverse and complex remotely sensed data available or projected to be soon available from satellite and airborne sensors. This paper is a comprehensive exploration of all the major change detection approaches implemented as found in the literature.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"change detection",
+				"image differencing",
+				"vegetation index",
+				"remote sensing",
+				"review"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "LMGZB...2026a",
 			"type": "misc",
 			"title": "On the Impact of AGENTS.md Files on the Efficiency of AI Coding Agents",
@@ -41186,6 +41388,37 @@
 			"open_access": true,
 			"abstract": "This paper describes an open data set of 3,053 energy meters from 1,636 non-residential buildings with a range of two full years (2016 and 2017) at an hourly frequency (17,544 measurements per meter resulting in approximately 53.6 million measurements). These meters were collected from 19 sites across North America and Europe, with one or more meters per building measuring whole building electrical, heating and cooling water, steam, and solar energy as well as water and irrigation meters. Part of these data was used in the Great Energy Predictor III (GEPIII) competition hosted by the American Society of Heating, Refrigeration, and Air-Conditioning Engineers (ASHRAE) in October-December 2019. GEPIII was a machine learning competition for long-term prediction with an application to measurement and verification. This paper describes the process of data collection, cleaning, and convergence of time-series meter data, the meta-data about the buildings, and complementary weather data. This data set can be used for further prediction benchmarking and prototyping as well as anomaly detection, energy analysis, and building type classification.",
 			"abstract_source": "openalex"
+		},
+		{
+			"key": "MM1995a",
+			"type": "techreport",
+			"title": "FRAGSTATS: Spatial Pattern Analysis Program for Quantifying Landscape Structure",
+			"authors": [
+				"McGarigal, Kevin",
+				"Marks, Barbara J."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1995,
+			"number": "General Technical Report PNW-GTR-351",
+			"doi": "10.2737/pnw-gtr-351",
+			"openalex": "W126936368",
+			"abstract": "This report describes a program, FRAGSTATS, developed to quantify landscape structure. FRAGSTATS offers a comprehensive choice of landscape metrics and was designed to be as versatile as possible. The program is almost completely automated and thus requires little technical training. Two separate versions of FRAGSTATS exist: one for vector images and one for raster images. The vector version is an Arc/Info AML that accepts Arc/Info polygon coverages. The raster version is a C program that accepts ASCII image files, 8- or 16-bit binary image files, Arc/Info SVF files, Erdas image files, and IDRISI image files. Both versions of FRAGSTATS generate the same array of metrics, including a variety of area metrics, patch density, size and variability metrics, edge metrics, shape metrics, core area metrics, diversity metrics, and contagion and interspersion metrics. The raster version also computes several nearest neighbor metrics. In this report, each metric calculated by FRAGSTATS is described in terms of its ecological application and limitations. Example landscapes are included, and a dis-cussionis provided of each metric as it relates to the sample landscapes. Several important concepts and definitions critical to the assessment of landscape structure are discussed. The appendices include a complete list of algorithms, the units and ranges of each metric, examples of the FRAGSTATS output files, and a users guide describing how to install and run FRAGSTATS.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"landscape metrics",
+				"FRAGSTATS",
+				"landscape structure",
+				"patches",
+				"edge density"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": true,
+			"institution": "U.S. Department of Agriculture, Forest Service, Pacific Northwest Research Station",
+			"address": "Portland, OR"
 		},
 		{
 			"key": "MMFSG...2024a",
@@ -46643,6 +46876,41 @@
 			"retrieved": "2026-12-03"
 		},
 		{
+			"key": "OFHSW...2014a",
+			"type": "article",
+			"title": "Good Practices for Estimating Area and Assessing Accuracy of Land Change",
+			"authors": [
+				"Olofsson, Pontus",
+				"Foody, Giles M.",
+				"Herold, Martin",
+				"Stehman, Stephen V.",
+				"Woodcock, Curtis E.",
+				"Wulder, Michael A."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2014,
+			"journal": "Remote Sensing of Environment",
+			"volume": "148",
+			"pages": "42-57",
+			"doi": "10.1016/j.rse.2014.02.015",
+			"openalex": "W2011500029",
+			"abstract": "The remote sensing science and application communities have developed increasingly reliable, consistent, and robust approaches for capturing land dynamics to meet a range of information needs. Statistically robust and transparent approaches for assessing accuracy and estimating area of change are critical to ensure the integrity of land change information. We provide practitioners with a set of “good practice” recommendations for designing and implementing an accuracy assessment of a change map and estimating area based on the reference sample data. The good practice recommendations address the three major components: sampling design, response design and analysis. The primary good practice recommendations for assessing accuracy and estimating area are: (i) implement a probability sampling design that is chosen to achieve the priority objectives of accuracy and area estimation while also satisfying practical constraints such as cost and available sources of reference data; (ii) implement a response design protocol that is based on reference data sources that provide sufficient spatial and temporal representation to accurately label each unit in the sample (i.e., the “reference classification” will be considerably more accurate than the map classification being evaluated); (iii) implement an analysis that is consistent with the sampling design and response design protocols; (iv) summarize the accuracy assessment by reporting the estimated error matrix in terms of proportion of area and estimates of overall accuracy, user's accuracy (or commission error), and producer's accuracy (or omission error); (v) estimate area of classes (e.g., types of change such as wetland loss or types of persistence such as stable forest) based on the reference classification of the sample units; (vi) quantify uncertainty by reporting confidence intervals for accuracy and area parameters; (vii) evaluate variability and potential error in the reference classification; and (viii) document deviations from good practice that may substantially affect the results. An example application is provided to illustrate the recommended process.",
+			"abstract_source": "europepmc",
+			"keywords": [
+				"accuracy assessment",
+				"area estimation",
+				"land change",
+				"sampling design",
+				"error matrix"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "OG1995a",
 			"type": "article",
 			"title": "Local Spatial Autocorrelation Statistics: Distributional Issues and an Application",
@@ -48641,6 +48909,38 @@
 			"open_access": false
 		},
 		{
+			"key": "PM2011a",
+			"type": "article",
+			"title": "Death to Kappa: Birth of Quantity Disagreement and Allocation Disagreement for Accuracy Assessment",
+			"authors": [
+				"Pontius, Robert Gilmore",
+				"Millones, Marco"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2011,
+			"journal": "International Journal of Remote Sensing",
+			"volume": "32",
+			"number": "15",
+			"pages": "4407-4429",
+			"doi": "10.1080/01431161.2011.552923",
+			"openalex": "W2104896032",
+			"abstract": "The family of Kappa indices of agreement claim to compare a map's observed classification accuracy relative to the expected accuracy of baseline maps that can have two types of randomness: (1) random distribution of the quantity of each category and (2) random spatial allocation of the categories. Use of the Kappa indices has become part of the culture in remote sensing and other fields. This article examines five different Kappa indices, some of which were derived by the first author in 2000. We expose the indices' properties mathematically and illustrate their limitations graphically, with emphasis on Kappa's use of randomness as a baseline, and the often-ignored conversion from an observed sample matrix to the estimated population matrix. This article concludes that these Kappa indices are useless, misleading and/or flawed for the practical applications in remote sensing that we have seen. After more than a decade of working with these indices, we recommend that the profession abandon the use of Kappa indices for purposes of accuracy assessment and map comparison, and instead summarize the cross-tabulation matrix with two much simpler summary parameters: quantity disagreement and allocation disagreement. This article shows how to compute these two parameters using examples taken from peer-reviewed literature.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"accuracy assessment",
+				"quantity disagreement",
+				"allocation disagreement",
+				"kappa",
+				"map comparison"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "PM2019a",
 			"type": "article",
 			"title": "Solving Linear Bilevel Problems Using Big-Ms: Not All That Glitters Is Gold",
@@ -49328,6 +49628,39 @@
 			"legacy_key": "price2005",
 			"source": "crossref",
 			"retrieved": "2026-10-23",
+			"checked": false,
+			"open_access": false
+		},
+		{
+			"key": "PSM2004a",
+			"type": "article",
+			"title": "Detecting Important Categorical Land Changes While Accounting for Persistence",
+			"authors": [
+				"Pontius, Robert G.",
+				"Shusas, Emily",
+				"McEachern, Menzie"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2004,
+			"journal": "Agriculture, Ecosystems & Environment",
+			"volume": "101",
+			"number": "2-3",
+			"pages": "251-268",
+			"doi": "10.1016/j.agee.2003.09.008",
+			"openalex": "W2099397890",
+			"abstract": "The cross-tabulation matrix is a fundamental starting point in the analysis of land change, but many scientists fail to analyze the matrix according to its various components and thus fail to gain as much insight as possible concerning the potential processes that determine a pattern of land change. This paper examines the cross-tabulation matrix to assess the total change of land categories according to two pairs of components: net change and swap, as well as gross gains and gross losses. Analysis of these components can distinguish between a clearly systematic landscape transition and a seemingly random landscape transition. Multiple resolution analysis provides additional information concerning the distances over which land change occurs. An example of change among four land categories in central Massachusetts illustrates the methods. These methods enable scientists to focus on the strongest signals of systematic landscape transitions, which is necessary ultimately to link pattern to process.",
+			"abstract_source": "europepmc",
+			"keywords": [
+				"land change",
+				"cross-tabulation matrix",
+				"gross gain and loss",
+				"net change and swap",
+				"persistence"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
 			"checked": false,
 			"open_access": false
 		},
@@ -55477,6 +55810,37 @@
 			"retrieved": "2026-12-03",
 			"checked": false,
 			"open_access": true
+		},
+		{
+			"key": "Sin1989a",
+			"type": "article",
+			"title": "Review Article: Digital Change Detection Techniques Using Remotely-Sensed Data",
+			"authors": [
+				"Singh, Ashbindu"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1989,
+			"journal": "International Journal of Remote Sensing",
+			"volume": "10",
+			"number": "6",
+			"pages": "989-1003",
+			"doi": "10.1080/01431168908903939",
+			"openalex": "W2036798369",
+			"abstract": "A variety of procedures for change detection based on comparison of multitemporal digital remote sensing data have been developed. An evaluation of results indicates that various procedures of change detection produce different maps of change even in the same environment.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"change detection",
+				"image differencing",
+				"remote sensing",
+				"multitemporal data",
+				"review"
+			],
+			"keywords_source": "manual",
+			"source": "crossref",
+			"retrieved": "2026-12-03",
+			"checked": false,
+			"open_access": false
 		},
 		{
 			"key": "SK2009a",
