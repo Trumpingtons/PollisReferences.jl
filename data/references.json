@@ -14027,7 +14027,7 @@
 			"publisher": "Zenodo",
 			"doi": "10.5281/zenodo.13788177",
 			"url": "https://zenodo.org/records/13788177",
-			"note": "Kraken recognition model, CC BY 4.0",
+			"note": "Recognition model trained with Kraken, CC BY 4.0",
 			"abstract": "Built upon datasets from institutions and projects committed to Open Science, McCATMuS provides an interoperable dataset encompassing over 180 manuscripts in 7 different languages (French, Latin, Spanish, English, German, Italian and Occitan). It includes more than 118,000 lines of text and nearly 4 million characters, covering a period from the early 16th century to the present day. All the datasets were automatically or, when precised, manually corrected to correspond to the CATMuS transcription guidelines, available here: https://catmus-guidelines.github.io/ The annotations in the dataset result for layout extraction, line extraction, typing and transcription, from the original creators of the dataset in most cases, or from automatic or manual corrections by the curator of the CATMuS modern dataset. The alignment of the dataset with CATMuS' guidelines was performed by the curator of the dataset. The curated dataset can be accessed via HuggingFace: https://huggingface.co/datasets/CATMuS/modern This model was trained on the McCATMuS Dataset, with Kraken v.4.3.13, with NFD Unicode normalization and a batch size of 32 over 157 epochs.",
 			"abstract_source": "zenodo",
 			"keywords": [
@@ -22318,7 +22318,7 @@
 			"publisher": "Zenodo",
 			"doi": "10.5281/zenodo.10592716",
 			"url": "https://zenodo.org/records/10592716",
-			"note": "Kraken recognition model, CC BY 4.0",
+			"note": "Recognition model trained with Kraken, CC BY 4.0",
 			"abstract": "CATMuS-Print (Large) - Diachronic model for French prints and other West European languages. CATMuS (Consistent Approach to Transcribing ManuScript) Print is a Kraken HTR model trained on data produced by several projects, dealing with different languages (French, Spanish, German, English, Corsican, Catalan, Latin, Italian…) and different centuries (from the first prints of the 16th c. to digital documents of the 21st century). Transcriptions follow graphematic principles and try to be as compatible as possible with guidelines previously published for French: no ligature (except those that still exist), no allographetic variants (except the long s), and preservation of the historical use of some letters (u/v, i/j). Abbreviations are not resolved. Inconsistencies might be present, because transcriptions have been done over several years and the norms have slightly evolved. The model is trained with NFKD Unicode normalization: each diacritic (including superscripts) are transcribed as their own characters, separately from the \"main\" character. This model is the result of the collaboration from researchers from the University of Geneva and Inria Paris and will be consolidated under the CATMuS Medieval Guidelines in an upcoming paper.",
 			"abstract_source": "zenodo",
 			"keywords": [
@@ -49503,7 +49503,7 @@
 			"publisher": "Zenodo",
 			"doi": "10.5281/zenodo.21488839",
 			"url": "https://zenodo.org/records/21488839",
-			"note": "Kraken recognition model, CC BY 4.0",
+			"note": "Recognition model trained with Kraken, CC BY 4.0",
 			"abstract": "CATMuS (Consistent Approach to Transcribing ManuScript) Medieval is a Kraken HTR model trained on four different languages (in descending order of importance in the dataset: Old and Middle French, Latin, Spanish (and other languages of Spain), Italian) on strictly graphematic transcriptions. No abbreviations are resolved. This model is the result of the collaboration from researchers from CREMMA, GalliCorpora, HTRomance and DEEDS projects. It follows the CREMMA Guidelines (Supplemented by the CREMMA Medii Aevi) and will be consolidated under the CATMuS Medieval Guidelines in an upcoming paper. The model is trained with NFD Unicode normalization: each diacritic (including superscripts) are transcribed as their own characters, separately from the \"main\" character.",
 			"abstract_source": "zenodo",
 			"keywords": [
@@ -69702,7 +69702,7 @@
 			"publisher": "Zenodo",
 			"doi": "10.5281/zenodo.21788410",
 			"url": "https://zenodo.org/records/21788410",
-			"note": "Kraken recognition model, Apache-2.0",
+			"note": "Recognition model trained with Kraken, Apache-2.0",
 			"abstract": "This is the medium variant (~15.92M parameters) of a family of PP-OCRv6 text-line recognition models (tiny, small, medium) for kraken. The models are trained from scratch with baseline + bounding polygon data with a very diverse corpus containing historical, contemporary and born-digital document line images, handwritten and machine-printed, covering 44 languages across 10 scripts (Arabic, Armenian, Cyrillic, Ethiopic, Georgian, Greek, Hebrew, Latin, Malayalam, and Syriac). PP-OCRv6 is a conventional CTC-based line recognizer consisting of a lightweight convolutional backbone and a non-recurrent sequence-modelling neck. The original architecture published as part of PaddlePaddle has been adapted for historical ATR by increasing line height to 128px, uncapping line width/CTC label budget, and replacing the optimizer with Adam+Muon.",
 			"abstract_source": "zenodo",
 			"keywords": [
