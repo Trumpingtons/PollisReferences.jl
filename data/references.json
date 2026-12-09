@@ -9450,6 +9450,52 @@
 			"open_access": true
 		},
 		{
+			"key": "CLZWZ...2026a",
+			"type": "misc",
+			"title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
+			"authors": [
+				"Cui, Cheng",
+				"Liu, Zhichao",
+				"Zhang, Yubo",
+				"Wang, Mengjie",
+				"Zhuang, Jiyu",
+				"Huang, Yizhan",
+				"Zhou, Changda",
+				"Fu, Yannian",
+				"Xie, Qunyi",
+				"Ma, Xiaolong",
+				"Zhang, Hongbin",
+				"Yang, Yi",
+				"Jia, Lei"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2026,
+			"publisher": "arXiv",
+			"doi": "10.48550/arXiv.2612.04209",
+			"arxiv": "2612.04209",
+			"url": "https://arxiv.org/abs/2612.04209",
+			"openalex": "W7242437651",
+			"source": "datacite",
+			"oa_url": "https://arxiv.org/pdf/2612.04209",
+			"open_access": true,
+			"abstract": "PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-tail content the recognizer rarely sees. Its new layout model, PP-DocLayoutV4, predicts quadrilateral boxes, estimates page geometry for rectification and orders elements by jointly modeling successor and precedence relations. The recognition data are rebuilt around rare characters, ethnic-minority scripts, complex tables and formulas through decontaminated mining, consensus labeling, targeted synthesis and error-driven iteration. PaddleOCR-VL-1.8 scores 97.44 on OmniDocBench v1.6, 94.67 on Real5-OmniDocBench, 91.02 on the 17-language MDPBench and 91.18 on Wild-OmniDocBench, the highest among the specialized OCR models and general-purpose multimodal models we evaluate. It also ranks first on in-house tests of tables, ancient books, rare characters, text lines and text detection, reaches 0.868 (1-CER) on CMLOCRBench, eight Chinese ethnic-minority languages (strongest baseline 0.703), and parses 4.34 pages per second on a single A100 GPU, the fastest among the systems we time.",
+			"abstract_source": "arxiv",
+			"keywords": [
+				"document parsing",
+				"document image recognition",
+				"layout analysis",
+				"table recognition",
+				"ancient texts",
+				"text line detection",
+				"inference speed",
+				"language coverage"
+			],
+			"keywords_source": "openalex",
+			"retrieved": "2026-12-09",
+			"checked": false
+		},
+		{
 			"key": "Cab2004a",
 			"type": "article",
 			"title": "Participatory budgeting: a significant contribution to participatory democracy",
@@ -67622,6 +67668,85 @@
 			"open_access": true
 		},
 		{
+			"key": "ZLXWW...2024a",
+			"type": "inproceedings",
+			"title": "DETRs Beat YOLOs on Real-time Object Detection",
+			"authors": [
+				"Zhao, Yian",
+				"Lv, Wenyu",
+				"Xu, Shangliang",
+				"Wei, Jinman",
+				"Wang, Guanzhong",
+				"Dang, Qingqing",
+				"Liu, Yi",
+				"Chen, Jie"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2024,
+			"booktitle": "2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+			"publisher": "IEEE",
+			"pages": "16965--16974",
+			"doi": "10.1109/CVPR52733.2024.01605",
+			"arxiv": "2304.08069",
+			"url": "https://doi.org/10.1109/CVPR52733.2024.01605",
+			"openalex": "W4402754006",
+			"oa_url": "https://arxiv.org/pdf/2304.08069",
+			"source": "crossref",
+			"abstract": "The YOLO series has become the most popular framework for real-time object detection due to its reasonable trade-off between speed and accuracy. However, we observe that the speed and accuracy of YOLOs are negatively affected by the NMS. Recently, end-to-end Transformer-based detectors (DETRs) have provided an alternative to eliminating NMS. Nevertheless, the high computational cost limits their practicality and hinders them from fully exploiting the advantage of excluding NMS. In this paper, we propose the Real-Time DEtection TRansformer (RT-DETR), the first real-time end-to-end object detector to our best knowledge that addresses the above dilemma. We build RT-DETR in two steps, drawing on the advanced DETR: first we focus on maintaining accuracy while improving speed, followed by maintaining speed while improving accuracy. Specifically, we design an efficient hybrid encoder to expeditiously process multi-scale features by decoupling intra-scale interaction and cross-scale fusion to improve speed. Then, we propose the uncertainty-minimal query selection to provide high-quality initial queries to the decoder, thereby improving accuracy. In addition, RT-DETR supports flexible speed tuning by adjusting the number of decoder layers to adapt to various scenarios without retraining. Our RT-DETR-R50 / R101 achieves 53.1% / 54.3% AP on COCO and 108 / 74 FPS on T4 GPU, outperforming previously advanced YOLOs in both speed and accuracy. We also develop scaled RT-DETRs that outperform the lighter YOLO detectors (S and M models). Furthermore, RT-DETR-R50 outperforms DINO-R50 by 2.2% AP in accuracy and about 21 times in FPS. After pre-training with Objects365, RT-DETR-R50 / R101 achieves 55.3% / 56.2% AP. The project page: https://zhao-yian.github.io/RTDETR.",
+			"abstract_source": "arxiv",
+			"keywords": [
+				"real-time object detection",
+				"RT-DETR",
+				"multi-scale feature fusion",
+				"query selection",
+				"speed-accuracy trade-off"
+			],
+			"keywords_source": "openalex",
+			"retrieved": "2026-12-09",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "ZSLLW...2021a",
+			"type": "inproceedings",
+			"title": "Deformable DETR: Deformable Transformers for End-to-End Object Detection",
+			"authors": [
+				"Zhu, Xizhou",
+				"Su, Weijie",
+				"Lu, Lewei",
+				"Li, Bin",
+				"Wang, Xiaogang",
+				"Dai, Jifeng"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2021,
+			"booktitle": "International Conference on Learning Representations (ICLR)",
+			"doi": "10.48550/arXiv.2010.04159",
+			"arxiv": "2010.04159",
+			"url": "https://openreview.net/forum?id=gZ9hCDWe6ke",
+			"openalex": "W3092462694",
+			"oa_url": "https://arxiv.org/pdf/2010.04159",
+			"source": "manual",
+			"abstract": "DETR has been recently proposed to eliminate the need for many hand-designed components in object detection while demonstrating good performance. However, it suffers from slow convergence and limited feature spatial resolution, due to the limitation of Transformer attention modules in processing image feature maps. To mitigate these issues, we proposed Deformable DETR, whose attention modules only attend to a small set of key sampling points around a reference. Deformable DETR can achieve better performance than DETR (especially on small objects) with 10 times less training epochs. Extensive experiments on the COCO benchmark demonstrate the effectiveness of our approach. Code is released at https://github.com/fundamentalvision/Deformable-DETR.",
+			"abstract_source": "arxiv",
+			"keywords": [
+				"Deformable DETR",
+				"deformable transformer",
+				"object detection",
+				"end-to-end detection",
+				"deformable attention",
+				"small object detection",
+				"convergence rate",
+				"feature resolution"
+			],
+			"keywords_source": "openalex",
+			"retrieved": "2026-12-09",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "ZWLZD...2026a",
 			"type": "misc",
 			"title": "PP-OCRv6: From 1.5M to 34.5M Parameters, Surpassing Billion-Scale VLMs on OCR Tasks",
@@ -86216,6 +86341,24 @@
 		{
 			"key": "LMCZS...2026a",
 			"count": 17,
+			"source": "openalex",
+			"date": "2026-12-09"
+		},
+		{
+			"key": "CLZWZ...2026a",
+			"count": 0,
+			"source": "openalex",
+			"date": "2026-12-09"
+		},
+		{
+			"key": "ZLXWW...2024a",
+			"count": 8710,
+			"source": "openalex",
+			"date": "2026-12-09"
+		},
+		{
+			"key": "ZSLLW...2021a",
+			"count": 9973,
 			"source": "openalex",
 			"date": "2026-12-09"
 		}
