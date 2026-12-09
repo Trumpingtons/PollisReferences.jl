@@ -69925,6 +69925,105 @@
 			"keywords_source": "openalex",
 			"retrieved": "2026-12-09",
 			"checked": false
+		},
+		{
+			"key": "OQZZZ...2025a",
+			"type": "inproceedings",
+			"title": "OmniDocBench: Benchmarking Diverse PDF Document Parsing with Comprehensive Annotations",
+			"authors": [
+				"Ouyang, Linke",
+				"Qu, Yuan",
+				"Zhou, Hongbin",
+				"Zhu, Jiawei",
+				"Zhang, Rui",
+				"Lin, Qunshu",
+				"Wang, Bin",
+				"Zhao, Zhiyuan",
+				"Jiang, Man",
+				"Zhao, Xiaomeng",
+				"Shi, Jin",
+				"Wu, Fan",
+				"Chu, Pei",
+				"Liu, Minghao",
+				"Li, Zhenxiang",
+				"Xu, Chao",
+				"Zhang, Bo",
+				"Shi, Botian",
+				"Tu, Zhongying",
+				"He, Conghui"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2025,
+			"booktitle": "2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+			"publisher": "IEEE",
+			"pages": "24838--24848",
+			"doi": "10.1109/cvpr52734.2025.02313",
+			"url": "https://doi.org/10.1109/cvpr52734.2025.02313",
+			"openalex": "W4413145313",
+			"oa_url": "https://arxiv.org/pdf/2412.07626",
+			"source": "crossref",
+			"note": "arXiv:2412.07626; the benchmark is opendatalab/OmniDocBench on GitHub and Hugging Face",
+			"abstract": "Document content extraction is a critical task in computer vision, underpinning the data needs of large language models (LLMs) and retrieval-augmented generation (RAG) systems. Despite recent progress, current document parsing methods have not been fairly and comprehensively evaluated due to the narrow coverage of document types and the simplified, unrealistic evaluation procedures in existing benchmarks. To address these gaps, we introduce OmniDocBench, a novel benchmark featuring high-quality annotations across nine document sources, including academic papers, textbooks, and more challenging cases such as handwritten notes and densely typeset newspapers. OmniDocBench supports flexible, multi-level evaluations—ranging from an end-to-end assessment to the task-specific and attribute-based analysis—using 19 layout categories and 15 attribute labels. We conduct a thorough evaluation of both pipeline-based methods and end-to-end vision-language models, revealing their strengths and weaknesses across different document types. OmniDocBench sets a new standard for the fair, diverse, and fine-grained evaluation in document parsing. Dataset and code are available at https://github.com/opendatalab/OmniDocBench.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"benchmark dataset",
+				"vision-language models",
+				"handwritten notes",
+				"academic papers",
+				"newspapers",
+				"large language models",
+				"retrieval-augmented generation"
+			],
+			"keywords_source": "openalex",
+			"retrieved": "2026-12-09",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "LMCZS...2026a",
+			"type": "misc",
+			"title": "How Far Is Document Parsing from Solved? PureDocBench: A Source-Traceable Benchmark across Clean, Degraded, and Real-World Settings",
+			"authors": [
+				"Li, Zhiheng",
+				"Ma, Zongyang",
+				"Chen, Jiaxian",
+				"Zhang, Jianing",
+				"Su, Zhaolong",
+				"Zhang, Yutong",
+				"Yu, Zhiyin",
+				"Liu, Ruiqi",
+				"Lv, Xiaolei",
+				"Li, Bo",
+				"Gao, Jun",
+				"Zhang, Ziqi",
+				"Yuan, Chunfeng",
+				"Li, Bing",
+				"Hu, Weiming"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2026,
+			"publisher": "arXiv",
+			"doi": "10.48550/arXiv.2605.07492",
+			"url": "https://arxiv.org/abs/2605.07492",
+			"openalex": "W7160871715",
+			"note": "arXiv:2605.07492; the benchmark is zhihengli-casia/puredocbench on GitHub and Hugging Face, data CC BY 4.0",
+			"abstract": "Document parsing models are improving rapidly, but existing benchmarks are still insufficient for a comprehensive evaluation of their capabilities. We introduce PureDocBench, a benchmark with 10 domains, 66 subcategories, and 1,475 pages. Each page has matched Clean, Digital, and Real versions, covering clean renders, simulated degradation, and real capture or sharing conditions. The resulting 4,425 images have source-derived annotations for text, formulas, tables, and reading order, checked through automated validation and human review. Keeping page content and annotations fixed allows direct comparisons across image conditions. We evaluate 58 models, including pipeline-based parsers, end-to-end parsers, and general vision-language models. The best three-track average score is 79.69 out of 100, and the mean across models is 63.84. Scores drop by 3.34 points on Digital and 11.61 points on Real on average, relative to Clean. TeleOCR leads on Clean, GLM-5.3-Flash on Digital, and Gemini 3.6 Flash on Real. The benchmark dataset, source documents, generation tools, and evaluation code are publicly available at https://github.com/zhihengli-casia/PureDocBench.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"document parsing",
+				"benchmark dataset",
+				"reading order",
+				"vision-language models",
+				"document image recognition",
+				"model evaluation"
+			],
+			"keywords_source": "openalex",
+			"source": "arxiv",
+			"retrieved": "2026-12-09",
+			"checked": false,
+			"open_access": true
 		}
 	],
 	"counts": [
@@ -85999,6 +86098,24 @@
 		{
 			"key": "LZHZW...2022a",
 			"count": 1431,
+			"source": "openalex",
+			"date": "2026-12-09"
+		},
+		{
+			"key": "OQZZZ...2025a",
+			"count": 53,
+			"source": "crossref",
+			"date": "2026-12-09"
+		},
+		{
+			"key": "OQZZZ...2025a",
+			"count": 347,
+			"source": "openalex",
+			"date": "2026-12-09"
+		},
+		{
+			"key": "LMCZS...2026a",
+			"count": 17,
 			"source": "openalex",
 			"date": "2026-12-09"
 		}
