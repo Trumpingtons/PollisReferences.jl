@@ -37215,6 +37215,44 @@
 			"open_access": true
 		},
 		{
+			"key": "LWYCB2020a",
+			"type": "article",
+			"title": "Real-Time Scene Text Detection with Differentiable Binarization",
+			"authors": [
+				"Liao, Minghui",
+				"Wan, Zhaoyi",
+				"Yao, Cong",
+				"Chen, Kai",
+				"Bai, Xiang"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2020,
+			"journal": "Proceedings of the AAAI Conference on Artificial Intelligence",
+			"volume": "34",
+			"number": "7",
+			"pages": "11474--11481",
+			"issn": "2374-3468",
+			"doi": "10.1609/aaai.v34i07.6812",
+			"url": "https://doi.org/10.1609/aaai.v34i07.6812",
+			"openalex": "W2998621280",
+			"oa_url": "https://doi.org/10.1609/aaai.v34i07.6812",
+			"source": "crossref",
+			"abstract": "Recently, segmentation-based methods are quite popular in scene text detection, as the segmentation results can more accurately describe scene text of various shapes such as curve text. However, the post-processing of binarization is essential for segmentation-based detection, which converts probability maps produced by a segmentation method into bounding boxes/regions of text. In this paper, we propose a module named Differentiable Binarization (DB), which can perform the binarization process in a segmentation network. Optimized along with a DB module, a segmentation network can adaptively set the thresholds for binarization, which not only simplifies the post-processing but also enhances the performance of text detection. Based on a simple segmentation network, we validate the performance improvements of DB on five benchmark datasets, which consistently achieves state-of-the-art results, in terms of both detection accuracy and speed. In particular, with a light-weight backbone, the performance improvements by DB are significant so that we can look for an ideal tradeoff between detection accuracy and efficiency. Specifically, with a backbone of ResNet-18, our detector achieves an F-measure of 82.8, running at 62 FPS, on the MSRA-TD500 dataset. Code is available at: https://github.com/MhLiao/DB.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"scene text detection",
+				"adaptive thresholding",
+				"real-time detection",
+				"lightweight backbone",
+				"post-processing"
+			],
+			"keywords_source": "openalex",
+			"retrieved": "2026-12-09",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "Lan2017a",
 			"type": "techreport",
 			"title": "Fiche 6.3 : Débit caractéristique d'étiage par corrélation linéaire",
@@ -67584,6 +67622,56 @@
 			"open_access": true
 		},
 		{
+			"key": "ZWLZD...2026a",
+			"type": "misc",
+			"title": "PP-OCRv6: From 1.5M to 34.5M Parameters, Surpassing Billion-Scale VLMs on OCR Tasks",
+			"authors": [
+				"Zhang, Yubo",
+				"Wang, Xueqing",
+				"Lin, Manhui",
+				"Zhang, Yue",
+				"Deng, Penglongyi",
+				"Sun, Ting",
+				"Gao, Tingquan",
+				"Zhang, Zelun",
+				"Liu, Jiaxuan",
+				"Zhou, Changda",
+				"Liu, Hongen",
+				"Liang, Suyin",
+				"Cui, Cheng",
+				"Liu, Yi",
+				"Yu, Dianhai",
+				"Ma, Yanjun"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2026,
+			"publisher": "arXiv",
+			"doi": "10.48550/arXiv.2606.13108",
+			"url": "https://arxiv.org/abs/2606.13108",
+			"openalex": "W7164492717",
+			"source": "datacite",
+			"oa_url": "https://arxiv.org/pdf/2606.13108",
+			"open_access": true,
+			"abstract": "Vision-Language Models (VLMs) have achieved impressive results on general vision-language tasks, yet they suffer from hallucination, imprecise localization, and prohibitive computational cost when applied to dedicated OCR scenarios. This paper presents PP-OCRv6, a lightweight OCR system that combines architectural innovation with data-centric optimization. PP-OCRv6 redesigns the backbone, detection neck, and recognition neck around a unified MetaFormer-style building block with structural reparameterization, decoupling spatial token mixing from channel mixing and supporting both tasks through task-specific stride configurations. Three model tiers (medium, small, tiny) share the same block primitives, covering deployment scenarios from server to edge. On our in-house benchmarks, PP-OCRv6_medium achieves 83.2% recognition accuracy and 86.2% detection Hmean, outperforming PP-OCRv5_server by +5.1% and +4.6% respectively while surpassing Qwen3-VL-235B, GPT-5.5, and Gemini-3.1-Pro with orders of magnitude fewer parameters. The tiny tier achieves 3.9× faster inference than PP-OCRv5_mobile on Intel Xeon CPU while maintaining comparable accuracy.",
+			"abstract_source": "arxiv",
+			"keywords": [
+				"optical character recognition",
+				"vision-language models",
+				"lightweight models",
+				"MetaFormer",
+				"structural re-parameterization",
+				"text detection",
+				"text recognition",
+				"model compression",
+				"edge deployment",
+				"hallucinations"
+			],
+			"keywords_source": "openalex",
+			"retrieved": "2026-12-09",
+			"checked": false
+		},
+		{
 			"key": "Zip2024a",
 			"type": "misc",
 			"title": "Open-Meteo.com Weather API",
@@ -78386,6 +78474,12 @@
 			"date": "2026-10-23"
 		},
 		{
+			"key": "LWYCB2020a",
+			"count": 1120,
+			"source": "openalex",
+			"date": "2026-12-09"
+		},
+		{
 			"key": "LY1975a",
 			"count": 9355,
 			"source": "crossref",
@@ -84126,6 +84220,12 @@
 			"count": 23,
 			"source": "openalex",
 			"date": "2026-11-02"
+		},
+		{
+			"key": "ZWLZD...2026a",
+			"count": 26,
+			"source": "openalex",
+			"date": "2026-12-09"
 		},
 		{
 			"key": "ZWZZ2016a",
