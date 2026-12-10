@@ -10187,6 +10187,36 @@
 			"open_access": true
 		},
 		{
+			"key": "CCR2021a",
+			"type": "inproceedings",
+			"title": "HTR-United : Mutualisons la vérité de terrain !",
+			"authors": [
+				"Chagué, Alix",
+				"Clérice, Thibault",
+				"Romary, Laurent"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2021,
+			"booktitle": "DHNord2021 - Publier, partager, réutiliser les données de la recherche : les data papers et leurs enjeux",
+			"address": "Lille",
+			"url": "https://hal.science/hal-03398740",
+			"openalex": "W3209022627",
+			"note": "Conference paper, hal-03398740, in French; presents HTR-United, the catalogue of ground truth for text recognition, htr-united.github.io; no abstract in OpenAlex or HAL",
+			"keywords": [
+				"datasets",
+				"handwritten text recognition",
+				"ground truth data",
+				"quality evaluation"
+			],
+			"keywords_source": "hal",
+			"source": "hal",
+			"retrieved": "2026-12-10",
+			"checked": false,
+			"open_access": true,
+			"oa_url": "https://hal.science/hal-03398740v1/document"
+		},
+		{
 			"key": "CCSSB...2021a",
 			"type": "inproceedings",
 			"title": "FinQA: A Dataset of Numerical Reasoning over Financial Data",
@@ -17481,6 +17511,37 @@
 			"legacy_key": "dempe2002",
 			"source": "crossref",
 			"retrieved": "2026-10-23",
+			"checked": false,
+			"open_access": false
+		},
+		{
+			"key": "Der2003a",
+			"type": "book",
+			"title": "The Palaeography of Gothic Manuscript Books: From the Twelfth to the Early Sixteenth Century",
+			"authors": [
+				"Derolez, Albert"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2003,
+			"publisher": "Cambridge University Press",
+			"address": "Cambridge",
+			"series": "Cambridge Studies in Palaeography and Codicology",
+			"volume": "9",
+			"isbn": "9780521803151",
+			"openalex": "W1520877188",
+			"note": "The typology of Gothic scripts that CATMuS Medieval follows (Clérice et al., 2024): Praegothica, Textualis, Semitextualis, Cursiva Antiquior, Cursiva, Hybrida and Semihybrida",
+			"abstract": "Introduction 1. The manuscript book in the late Middle Ages 2. The Carolingian heritage 3. Praegothica 4. Northern textualis 5. Southern textualis and semitextualis 6. Cursive scripts in general 7. Cursiva antiquior 8. Cursiva 9. Hybrida and semihybrida 10. Gothico-humanistica and other 'hors systeme' scripts Appendix Abbreviated sources Select bibliography Index of manuscripts reproduced in the plates General index Plates.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"Gothic manuscripts",
+				"medieval handwriting",
+				"Carolingian script",
+				"late Middle Ages"
+			],
+			"keywords_source": "openalex",
+			"source": "openalex",
+			"retrieved": "2026-12-10",
 			"checked": false,
 			"open_access": false
 		},
@@ -61633,6 +61694,34 @@
 			"open_access": false
 		},
 		{
+			"key": "TO2018a",
+			"type": "misc",
+			"title": "langdata_lstm: Data Used for LSTM Model Training",
+			"authors": [
+				"Tesseract OCR"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2018,
+			"publisher": "GitHub",
+			"url": "https://github.com/tesseract-ocr/langdata_lstm",
+			"note": "Dataset, Apache License 2.0: the training texts, word lists, characters and fonts of the models of tessdata_best, trained in 2017; repository created on 10 August 2018",
+			"abstract": "Data used for LSTM model training",
+			"abstract_source": "github",
+			"keywords": [
+				"Tesseract",
+				"OCR",
+				"training data",
+				"synthetic text lines",
+				"word lists"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-10",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "TOB2015a",
 			"type": "misc",
 			"title": "A note on the evaluation of generative models",
@@ -72425,6 +72514,12 @@
 			"date": "2026-11-27"
 		},
 		{
+			"key": "CCR2021a",
+			"count": 11,
+			"source": "openalex",
+			"date": "2026-12-10"
+		},
+		{
 			"key": "CCSSB...2021a",
 			"count": 225,
 			"source": "crossref",
@@ -73923,6 +74018,12 @@
 			"count": 1302,
 			"source": "openalex",
 			"date": "2026-10-23"
+		},
+		{
+			"key": "Der2003a",
+			"count": 363,
+			"source": "openalex",
+			"date": "2026-12-10"
 		},
 		{
 			"key": "Die1975a",
