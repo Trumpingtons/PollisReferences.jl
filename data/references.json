@@ -61430,6 +61430,38 @@
 			"open_access": false
 		},
 		{
+			"key": "TJ2023a",
+			"type": "article",
+			"title": "Handwritten Text Recognition for Documentary Medieval Manuscripts",
+			"authors": [
+				"Torres Aguilar, Sergio",
+				"Jolivet, Vincent"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2023,
+			"journal": "Journal of Data Mining and Digital Humanities",
+			"issn": "2416-5999",
+			"doi": "10.46298/jdmdh.10484",
+			"openalex": "W4311363515",
+			"note": "Special issue Historical Documents and Automatic Text Recognition; the first version of TRIDIS, as the README of TRIDIS v2 says, a CRNN with CTC",
+			"abstract": "Handwritten Text Recognition (HTR) techniques aim to accurately recognize sequences of characters in input manuscript images by training artificial intelligence models to capture historical writing features. Efficient HTR models can transform digitized manuscript collections into indexed and quotable corpora, providing valuable research insight for various historical inquiries. However, several challenges must be addressed, including the scarcity of relevant training corpora, the consequential variability introduced by different scribal hands and writing scripts, and the complexity of page layouts. This paper presents two models and one cross-model approach for automatic transcription of Latin and French medieval documentary manuscripts, particularly charters and registers, written between the 12th and 15th centuries and classified into two major writing scripts: Textualis (from the late-11th to 13th century) and Cursiva (from the 13th to the 15th century). The architecture of the models is based on a Convolutional Recurrent Neural Network (CRNN) coupled with a Connectionist Temporal Classification (CTC) loss. The training and evaluation of the models, involving 120k lines of text and almost 1M tokens, were conducted using three available ground-truth corpora : The e-NDP corpus, the Alcar-HOME database and the Himanis project. This paper describes the training architecture and corpora used, while discussing the main training challenges, results, and potential applications of HTR techniques on medieval documentary manuscripts.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"handwriting recognition",
+				"medieval manuscripts",
+				"convolutional recurrent neural network",
+				"connectionist temporal classification",
+				"automatic transcription",
+				"scribal variation"
+			],
+			"keywords_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-12-10",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "TL1980a",
 			"type": "article",
 			"title": "Threshold Autoregression, Limit Cycles and Cyclical Data",
@@ -61620,6 +61652,47 @@
 			"source": "datacite",
 			"retrieved": "2026-11-02",
 			"checked": true,
+			"open_access": true
+		},
+		{
+			"key": "Tor2024a",
+			"type": "misc",
+			"title": "Handwritten Text Recognition for Historical Documents using Visual Language Models and GANs",
+			"authors": [
+				"Torres Aguilar, Sergio"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2024,
+			"publisher": "HAL",
+			"url": "https://hal.science/hal-04716654",
+			"openalex": "W4403241514",
+			"note": "Preprint, hal-04716654; presents TRIDIS v2, magistermilitum/tridis_v2_HTR_historical_manuscripts on Hugging Face, MIT licence",
+			"abstract": "In this study, we focus on Handwriting Text Recognition (HTR) on Medieval and Early Modern documentary manuscripts (10th-16th centuries) using Vision Language models (VLM). We leverage the TrOCR architecture and integrate domain-specific large language models (LLM). This HTR approach show promising results on contemporary documents but the application on historical manuscripts and low-resource languages need domain pre-trained Image models to encode sequential data and adapted LLM's to adequately decode the signals. Furthermore, as training pairs from medieval manuscripts are scarce a synthetic dataset generated using GAN (Generative Adversarial Networks) augmentation techniques will be used during training. For this work, the annotated training dataset comprises more of 2 million tokens and 210,000 graphical text-lines coming from 52 different manuscripts in mostly four ancient languages versions for Latin, French, Spanish and High German. The synthetic GAN dataset comprises 420k graphical lines emulating textual and graphical features from the ground-truth. The results shows relative improvements until 30% in CER, WER and BERT-score compared to CRNN only solutions. This study outlines the following: the training architecture and corpora employed; delves into the encountered challenges during training and validation concerning ancient writing practices, and conducts an analysis of the potential biases and strengths associated with the joint application of vision transformers, GAN's and LLMs for HTR tasks.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"handwriting recognition",
+				"historical manuscripts",
+				"medieval manuscripts",
+				"early modern manuscripts",
+				"vision-language models",
+				"TrOCR",
+				"large language models",
+				"generative adversarial networks",
+				"synthetic training data",
+				"low-resource languages",
+				"Latin language",
+				"French language",
+				"Spanish language",
+				"High German",
+				"character error rate",
+				"word error rate",
+				"BERTScore"
+			],
+			"keywords_source": "openalex",
+			"source": "openalex",
+			"retrieved": "2026-12-10",
+			"checked": false,
 			"open_access": true
 		},
 		{
@@ -82978,6 +83051,12 @@
 			"date": "2026-11-02"
 		},
 		{
+			"key": "TJ2023a",
+			"count": 36,
+			"source": "openalex",
+			"date": "2026-12-10"
+		},
+		{
 			"key": "TL1980a",
 			"count": 1023,
 			"source": "crossref",
@@ -83018,6 +83097,12 @@
 			"count": 699,
 			"source": "openalex",
 			"date": "2026-11-02"
+		},
+		{
+			"key": "Tor2024a",
+			"count": 7,
+			"source": "openalex",
+			"date": "2026-12-10"
 		},
 		{
 			"key": "Tor2025a",
