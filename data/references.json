@@ -9578,7 +9578,7 @@
 		{
 			"key": "CKPTC...2022a",
 			"type": "incollection",
-			"title": "Recognition and Information Extraction in Historical Handwritten Tables: Toward Understanding Early $$20^{th}$$ Century Paris Census",
+			"title": "Recognition and Information Extraction in Historical Handwritten Tables: Toward Understanding Early 20th Century Paris Census",
 			"authors": [
 				"Constum, Thomas",
 				"Kempf, Nicolas",
@@ -9591,7 +9591,7 @@
 			"author_kind": "persons",
 			"authors_complete": true,
 			"year": 2022,
-			"booktitle": "Lecture Notes in Computer Science",
+			"booktitle": "Document Analysis Systems",
 			"series": "Lecture Notes in Computer Science",
 			"publisher": "Springer International Publishing",
 			"pages": "143-157",
@@ -62690,7 +62690,7 @@
 			"author_kind": "persons",
 			"authors_complete": true,
 			"year": 2024,
-			"booktitle": "Lecture Notes in Computer Science",
+			"booktitle": "Document Analysis and Recognition - ICDAR 2024",
 			"series": "Lecture Notes in Computer Science",
 			"publisher": "Springer Nature Switzerland",
 			"pages": "387-404",
