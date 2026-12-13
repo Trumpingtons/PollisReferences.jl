@@ -13732,6 +13732,58 @@
 			"open_access": true
 		},
 		{
+			"key": "CSLGZ...2025a",
+			"type": "misc",
+			"title": "PaddleOCR 3.0 Technical Report",
+			"authors": [
+				"Cui, Cheng",
+				"Sun, Ting",
+				"Lin, Manhui",
+				"Gao, Tingquan",
+				"Zhang, Yubo",
+				"Liu, Jiaxuan",
+				"Wang, Xueqing",
+				"Zhang, Zelun",
+				"Zhou, Changda",
+				"Liu, Hongen",
+				"Zhang, Yue",
+				"Lv, Wenyu",
+				"Huang, Kui",
+				"Zhang, Yichao",
+				"Zhang, Jing",
+				"Zhang, Jun",
+				"Liu, Yi",
+				"Yu, Dianhai",
+				"Ma, Yanjun"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2025,
+			"publisher": "arXiv",
+			"doi": "10.48550/arXiv.2507.05595",
+			"url": "https://arxiv.org/abs/2507.05595",
+			"openalex": "W4416060568",
+			"source": "datacite",
+			"oa_url": "https://arxiv.org/pdf/2507.05595",
+			"open_access": true,
+			"abstract": "This technical report introduces PaddleOCR 3.0, an Apache-licensed open-source toolkit for OCR and document parsing. To address the growing demand for document understanding in the era of large language models, PaddleOCR 3.0 presents three major solutions: (1) PP-OCRv5 for multilingual text recognition, (2) PP-StructureV3 for hierarchical document parsing, and (3) PP-ChatOCRv4 for key information extraction. Compared to mainstream vision-language models (VLMs), these models with fewer than 100 million parameters achieve competitive accuracy and efficiency, rivaling billion-parameter VLMs. In addition to offering a high-quality OCR model library, PaddleOCR 3.0 provides efficient tools for training, inference, and deployment, supports heterogeneous hardware acceleration, and enables developers to easily build intelligent document applications.",
+			"abstract_source": "arxiv",
+			"keywords": [
+				"optical character recognition",
+				"document parsing",
+				"multilingual text recognition",
+				"hierarchical document structure",
+				"key information extraction",
+				"vision-language models",
+				"efficient models",
+				"document understanding",
+				"PaddleOCR"
+			],
+			"keywords_source": "openalex",
+			"retrieved": "2026-12-13",
+			"checked": false
+		},
+		{
 			"key": "CSRBB2023a",
 			"type": "article",
 			"title": "Plots.jl – A User Extendable Plotting API for the Julia Programming Language",
@@ -74312,6 +74364,12 @@
 			"count": 1119,
 			"source": "openalex",
 			"date": "2026-11-02"
+		},
+		{
+			"key": "CSLGZ...2025a",
+			"count": 517,
+			"source": "openalex",
+			"date": "2026-12-13"
 		},
 		{
 			"key": "CSS2016a",
