@@ -54008,6 +54008,30 @@
 			"open_access": true
 		},
 		{
+			"key": "RMSK2017a",
+			"type": "misc",
+			"title": "Important New Developments in Arabographic Optical Character Recognition (OCR)",
+			"authors": [
+				"Romanov, Maxim",
+				"Miller, Matthew Thomas",
+				"Savant, Sarah Bowen",
+				"Kiessling, Benjamin"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2017,
+			"publisher": "arXiv",
+			"doi": "10.48550/arXiv.1703.09550",
+			"url": "https://arxiv.org/abs/1703.09550",
+			"note": "arXiv:1703.09550",
+			"abstract": "The OpenITI team has achieved Optical Character Recognition (OCR) accuracy rates for classical Arabic-script texts in the high nineties. These numbers are based on our tests of seven different Arabic-script texts of varying quality and typefaces, totaling over 7,000 lines. These accuracy rates not only represent a distinct improvement over the actual accuracy rates of the various proprietary OCR options for classical Arabic-script texts, but, equally important, they are produced using an open-source OCR software, thus enabling us to make this Arabic-script OCR technology freely available to the broader Islamic, Persian, and Arabic Studies communities.",
+			"abstract_source": "arxiv",
+			"source": "arxiv",
+			"retrieved": "2026-12-13",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "RMW2013a",
 			"type": "article",
 			"title": "Practical considerations of permutation entropy: A tutorial review",
