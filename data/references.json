@@ -27306,6 +27306,37 @@
 			"open_access": true
 		},
 		{
+			"key": "Hea2011a",
+			"type": "inproceedings",
+			"title": "KenLM: Faster and Smaller Language Model Queries",
+			"authors": [
+				"Heafield, Kenneth"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2011,
+			"booktitle": "Proceedings of the Sixth Workshop on Statistical Machine Translation",
+			"publisher": "Association for Computational Linguistics",
+			"address": "Edinburgh, Scotland",
+			"pages": "187-197",
+			"url": "https://aclanthology.org/W11-2123/",
+			"oa_url": "https://aclanthology.org/W11-2123.pdf",
+			"openalex": "W2134800885",
+			"abstract": "We present KenLM, a library that implements two data structures for efficient language model queries, reducing both time and memory costs. The PROBING data structure uses linear probing hash tables and is designed for speed. Compared with the widelyused SRILM, our PROBING model is 2.4 times as fast while using 57 % of the memory. The TRIE data structure is a trie with bit-level packing, sorted records, interpolation search, and optional quantization aimed at lower memory consumption. TRIE simultaneously uses less memory than the smallest lossless baseline and less CPU than the fastest baseline. Our code is open-source1, thread-safe, and integrated into the Moses, cdec, and Joshua translation systems. This paper describes the several performance techniques used and presents benchmarks against alternative implementations. 1",
+			"abstract_source": "openalex",
+			"keywords": [
+				"trie data structure",
+				"interpolation search",
+				"CDEC",
+				"statistical machine translation"
+			],
+			"keywords_source": "openalex",
+			"source": "aclanthology",
+			"retrieved": "2026-12-13",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "HG2008a",
 			"type": "article",
 			"title": "Network 'Small-World-Ness': A Quantitative Method for Determining Canonical Network Equivalence",
@@ -28798,6 +28829,39 @@
 			"source": "manual",
 			"retrieved": "2026-10-31",
 			"checked": true
+		},
+		{
+			"key": "HPCK2013a",
+			"type": "inproceedings",
+			"title": "Scalable Modified Kneser-Ney Language Model Estimation",
+			"authors": [
+				"Heafield, Kenneth",
+				"Pouzyrevsky, Ivan",
+				"Clark, Jonathan H.",
+				"Koehn, Philipp"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2013,
+			"booktitle": "Proceedings of the 51st Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)",
+			"publisher": "Association for Computational Linguistics",
+			"address": "Sofia, Bulgaria",
+			"pages": "690-696",
+			"url": "https://aclanthology.org/P13-2121/",
+			"oa_url": "https://aclanthology.org/P13-2121.pdf",
+			"openalex": "W2141440284",
+			"abstract": "We present an efficient algorithm to estimate large modified Kneser-Ney models including interpolation. Streaming and sorting enables the algorithm to scale to much larger models by using a fixed amount of RAM and variable amount of disk. Using one machine with 140 GB RAM for 2.8 days, we built an unpruned model on 126 billion tokens. Machine translation experiments with this model show improvement of 0.8 BLEU point over constrained systems for the 2013 Workshop on Machine Translation task in three language pairs. Our algorithm is also faster for small models: we estimated a model on 302 million tokens using 7.7% of the RAM and 14.0 % of the wall time taken by SRILM. The code is open source as part of KenLM. 1",
+			"abstract_source": "openalex",
+			"keywords": [
+				"interpolation",
+				"memory-efficient estimation",
+				"machine translation"
+			],
+			"keywords_source": "openalex",
+			"source": "aclanthology",
+			"retrieved": "2026-12-13",
+			"checked": false,
+			"open_access": true
 		},
 		{
 			"key": "HPF2014a",
@@ -35241,6 +35305,38 @@
 			"source": "crossref",
 			"retrieved": "2026-11-02",
 			"checked": true,
+			"open_access": false
+		},
+		{
+			"key": "KN1995a",
+			"type": "inproceedings",
+			"title": "Improved backing-off for M-gram language modeling",
+			"authors": [
+				"Kneser, R.",
+				"Ney, H."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1995,
+			"booktitle": "1995 International Conference on Acoustics, Speech, and Signal Processing",
+			"volume": "1",
+			"publisher": "IEEE",
+			"pages": "181-184",
+			"doi": "10.1109/ICASSP.1995.479394",
+			"openalex": "W1934041838",
+			"abstract": "In stochastic language modeling, backing-off is a widely used method to cope with the sparse data problem. In case of unseen events this method backs off to a less specific distribution. In this paper we propose to use distributions which are especially optimized for the task of backing-off. Two different theoretical derivations lead to distributions which are quite different from the probability distributions that are usually used for backing-off. Experiments show an improvement of about 10% in terms of perplexity and 5% in terms of word error rate.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"data sparsity",
+				"probability distributions",
+				"perplexity",
+				"word error rate",
+				"statistical language models"
+			],
+			"keywords_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-12-13",
+			"checked": false,
 			"open_access": false
 		},
 		{
@@ -59905,6 +60001,39 @@
 			"open_access": false
 		},
 		{
+			"key": "Sto2002a",
+			"type": "inproceedings",
+			"title": "SRILM - an extensible language modeling toolkit",
+			"authors": [
+				"Stolcke, Andreas"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2002,
+			"booktitle": "7th International Conference on Spoken Language Processing (ICSLP 2002)",
+			"publisher": "ISCA",
+			"pages": "901-904",
+			"doi": "10.21437/ICSLP.2002-303",
+			"openalex": "W1631260214",
+			"abstract": "SRILM is a collection of C++ libraries, executable programs, and helper scripts designed to allow both production of and experimentation with statistical language models for speech recognition and other applications. SRILM is freely available for noncommercial purposes. The toolkit supports creation and evaluation of a variety of language model types based on N-gram statistics, as well as several related tasks, such as statistical tagging and manipulation of N-best lists and word lattices. This paper summarizes the functionality of the toolkit and discusses its design and implementation, highlighting ease of rapid prototyping, reusability, and combinability of tools.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"statistical language models",
+				"n-gram language models",
+				"speech recognition",
+				"N-best lists",
+				"word lattices",
+				"software toolkit",
+				"C++ library",
+				"rapid prototyping"
+			],
+			"keywords_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-12-13",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "STP2017a",
 			"type": "misc",
 			"title": "ProximalOperators.jl: Proximal operators for nonsmooth optimisation",
@@ -76591,6 +76720,12 @@
 			"date": "2026-11-18"
 		},
 		{
+			"key": "Hea2011a",
+			"count": 1772,
+			"source": "openalex",
+			"date": "2026-12-13"
+		},
+		{
 			"key": "HG2009a",
 			"count": 8928,
 			"source": "crossref",
@@ -76997,6 +77132,12 @@
 			"count": 21,
 			"source": "openalex",
 			"date": "2026-10-31"
+		},
+		{
+			"key": "HPCK2013a",
+			"count": 655,
+			"source": "openalex",
+			"date": "2026-12-13"
 		},
 		{
 			"key": "HPF2014a",
@@ -78413,6 +78554,18 @@
 			"count": 1395,
 			"source": "openalex",
 			"date": "2026-11-02"
+		},
+		{
+			"key": "KN1995a",
+			"count": 511,
+			"source": "crossref",
+			"date": "2026-12-13"
+		},
+		{
+			"key": "KN1995a",
+			"count": 1366,
+			"source": "openalex",
+			"date": "2026-12-13"
 		},
 		{
 			"key": "KN2010a",
@@ -83369,6 +83522,18 @@
 			"count": 601,
 			"source": "openalex",
 			"date": "2026-11-07"
+		},
+		{
+			"key": "Sto2002a",
+			"count": 736,
+			"source": "crossref",
+			"date": "2026-12-13"
+		},
+		{
+			"key": "Sto2002a",
+			"count": 4806,
+			"source": "openalex",
+			"date": "2026-12-13"
 		},
 		{
 			"key": "STY2017a",
