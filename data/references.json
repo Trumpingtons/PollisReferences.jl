@@ -56811,6 +56811,43 @@
 			"open_access": true
 		},
 		{
+			"key": "SBJLK...2021a",
+			"type": "inproceedings",
+			"title": "BiblIA - a General Model for Medieval Hebrew Manuscripts and an Open Annotated Dataset",
+			"authors": [
+				"Stökl Ben Ezra, Daniel",
+				"Brown-DeVost, Bronson",
+				"Jablonski, Pawel",
+				"Lapin, Hayim",
+				"Kiessling, Benjamin",
+				"Lolli, Elena"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2021,
+			"booktitle": "The 6th International Workshop on Historical Document Imaging and Processing",
+			"publisher": "ACM",
+			"address": "New York, NY, USA",
+			"pages": "61-66",
+			"doi": "10.1145/3476887.3476896",
+			"openalex": "W3208193076",
+			"oa_url": "https://hal.science/hal-04937186/document",
+			"abstract": "The paper presents Open Source generalized models for recognition and page segmentation, intended for use on the eScriptorium platform or kraken OCR engine, of Medieval Hebrew manuscripts in square that arrive at a character accuracy of around 96% on the validation set and a dataset consisting of 212 pages from 100 different literary manuscripts with layout annotation (regions and lines) as well as transcription. The manuscript pages are sourced from material in different script types, geographical, and chronological origins. In addition we describe the bootstrapping procedure that enabled us to create most of the dataset automatically through text-image alignment.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"medieval Hebrew manuscripts",
+				"page segmentation",
+				"annotated dataset",
+				"image-text alignment",
+				"eScriptorium"
+			],
+			"keywords_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-12-13",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "SBM1996a",
 			"type": "inproceedings",
 			"title": "Pivoted document length normalization",
@@ -82934,6 +82971,18 @@
 			"count": 66,
 			"source": "openalex",
 			"date": "2026-11-02"
+		},
+		{
+			"key": "SBJLK...2021a",
+			"count": 12,
+			"source": "crossref",
+			"date": "2026-12-13"
+		},
+		{
+			"key": "SBJLK...2021a",
+			"count": 22,
+			"source": "openalex",
+			"date": "2026-12-13"
 		},
 		{
 			"key": "SBM1996a",
