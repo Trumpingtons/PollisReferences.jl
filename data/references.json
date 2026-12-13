@@ -71026,6 +71026,31 @@
 			"open_access": true
 		},
 		{
+			"key": "Kie2022a",
+			"type": "misc",
+			"title": "Printed Arabic Base Model Trained on the OpenITI Corpus",
+			"authors": [
+				"Kiessling, Benjamin"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2022,
+			"publisher": "Zenodo",
+			"doi": "10.5281/zenodo.7050296",
+			"url": "https://zenodo.org/records/7050296",
+			"note": "Recognition model trained with Kraken, CC0 1.0",
+			"abstract": "This is a text recognition model trained on the OpenITI dataset of printed Arabic-script text available at [0] in its state of 2022-09-03. It encompasses real world Arabic (~23k lines) material in a variety of typefaces augmented by synthetic data in the Tahoma (600 lines) typeface. The model has been obtained by fine-tuning the Arabic-script base model [1] on the purely Arabic-language subset of the corpus. As the model is trained on a variety of highly diverse typefaces it is mostly intended as a base model for fine-tuning more specific models from it. In line with this it has not been extensively verified or optimized.",
+			"abstract_source": "zenodo",
+			"keywords": [
+				"kraken_pytorch"
+			],
+			"keywords_source": "zenodo",
+			"source": "zenodo",
+			"retrieved": "2026-12-13",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "Kie2026a",
 			"type": "misc",
 			"title": "PP-OCRv6 (medium) multilingual handwritten and printed text recognition model",
