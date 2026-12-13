@@ -49817,6 +49817,36 @@
 			"open_access": true
 		},
 		{
+			"key": "Ope2022b",
+			"type": "misc",
+			"title": "Arabic Print Data",
+			"authors": [
+				"Open Islamicate Texts Initiative"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2022,
+			"publisher": "GitHub",
+			"url": "https://github.com/OpenITI/arabic_print_data",
+			"note": "Dataset: pages of printed books in Arabic script, arranged by typeface, with their lines and regions in ALTO files; repository first committed on 2 September 2022; no licence stated",
+			"abstract": "This repository contains all of the data for training transcription and layout analysis models of Arabic print. The data is organized according to typefaces. Accompanying the data is .lst files that point to the ALTO XML files that are to be used for training both transcription and layout analysis models.",
+			"abstract_source": "github",
+			"keywords": [
+				"OpenITI",
+				"OCR",
+				"training data",
+				"Arabic script",
+				"printed books",
+				"typefaces",
+				"ALTO"
+			],
+			"keywords_source": "manual",
+			"source": "manual",
+			"retrieved": "2026-12-13",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "Ope2026a",
 			"type": "misc",
 			"title": "OpenTopography API",
