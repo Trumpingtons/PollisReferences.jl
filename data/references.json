@@ -71885,6 +71885,24 @@
 			"retrieved": "2026-12-14",
 			"checked": false,
 			"open_access": false
+		},
+		{
+			"key": "JWASMC2026a",
+			"type": "misc",
+			"title": "WasmCodegen.jl: A Julia to WebAssembly GC compiler that works like juliac --trim",
+			"authors": [
+				"JuliaWASM Contributors"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"url": "https://github.com/JuliaWASM/WasmCodegen.jl",
+			"abstract": "A Julia to WebAssembly GC compiler that works like juliac --trim, serializing Julia objects into the module",
+			"abstract_source": "github",
+			"source": "manual",
+			"retrieved": "2026-12-14",
+			"checked": false,
+			"open_access": true
 		}
 	],
 	"counts": [
