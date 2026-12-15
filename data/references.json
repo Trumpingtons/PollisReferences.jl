@@ -72556,6 +72556,49 @@
 			"source": "openalex",
 			"retrieved": "2026-12-15",
 			"checked": true
+		},
+		{
+			"key": "Red2026a",
+			"type": "book",
+			"title": "Introduction to Machine Learning Systems",
+			"authors": [
+				"Reddi, Vijay Janapa"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2026,
+			"publisher": "MIT Press",
+			"address": "Cambridge, MA",
+			"isbn": "9780262058889",
+			"url": "https://mlsysbook.ai/vol1/",
+			"oa_url": "https://github.com/harvard-edge/cs249r_book/releases/download/vol1-v0.8.3%2Bvol2-v0.3.3/Machine-Learning-Systems-Vol1.pdf",
+			"abstract": "Machine learning has evolved from a research discipline into an engineering practice. Building systems that learn from data requires more than understanding algorithms; it demands expertise spanning data pipelines, model development, deployment constraints, accelerator behavior, and operational practice. The book treats AI capability as the result of designing data, algorithms, and machines together under statistical and computational constraints. This book introduces AI engineering as the discipline of building intelligent systems that operate in the real world, then develops its ML systems foundation on a single compute node. The treatment progresses through four parts: foundations (deployment paradigms, the ML lifecycle, and data engineering), development (neural computation, model architectures, execution frameworks, and training), optimization (data selection, model compression, hardware acceleration, and benchmarking), and deployment (model serving, operations, and responsible engineering). Throughout, the emphasis is on quantitative trade-offs across data, algorithms, and machines.",
+			"abstract_source": "author",
+			"source": "manual",
+			"retrieved": "2026-12-15",
+			"checked": true,
+			"open_access": true
+		},
+		{
+			"key": "Red2027a",
+			"type": "book",
+			"title": "Scaling Machine Learning Systems",
+			"authors": [
+				"Reddi, Vijay Janapa"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2027,
+			"publisher": "MIT Press",
+			"address": "Cambridge, MA",
+			"url": "https://mlsysbook.ai/vol2/",
+			"oa_url": "https://github.com/harvard-edge/cs249r_book/releases/download/vol1-v0.8.3%2Bvol2-v0.3.3/Machine-Learning-Systems-Vol2.pdf",
+			"abstract": "At scale, machine learning changes its engineering requirements: models grow too large for a single accelerator, services span continents, and deployments carry responsibilities to society. At this scale, the costs of distribution limit AI capability as much as the model does, and every system in this book is engineered under both the physical limits of distributed infrastructure and the statistical behavior of learning. This book addresses AI engineering at scale. The treatment follows the lifecycle of a large-scale system: defining the distributed architecture, building the physical infrastructure fleet, ensuring operational reliability, deploying to global users, and hardening the system for safety and responsibility.",
+			"abstract_source": "author",
+			"source": "manual",
+			"retrieved": "2026-12-15",
+			"checked": true,
+			"open_access": true
 		}
 	],
 	"counts": [
