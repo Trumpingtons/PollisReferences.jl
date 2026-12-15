@@ -56815,10 +56815,21 @@
 			"authors_complete": true,
 			"year": 2018,
 			"publisher": "MIT Press",
+			"address": "Cambridge, MA",
+			"edition": "2nd",
+			"isbn": "9780262039246",
 			"url": "http://incompleteideas.net/book/the-book-2nd.html",
+			"oa_url": "http://incompleteideas.net/book/RLbook2020.pdf",
+			"abstract": "Our goal for the second edition was the same as our goal for the first: to provide a clear and simple account of the key ideas and algorithms of reinforcement learning that is accessible to readers in all the related disciplines. The edition remains an introduction, and we retain a focus on core, online learning algorithms. This edition includes some new topics that rose to importance over the intervening years, and we expanded coverage of topics that we now understand better.",
+			"abstract_source": "author",
+			"classifications": [
+				"LCC: Q325.6 .R45 2018"
+			],
+			"classifications_source": "pdf",
 			"legacy_key": "sutton2018",
 			"source": "manual",
-			"checked": false,
+			"retrieved": "2026-12-15",
+			"checked": true,
 			"open_access": true
 		},
 		{
@@ -72284,6 +72295,74 @@
 			"retrieved": "2026-12-15",
 			"checked": true,
 			"open_access": false
+		},
+		{
+			"key": "Mur2023a",
+			"type": "book",
+			"title": "Probabilistic Machine Learning: Advanced Topics",
+			"authors": [
+				"Murphy, Kevin P."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2023,
+			"publisher": "MIT Press",
+			"address": "Cambridge, MA",
+			"isbn": "9780262048439",
+			"url": "https://probml.github.io/pml-book/book2.html",
+			"oa_url": "https://github.com/probml/pml2-book/releases/download/2025-dec-10/book2.pdf",
+			"abstract": "This book provides a deeper dive into various topics in machine learning (ML). The previous book mostly focused on techniques for learning functions of the form f : X → Y, where f is some nonlinear model, such as a deep neural network. In this book, we expand the scope of ML to encompass more challenging problems. For example, we consider training and testing under different distributions; we consider generation of high dimensional outputs, such as images, text, and graphs (this is sometimes called generative AI); we discuss methods for discovering “insights” about data, based on latent variable models; and we discuss how to use probabilistic models for causal inference and decision making under uncertainty.",
+			"abstract_source": "author",
+			"classifications": [
+				"LCC: Q325.5 .M873 2023"
+			],
+			"classifications_source": "pdf",
+			"source": "manual",
+			"retrieved": "2026-12-15",
+			"checked": true,
+			"open_access": true
+		},
+		{
+			"key": "Pri2023a",
+			"type": "book",
+			"title": "Understanding Deep Learning",
+			"authors": [
+				"Prince, Simon J. D."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2023,
+			"publisher": "MIT Press",
+			"address": "Cambridge, MA",
+			"isbn": "9780262048644",
+			"url": "https://udlbook.github.io/udlbook/",
+			"oa_url": "https://github.com/udlbook/udlbook/releases/download/v5.0.3/UnderstandingDeepLearning_02_09_26_C.pdf",
+			"abstract": "This text is primarily about the ideas that underlie deep learning. The first part of the book introduces deep learning models and discusses how to train them, measure their performance, and improve this performance. The next part considers architectures that are specialized to images, text, and graph data. These chapters require only introductory linear algebra, calculus, and probability and should be accessible to any second-year undergraduate in a quantitative discipline. Subsequent parts of the book tackle generative models and reinforcement learning. These chapters require more knowledge of probability and calculus and target more advanced students.",
+			"abstract_source": "author",
+			"source": "manual",
+			"retrieved": "2026-12-15",
+			"checked": true,
+			"open_access": true
+		},
+		{
+			"key": "Eis2018a",
+			"type": "misc",
+			"title": "Natural Language Processing",
+			"authors": [
+				"Eisenstein, Jacob"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2018,
+			"edition": "Draft of 2018-11-13",
+			"url": "https://github.com/jacobeisenstein/gt-nlp-class/tree/master/notes",
+			"oa_url": "https://github.com/jacobeisenstein/gt-nlp-class/blob/master/notes/eisenstein-nlp-notes.pdf",
+			"abstract": "The goal of this text is focus on a core subset of the natural language processing, unified by the concepts of learning and search. A remarkable number of problems in natural language processing can be solved by a compact set of methods: Search. Viterbi, CKY, minimum spanning tree, shift-reduce, integer linear programming, beam search. Learning. Maximum-likelihood estimation, logistic regression, perceptron, expectation-maximization, matrix factorization, backpropagation. This text explains how these methods work, and how they can be applied to a wide range of tasks: document classification, word sense disambiguation, part-of-speech tagging, named entity recognition, parsing, coreference resolution, relation extraction, discourse analysis, language modeling, and machine translation.",
+			"abstract_source": "author",
+			"source": "manual",
+			"retrieved": "2026-12-15",
+			"checked": true,
+			"open_access": true
 		}
 	],
 	"counts": [
