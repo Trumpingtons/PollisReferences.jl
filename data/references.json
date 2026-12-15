@@ -72363,6 +72363,199 @@
 			"retrieved": "2026-12-15",
 			"checked": true,
 			"open_access": true
+		},
+		{
+			"key": "DLDPT...2021a",
+			"type": "inproceedings",
+			"title": "Vector Neurons: A General Framework for SO(3)-Equivariant Networks",
+			"authors": [
+				"Deng, Congyue",
+				"Litany, Or",
+				"Duan, Yueqi",
+				"Poulenard, Adrien",
+				"Tagliasacchi, Andrea",
+				"Guibas, Leonidas J."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2021,
+			"booktitle": "2021 IEEE/CVF International Conference on Computer Vision (ICCV)",
+			"pages": "12180--12189",
+			"doi": "10.1109/ICCV48922.2021.01198",
+			"oa_url": "https://arxiv.org/pdf/2104.12229",
+			"open_access": true,
+			"openalex": "W3158545781",
+			"abstract": "Invariance and equivariance to the rotation group have been widely discussed in the 3D deep learning community for pointclouds. Yet most proposed methods either use complex mathematical tools that may limit their accessibility, or are tied to specific input data types and network architectures. In this paper, we introduce a general framework built on top of what we call Vector Neuron representations for creating SO (3) -equivariant neural networks for pointcloud processing. Extending neurons from 1D scalars to 3D vectors, our vector neurons enable a simple mapping of SO (3) actions to latent spaces thereby providing a framework for building equivariance in common neural operations – including linear layers, non-linearities, pooling, and normalizations. Due to their simplicity, vector neurons are versatile and, as we demonstrate, can be incorporated into diverse network architecture backbones, allowing them to process geometry inputs in arbitrary poses. Despite its simplicity, our method performs comparably well in accuracy and generalization with other more complex and specialized state-of-the-art methods on classification and segmentation tasks. We also show for the first time a rotation equivariant reconstruction network. Source code is available at https://github.com/FlyingGiraffe/vnn.",
+			"abstract_source": "openalex",
+			"source": "openalex",
+			"retrieved": "2026-12-15",
+			"checked": true
+		},
+		{
+			"key": "Kab1976a",
+			"type": "article",
+			"title": "A Solution for the Best Rotation to Relate Two Sets of Vectors",
+			"authors": [
+				"Kabsch, Wolfgang"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1976,
+			"journal": "Acta Crystallographica Section A",
+			"volume": "32",
+			"number": "5",
+			"pages": "922--923",
+			"doi": "10.1107/S0567739476001873",
+			"open_access": false,
+			"openalex": "W2136567909",
+			"abstract": "A simple procedure is derived which determines a best rotation of a given vector set into a second vector set by minimizing the weighted sum of squared deviations. The method is generalized for any given metric constraint on the transformation.",
+			"abstract_source": "openalex",
+			"source": "openalex",
+			"retrieved": "2026-12-15",
+			"checked": true
+		},
+		{
+			"key": "SW2011a",
+			"type": "article",
+			"title": "Regression for Compositional Data by using Distributions Defined on the Hypersphere",
+			"authors": [
+				"Scealy, Janice L.",
+				"Welsh, A. H."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2011,
+			"journal": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+			"volume": "73",
+			"number": "3",
+			"pages": "351--375",
+			"doi": "10.1111/j.1467-9868.2010.00766.x",
+			"open_access": false,
+			"openalex": "W1525516619",
+			"abstract": "Compositional data can be transformed to directional data by the square-root transformation and then modelled by using distributions defined on the hypersphere. One advantage of this approach is that zero components are catered for naturally in the models. The Kent distribution for directional data is a good candidate model because it has a sufficiently general covariance structure. We propose a new regression model which models the mean direction of the Kent distribution as a function of a vector of covariates. Our estimators can be regarded as asymptotic maximum likelihood estimators. We show that these estimators perform well and are suitable for typical compositional data sets, including those with some zero components.",
+			"abstract_source": "openalex",
+			"source": "openalex",
+			"retrieved": "2026-12-15",
+			"checked": true
+		},
+		{
+			"key": "WI2020a",
+			"type": "inproceedings",
+			"title": "Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere",
+			"authors": [
+				"Wang, Tongzhou",
+				"Isola, Phillip"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2020,
+			"booktitle": "Proceedings of the 37th International Conference on Machine Learning (ICML 2020)",
+			"doi": "10.48550/arXiv.2005.10242",
+			"oa_url": "https://proceedings.mlr.press/v119/wang20k/wang20k.pdf",
+			"open_access": true,
+			"openalex": "W3027758526",
+			"abstract": "Contrastive representation learning has been outstandingly successful in practice. In this work, we identify two key properties related to the contrastive loss: (1) alignment (closeness) of features from positive pairs, and (2) uniformity of the induced distribution of the (normalized) features on the hypersphere. We prove that, asymptotically, the contrastive loss optimizes these properties, and analyze their positive effects on downstream tasks. Empirically, we introduce an optimizable metric to quantify each property. Extensive experiments on standard vision and language datasets confirm the strong agreement between both metrics and downstream task performance. Remarkably, directly optimizing for these two metrics leads to representations with comparable or better performance at downstream tasks than contrastive learning. Project Page: https://tongzhouwang.info/hypersphere Code: https://github.com/SsnL/align_uniform , https://github.com/SsnL/moco_align_uniform",
+			"abstract_source": "openalex",
+			"source": "openalex",
+			"retrieved": "2026-12-15",
+			"checked": true
+		},
+		{
+			"key": "WXCY2017a",
+			"type": "inproceedings",
+			"title": "NormFace: L2 Hypersphere Embedding for Face Verification",
+			"authors": [
+				"Wang, Feng",
+				"Xiang, Xiang",
+				"Cheng, Jian",
+				"Yuille, Alan L."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2017,
+			"booktitle": "Proceedings of the 25th ACM International Conference on Multimedia",
+			"pages": "1041--1049",
+			"doi": "10.1145/3123266.3123359",
+			"oa_url": "https://arxiv.org/pdf/1704.06369",
+			"open_access": true,
+			"openalex": "W2609575245",
+			"abstract": "Thanks to the recent developments of Convolutional Neural Networks, the performance of face verification methods has increased rapidly. In a typical face verification method, feature normalization is a critical step for boosting performance. This motivates us to introduce and study the effect of normalization during training. But we find this is non-trivial, despite normalization being differentiable. We identify and study four issues related to normalization through mathematical analysis, which yields understanding and helps with parameter settings. Based on this analysis we propose two strategies for training using normalized features. The first is a modification of softmax loss, which optimizes cosine similarity instead of inner-product. The second is a reformulation of metric learning by introducing an agent vector for each class. We show that both strategies, and small variants, consistently improve performance by between 0.2% to 0.4% on the LFW dataset based on two models. This is significant because the performance of the two models on LFW dataset is close to saturation at over 98%.",
+			"abstract_source": "openalex",
+			"source": "openalex",
+			"retrieved": "2026-12-15",
+			"checked": true
+		},
+		{
+			"key": "ZBLYL2019a",
+			"type": "inproceedings",
+			"title": "On the Continuity of Rotation Representations in Neural Networks",
+			"authors": [
+				"Zhou, Yi",
+				"Barnes, Connelly",
+				"Lu, Jingwan",
+				"Yang, Jimei",
+				"Li, Hao"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2019,
+			"booktitle": "2019 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+			"pages": "5738--5746",
+			"doi": "10.1109/CVPR.2019.00589",
+			"oa_url": "https://arxiv.org/pdf/1812.07035",
+			"open_access": true,
+			"openalex": "W2949924544",
+			"abstract": "In neural networks, it is often desirable to work with various representations of the same space. For example, 3D rotations can be represented with quaternions or Euler angles. In this paper, we advance a definition of a continuous representation, which can be helpful for training deep neural networks. We relate this to topological concepts such as homeomorphism and embedding. We then investigate what are continuous and discontinuous representations for 2D, 3D, and n-dimensional rotations. We demonstrate that for 3D rotations, all representations are discontinuous in the real Euclidean spaces of four or fewer dimensions. Thus, widely used representations such as quaternions and Euler angles are discontinuous and difficult for neural networks to learn. We show that the 3D rotations have continuous representations in 5D and 6D, which are more suitable for learning. We also present continuous representations for the general case of the n-dimensional rotation group SO(n). While our main focus is on rotations, we also show that our constructions apply to other groups such as the orthogonal group and similarity transforms. We finally present empirical results, which show that our continuous rotation representations outperform discontinuous ones for several practical problems in graphics and vision, including a simple autoencoder sanity test, a rotation estimator for 3D point clouds, and an inverse kinematics solver for 3D human poses.",
+			"abstract_source": "openalex",
+			"source": "openalex",
+			"retrieved": "2026-12-15",
+			"checked": true
+		},
+		{
+			"key": "Ait1982a",
+			"type": "article",
+			"title": "The Statistical Analysis of Compositional Data",
+			"authors": [
+				"Aitchison, John"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1982,
+			"journal": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+			"volume": "44",
+			"number": "2",
+			"pages": "139--160",
+			"doi": "10.1111/j.2517-6161.1982.tb01195.x",
+			"open_access": false,
+			"openalex": "W2904250115",
+			"abstract": "The simplex plays an important role as sample space in many practical situations where compositional data, in the form of proportions of some whole, require interpretation. It is argued that the statistical analysis of such data has proved difficult because of a lack both of concepts of independence and of rich enough parametric classes of distributions in the simplex. A variety of independence hypotheses are introduced and interrelated, and new classes of transformed-normal distributions in the simplex are provided as models within which the independence hypotheses can be tested through standard theory of parametric hypothesis testing. The new concepts and statistical methodology are illustrated by a number of applications.",
+			"abstract_source": "openalex",
+			"source": "openalex",
+			"retrieved": "2026-12-15",
+			"checked": true
+		},
+		{
+			"key": "Tor1952a",
+			"type": "article",
+			"title": "Multidimensional Scaling: I. Theory and Method",
+			"authors": [
+				"Torgerson, Warren S."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1952,
+			"journal": "Psychometrika",
+			"volume": "17",
+			"number": "4",
+			"pages": "401--419",
+			"doi": "10.1007/BF02288916",
+			"open_access": false,
+			"openalex": "W1993436046",
+			"abstract": "Multidimensional scaling can be considered as involving three basic steps. In the first step, a scale of comparative distances between all pairs of stimuli is obtained. This scale is analogous to the scale of stimuli obtained in the traditional paired comparisons methods. In this scale, however, instead of locating each stimulus-object on a given continuum, the distances between each pair of stimuli are located on a distance continuum. As in paired comparisons, the procedures for obtaining a scale of comparative distances leave the true zero point undetermined. Hence, a comparative distance is not a distance in the usual sense of the term, but is a distance minus an unknown constant. The second step involves estimating this unknown constant. When the unknown constant is obtained, the comparative distances can be converted into absolute distances. In the third step, the dimensionality of the psychological space necessary to account for these absolute distances is determined, and the projections of stimuli on axes of this space are obtained. A set of analytical procedures was developed for each of the three steps given above, including a least-squares solution for obtaining comparative distances by the complete method of triads, two practical methods for estimating the additive constant, and an extension of Young and Householder's Euclidean model to include procedures for obtaining the projections of stimuli on axes from fallible absolute distances.",
+			"abstract_source": "openalex",
+			"source": "openalex",
+			"retrieved": "2026-12-15",
+			"checked": true
 		}
 	],
 	"counts": [
@@ -88763,6 +88956,54 @@
 			"count": 5,
 			"source": "openalex",
 			"date": "2026-12-12"
+		},
+		{
+			"key": "DLDPT...2021a",
+			"count": 529,
+			"source": "openalex",
+			"date": "2026-12-15"
+		},
+		{
+			"key": "Kab1976a",
+			"count": 4202,
+			"source": "openalex",
+			"date": "2026-12-15"
+		},
+		{
+			"key": "SW2011a",
+			"count": 153,
+			"source": "openalex",
+			"date": "2026-12-15"
+		},
+		{
+			"key": "WI2020a",
+			"count": 2336,
+			"source": "openalex",
+			"date": "2026-12-15"
+		},
+		{
+			"key": "WXCY2017a",
+			"count": 913,
+			"source": "openalex",
+			"date": "2026-12-15"
+		},
+		{
+			"key": "ZBLYL2019a",
+			"count": 2484,
+			"source": "openalex",
+			"date": "2026-12-15"
+		},
+		{
+			"key": "Ait1982a",
+			"count": 4394,
+			"source": "openalex",
+			"date": "2026-12-15"
+		},
+		{
+			"key": "Tor1952a",
+			"count": 2824,
+			"source": "openalex",
+			"date": "2026-12-15"
 		}
 	]
 }
