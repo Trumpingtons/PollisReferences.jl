@@ -71903,6 +71903,93 @@
 			"retrieved": "2026-12-14",
 			"checked": false,
 			"open_access": true
+		},
+		{
+			"key": "Kru2018a",
+			"type": "misc",
+			"title": "PivotTable.js: Open-source Javascript Pivot Table (aka Pivot Grid, Pivot Chart, Cross-Tab) implementation with drag'n'drop",
+			"authors": [
+				"Kruchten, Nicolas"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2018,
+			"url": "https://github.com/nicolaskruchten/pivottable",
+			"abstract": "Open-source Javascript Pivot Table (aka Pivot Grid, Pivot Chart, Cross-Tab) implementation with drag'n'drop.",
+			"abstract_source": "github",
+			"source": "manual",
+			"retrieved": "2026-12-15",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "GCBLR...1997a",
+			"type": "article",
+			"title": "Data Cube: A Relational Aggregation Operator Generalizing Group-By, Cross-Tab, and Sub-Totals",
+			"authors": [
+				"Gray, Jim",
+				"Chaudhuri, Surajit",
+				"Bosworth, Adam",
+				"Layman, Andrew",
+				"Reichart, Don",
+				"Venkatrao, Murali",
+				"Pellow, Frank",
+				"Pirahesh, Hamid"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1997,
+			"journal": "Data Mining and Knowledge Discovery",
+			"volume": "1",
+			"number": "1",
+			"pages": "29-53",
+			"doi": "10.1023/A:1009726021843",
+			"abstract": "Data analysis applications typically aggregate data across many dimensions looking for anomalies or unusual patterns. The SQL aggregate functions and the GROUP BY operator produce zero-dimensional or one-dimensional aggregates. Applications need the N-dimensional generalization of these operators. This paper defines that operator, called the data cube or simply cube. The cube operator generalizes the histogram, cross-tabulation, roll-up, drill-down, and sub-total constructs found in most report writers. The novelty is that cubes are relations. Consequently, the cube operator can be imbedded in more complex non-procedural data analysis programs. The cube operator treats each of the N aggregation attributes as a dimension of N-space. The aggregate of a particular set of attribute values is a point in this space. The set of points forms an N-dimensional cube. Super-aggregates are computed by aggregating the N-cube to lower dimensional spaces. This paper (1) explains the cube and roll-up operators, (2) shows how they fit in SQL, (3) explains how users can define new aggregate functions for cubes, and (4) discusses efficient techniques to compute the cube. Many of these features are being added to the SQL Standard.",
+			"abstract_source": "semanticscholar",
+			"source": "openalex",
+			"retrieved": "2026-12-15",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "GWF2014a",
+			"type": "article",
+			"title": "Ecological Sexual Dimorphism and Environmental Variability within a Community of Antarctic Penguins (Genus Pygoscelis)",
+			"authors": [
+				"Gorman, Kristen B.",
+				"Williams, Tony D.",
+				"Fraser, William R."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2014,
+			"journal": "PLoS ONE",
+			"volume": "9",
+			"number": "3",
+			"pages": "e90081",
+			"doi": "10.1371/journal.pone.0090081",
+			"abstract": "BACKGROUND: Sexual segregation in vertebrate foraging niche is often associated with sexual size dimorphism (SSD), i.e., ecological sexual dimorphism. Although foraging behavior of male and female seabirds can vary markedly, differences in isotopic (carbon, δ13C and nitrogen, δ15N) foraging niche are generally more pronounced within sexually dimorphic species and during phases when competition for food is greater. We examined ecological sexual dimorphism among sympatric nesting Pygoscelis penguins asking whether environmental variability is associated with differences in male and female pre-breeding foraging niche. We predicted that all Pygoscelis species would forage sex-specifically, and that higher quality winter habitat, i.e., higher or lower sea ice coverage for a given species, would be associated with a more similar foraging niche among the sexes. RESULTS: P2/P8 primers reliably amplified DNA of all species. On average, male Pygoscelis penguins are structurally larger than female conspecifics. However, chinstrap penguins were more sexually dimorphic in culmen and flipper features than Adélie and gentoo penguins. Adélies and gentoos were more sexually dimorphic in body mass than chinstraps. Only male and female chinstraps and gentoos occupied separate δ15N foraging niches. Strong year effects in δ15N signatures were documented for all three species, however, only for Adélies, did yearly variation in δ15N signatures tightly correlate with winter sea ice conditions. There was no evidence that variation in sex-specific foraging niche interacted with yearly winter habitat quality. CONCLUSION: Chinstraps were most sexually size dimorphic followed by gentoos and Adélies. Pre-breeding sex-specific foraging niche was associated with overall SSD indices across species; male chinstrap and gentoo penguins were enriched in δ15N relative to females. Our results highlight previously unknown trophic pathways that link Pygoscelis penguins with variation in Southern Ocean sea ice suggesting that each sex within a species should respond similarly in pre-breeding trophic foraging to changes in future winter habitat.",
+			"abstract_source": "openalex",
+			"source": "openalex",
+			"retrieved": "2026-12-15",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "Gru1958a",
+			"type": "phdthesis",
+			"title": "The Determinants of Corporate Investment",
+			"authors": [
+				"Grunfeld, Yehuda"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1958,
+			"school": "University of Chicago",
+			"source": "manual",
+			"retrieved": "2026-12-15",
+			"checked": false,
+			"open_access": false
 		}
 	],
 	"counts": [
