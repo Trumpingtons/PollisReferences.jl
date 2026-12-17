@@ -29637,6 +29637,51 @@
 			"open_access": false
 		},
 		{
+			"key": "HSWAL...2022a",
+			"type": "inproceedings",
+			"title": "LoRA: Low-Rank Adaptation of Large Language Models",
+			"authors": [
+				"Hu, Edward J.",
+				"Shen, Yelong",
+				"Wallis, Phillip",
+				"Allen-Zhu, Zeyuan",
+				"Li, Yuanzhi",
+				"Wang, Shean",
+				"Wang, Lu",
+				"Chen, Weizhu"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2022,
+			"booktitle": "International Conference on Learning Representations",
+			"doi": "10.48550/arXiv.2106.09685",
+			"url": "https://openreview.net/forum?id=nZeVKeeFYf9",
+			"openalex": "W3168867926",
+			"oa_url": "https://openreview.net/forum?id=nZeVKeeFYf9",
+			"abstract": "An important paradigm of natural language processing consists of large-scale pre-training on general domain data and adaptation to particular tasks or domains. As we pre-train larger models, full fine-tuning, which retrains all model parameters, becomes less feasible. Using GPT-3 175B as an example -- deploying independent instances of fine-tuned models, each with 175B parameters, is prohibitively expensive. We propose Low-Rank Adaptation, or LoRA, which freezes the pre-trained model weights and injects trainable rank decomposition matrices into each layer of the Transformer architecture, greatly reducing the number of trainable parameters for downstream tasks. Compared to GPT-3 175B fine-tuned with Adam, LoRA can reduce the number of trainable parameters by 10,000 times and the GPU memory requirement by 3 times. LoRA performs on-par or better than fine-tuning in model quality on RoBERTa, DeBERTa, GPT-2, and GPT-3, despite having fewer trainable parameters, a higher training throughput, and, unlike adapters, no additional inference latency. We also provide an empirical investigation into rank-deficiency in language model adaptation, which sheds light on the efficacy of LoRA. We release a package that facilitates the integration of LoRA with PyTorch models and provide our implementations and model checkpoints for RoBERTa, DeBERTa, and GPT-2 at https://github.com/microsoft/LoRA.",
+			"abstract_source": "openalex",
+			"keywords": [
+				"low-rank adaptation",
+				"LoRa",
+				"large language models",
+				"parameter-efficient fine-tuning",
+				"rank decomposition",
+				"transformer layers",
+				"GPU memory efficiency",
+				"rank deficiency",
+				"GPT-3",
+				"RoBERTa",
+				"DeBERTa",
+				"GPT-2",
+				"adapters"
+			],
+			"keywords_source": "openalex",
+			"source": "openalex",
+			"retrieved": "2026-12-17",
+			"checked": false,
+			"open_access": true
+		},
+		{
 			"key": "HT1989a",
 			"type": "article",
 			"title": "Regression and time series model selection in small samples",
@@ -89606,6 +89651,12 @@
 		{
 			"key": "Tho2026a",
 			"count": 0,
+			"source": "openalex",
+			"date": "2026-12-17"
+		},
+		{
+			"key": "HSWAL...2022a",
+			"count": 42233,
 			"source": "openalex",
 			"date": "2026-12-17"
 		}
