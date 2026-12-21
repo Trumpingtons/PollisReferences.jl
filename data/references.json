@@ -72342,6 +72342,55 @@
 			"checked": true
 		},
 		{
+			"key": "BHBR1998a",
+			"type": "article",
+			"title": "The phylogeny of The Canterbury Tales",
+			"authors": [
+				"Barbrook, Adrian C.",
+				"Howe, Christopher J.",
+				"Blake, Norman",
+				"Robinson, Peter"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1998,
+			"journal": "Nature",
+			"volume": "394",
+			"number": "6696",
+			"pages": "839",
+			"issn": "0028-0836",
+			"doi": "10.1038/29667",
+			"openalex": "W1666289648",
+			"source": "crossref",
+			"retrieved": "2026-12-21",
+			"checked": false,
+			"open_access": false
+		},
+		{
+			"key": "Bur2002a",
+			"type": "article",
+			"title": "'Delta': a Measure of Stylistic Difference and a Guide to Likely Authorship",
+			"authors": [
+				"Burrows, J."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2002,
+			"journal": "Literary and Linguistic Computing",
+			"volume": "17",
+			"number": "3",
+			"pages": "267-287",
+			"issn": "0268-1145",
+			"doi": "10.1093/llc/17.3.267",
+			"openalex": "W2107317033",
+			"abstract": "This paper is a companion to my ‘Questions of authorship: attribution and beyond’, in which I sketched a new way of using the relative frequencies of the very common words for comparing written texts and testing their likely authorship. The main emphasis of that paper was not on the new procedure but on the broader consequences of our increasing sophistication in making such comparisons and the increasing (although never absolute) reliability of our inferences about authorship. My present objects, accordingly, are to give a more complete account of the procedure itself; to report the outcome of an extensive set of trials; and to consider the strengths and limitations of the new procedure. The procedure offers a simple but comparatively accurate addition to our current methods of distinguishing the most likely author of texts exceeding about 1,500 words in length. It is of even greater value as a method of reducing the field of likely candidates for texts of as little as 100 words in length. Not unexpectedly, it works least well with texts of a genre uncharacteristic of their author and, in one case, with texts far separated in time across a long literary career. Its possible use for other classificatory tasks has not yet been investigated.",
+			"abstract_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-12-21",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "Zac1977a",
 			"type": "article",
 			"title": "An Information Flow Model for Conflict and Fission in Small Groups",
@@ -72573,6 +72622,28 @@
 			"source": "openalex",
 			"retrieved": "2026-12-15",
 			"checked": true
+		},
+		{
+			"key": "Wil1927a",
+			"type": "article",
+			"title": "Probable Inference, the Law of Succession, and Statistical Inference",
+			"authors": [
+				"Wilson, Edwin B."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1927,
+			"journal": "Journal of the American Statistical Association",
+			"volume": "22",
+			"number": "158",
+			"pages": "209-212",
+			"issn": "0162-1459",
+			"doi": "10.1080/01621459.1927.10502953",
+			"openalex": "W2020018978",
+			"source": "crossref",
+			"retrieved": "2026-12-21",
+			"checked": false,
+			"open_access": false
 		},
 		{
 			"key": "ZBLYL2019a",
@@ -73369,6 +73440,31 @@
 			"retrieved": "2026-12-19",
 			"checked": false,
 			"open_access": true
+		},
+		{
+			"key": "MW1963a",
+			"type": "article",
+			"title": "Inference in an Authorship Problem",
+			"authors": [
+				"Mosteller, Frederick",
+				"Wallace, David L."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1963,
+			"journal": "Journal of the American Statistical Association",
+			"volume": "58",
+			"number": "302",
+			"pages": "275-309",
+			"issn": "0162-1459",
+			"doi": "10.1080/01621459.1963.10500849",
+			"openalex": "W2076333420",
+			"abstract": "This study has four purposes: to provide a comparison of discrimination methods; to explore the problems presented by techniques based strongly on Bayes' theorem when they are used in a data analysis of large scale; to solve the authorship question of The Federalist papers; and to propose routine methods for solving other authorship problems. Word counts are the variables used for discrimination. Since the topic written about heavily influences the rate with which a word is used, care in selection of words is necessary. The filler words of the language such as an, of, and upon, and, more generally, articles, prepositions, and conjunctions provide fairly stable rates, whereas more meaningful words like war, executive, and legislature do not. After an investigation of the distribution of these counts, the authors execute an analysis employing the usual discriminant function and an analysis based on Bayesian methods. The conclusions about the authorship problem are that Madison rather than Hamilton wrote all 12 of the disputed papers. The findings about methods are presented in the closing section on conclusions. This report, summarizing and abbreviating a forthcoming monograph [8], gives some of the results but very little of their empirical and theoretical foundation. It treats two of the four main studies presented in the monograph, and none of the side studies.",
+			"abstract_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-12-21",
+			"checked": false,
+			"open_access": false
 		},
 		{
 			"key": "HRF2011a",
@@ -89731,6 +89827,12 @@
 			"date": "2026-12-09"
 		},
 		{
+			"key": "BHBR1998a",
+			"count": 203,
+			"source": "openalex",
+			"date": "2026-12-21"
+		},
+		{
 			"key": "LZHZW...2022a",
 			"count": 1431,
 			"source": "openalex",
@@ -89905,6 +90007,12 @@
 			"date": "2026-12-12"
 		},
 		{
+			"key": "Bur2002a",
+			"count": 1072,
+			"source": "openalex",
+			"date": "2026-12-21"
+		},
+		{
 			"key": "GCGAP...2024a",
 			"count": 5,
 			"source": "openalex",
@@ -89939,6 +90047,12 @@
 			"count": 913,
 			"source": "openalex",
 			"date": "2026-12-15"
+		},
+		{
+			"key": "Wil1927a",
+			"count": 7938,
+			"source": "openalex",
+			"date": "2026-12-21"
 		},
 		{
 			"key": "ZBLYL2019a",
@@ -90035,6 +90149,12 @@
 			"count": 39,
 			"source": "openalex",
 			"date": "2026-12-17"
+		},
+		{
+			"key": "MW1963a",
+			"count": 682,
+			"source": "openalex",
+			"date": "2026-12-21"
 		},
 		{
 			"key": "PBBS2017a",
