@@ -73593,6 +73593,81 @@
 			"retrieved": "2026-12-19",
 			"checked": false,
 			"open_access": true
+		},
+		{
+			"key": "EHPRD2023a",
+			"type": "article",
+			"title": "Named Entity Recognition and Classification in Historical Documents: A Survey",
+			"authors": [
+				"Ehrmann, Maud",
+				"Hamdi, Ahmed",
+				"Pontes, Elvys Linhares",
+				"Romanello, Matteo",
+				"Doucet, Antoine"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2023,
+			"journal": "ACM Computing Surveys",
+			"volume": "56",
+			"number": "2",
+			"pages": "1-47",
+			"issn": "0360-0300",
+			"doi": "10.1145/3604931",
+			"openalex": "W3199662997",
+			"abstract": "After decades of massive digitisation, an unprecedented number of historical documents are available in digital format, along with their machine-readable texts. While this represents a major step forward with respect to preservation and accessibility, it also opens up new opportunities in terms of content mining and the next fundamental challenge is to develop appropriate technologies to efficiently search, retrieve, and explore information from this ‘big data of the past’. Among semantic indexing opportunities, the recognition and classification of named entities are in great demand among humanities scholars. Yet, named entity recognition (NER) systems are heavily challenged with diverse, historical, and noisy inputs. In this survey, we present the array of challenges posed by historical documents to NER, inventory existing resources, describe the main approaches deployed so far, and identify key priorities for future developments.",
+			"abstract_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-12-21",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "TEI2026a",
+			"type": "misc",
+			"title": "TEI P5: Guidelines for Electronic Text Encoding and Interchange",
+			"authors": [
+				"TEI Consortium"
+			],
+			"author_kind": "organisation",
+			"authors_complete": true,
+			"year": 2026,
+			"version": "4.12.0",
+			"publisher": "Zenodo",
+			"doi": "10.5281/zenodo.22046453",
+			"url": "https://doi.org/10.5281/zenodo.22046453",
+			"note": "Version 4.12.0, released 28 July 2026; the concept DOI 10.5281/zenodo.3413524 always leads to the latest version",
+			"abstract": "The Guidelines of the Text Encoding Initiative, P5, in their release 4.12.0, codenamed 'The Igor Release', which introduces new encoding for theatrical performance data and includes other revisions to the TEI Guidelines, resolving a number of issues reported by the TEI community.",
+			"abstract_source": "zenodo",
+			"source": "zenodo",
+			"retrieved": "2026-12-21",
+			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "VK2014a",
+			"type": "article",
+			"title": "Wikidata",
+			"authors": [
+				"Vrandečić, Denny",
+				"Krötzsch, Markus"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2014,
+			"journal": "Communications of the ACM",
+			"volume": "57",
+			"number": "10",
+			"pages": "78-85",
+			"issn": "0001-0782",
+			"doi": "10.1145/2629489",
+			"openalex": "W2080133951",
+			"abstract": "This collaboratively edited knowledgebase provides a common source of data for Wikipedia, and everyone else.",
+			"abstract_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-12-21",
+			"checked": false,
+			"open_access": true
 		}
 	],
 	"counts": [
@@ -90209,6 +90284,18 @@
 			"count": 35,
 			"source": "openalex",
 			"date": "2026-12-19"
+		},
+		{
+			"key": "EHPRD2023a",
+			"count": 489,
+			"source": "openalex",
+			"date": "2026-12-21"
+		},
+		{
+			"key": "VK2014a",
+			"count": 5825,
+			"source": "openalex",
+			"date": "2026-12-21"
 		}
 	]
 }
