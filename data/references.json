@@ -73840,6 +73840,33 @@
 			"retrieved": "2026-12-21",
 			"checked": false,
 			"open_access": true
+		},
+		{
+			"key": "Lia1983a",
+			"type": "phdthesis",
+			"title": "Word Hy-phen-a-tion by Com-put-er",
+			"authors": [
+				"Liang, Franklin Mark"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1983,
+			"school": "Stanford University",
+			"openalex": "W73596949",
+			"abstract": "This thesis describes research leading to an improved word hyphenation algorithm for the TeX82 typesetting system. Hyphenation is viewed primarily as a data compression problem, where we are given a dictionary of words with allowable division points, and try to devise methods that take advantage of the large amount of redundancy present. The new hyphenation algorithm is based on the idea of hyphenating and inhibiting patterns. These are simply strings of letters that, when they match in a word, give us information about hyphenation at some point in the pattern. For example, '-tion' and 'c-c' are good hyphenating patterns. An important feature of this method is that a suitable set of patterns can be extracted automatically from the dictionary. In order to represent the set of patterns in a compact form that is also reasonably efficient for searching, the author has developed a new data structure called a packed trie. This data structure allows the very fast search times characteristic of indexed tries, but in many cases it entirely eliminates the wasted space for null links usually present in such tries. We demonstrate the versatility and practical advantages of this data structure by using a variant of it as the critical component of the program that generates the patterns from the dictionary. The resulting hyphenation algorithm uses about 4500 patterns that compile into a packed trie occupying 25K bytes of storage. These patterns find 89 % of the hyphens in a pocket dictionary word list, with essentially no error. By comparison, the uncompressed dictionary occupies over 500K bytes.",
+			"abstract_source": "openalex, its scanning errors corrected",
+			"keywords": [
+				"TeX",
+				"typesetting",
+				"data compression",
+				"pattern extraction",
+				"trie data structure"
+			],
+			"keywords_source": "openalex",
+			"source": "openalex",
+			"retrieved": "2026-12-21",
+			"checked": true,
+			"open_access": false
 		}
 	],
 	"counts": [
