@@ -33955,6 +33955,28 @@
 			"retrieved": "2026-11-03"
 		},
 		{
+			"key": "Jon2017a",
+			"type": "book",
+			"title": "The Textual Tradition of Plato's Timaeus and Critias",
+			"authors": [
+				"Jonkers, Gijsbert"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2017,
+			"publisher": "Brill",
+			"isbn": "9789004325913",
+			"doi": "10.1163/9789004335202",
+			"url": "https://doi.org/10.1163/9789004335202",
+			"openalex": "W2578616595",
+			"abstract": "In The Textual Tradition of Plato's Timaeus and Critias, Gijsbert Jonkers provides new insights into the extant ancient and medieval evidence for the text of both Platonic dialogues. The discussions are set in the broader context of examinations in recent decades of the textual traditions of other individual Platonic works. Particularly the vast collection of testimonia of the Timaeus, one of Plato's most read, interpreted and discussed dialogues of all times, will be of interest for students of ancient philosophy, science and philology.",
+			"abstract_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-12-21",
+			"checked": false,
+			"open_access": false
+		},
+		{
 			"key": "Jor1967a",
 			"type": "article",
 			"title": "Some Contributions to Maximum Likelihood Factor Analysis",
@@ -52914,6 +52936,28 @@
 			"checked": false,
 			"open_access": true,
 			"retrieved": "2026-11-25"
+		},
+		{
+			"key": "Pur2015a",
+			"type": "book",
+			"title": "Shakespeare and Manuscript Drama: Canon, Collaboration and Text",
+			"authors": [
+				"Purkis, James"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2015,
+			"publisher": "Cambridge University Press",
+			"isbn": "9781107119680",
+			"doi": "10.1017/cbo9781316344835",
+			"url": "https://doi.org/10.1017/cbo9781316344835",
+			"openalex": "W4241469186",
+			"abstract": "How did Shakespeare write his plays and how were they revised during their passage to the stage? James Purkis answers these questions through a fresh examination of often overlooked evidence provided by manuscripts used in early modern playhouses. Considering collaboration and theatre practice, this book explores manuscript plays by Anthony Munday, Thomas Middleton, and Thomas Heywood to establish new accounts of theatrical revision that challenge formerly dominant ideas in Shakespearean textual studies. The volume also reappraises Shakespeare's supposed part in the Sir Thomas More manuscript by analysing the palaeographic, orthographic, and stylistic arguments for Shakespeare's authorship of three of the document's pages. Offering a new account of manuscript writing that avoids conventional narrative forms, Purkis argues for a Shakespeare fully participant in a manuscript's collaborative process, demanding a reconsideration of his dramatic canon. The book will greatly interest researchers and advanced students of Shakespeare studies, textual history, authorship studies and theatre historians.",
+			"abstract_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-12-21",
+			"checked": false,
+			"open_access": false
 		},
 		{
 			"key": "Put1994a",
@@ -80285,6 +80329,12 @@
 			"date": "2026-10-23"
 		},
 		{
+			"key": "Jon2017a",
+			"count": 7,
+			"source": "openalex",
+			"date": "2026-12-21"
+		},
+		{
 			"key": "Jor1967a",
 			"count": 634,
 			"source": "crossref",
@@ -88581,6 +88631,12 @@
 			"count": 507,
 			"source": "openalex",
 			"date": "2026-11-18"
+		},
+		{
+			"key": "Pur2015a",
+			"count": 11,
+			"source": "openalex",
+			"date": "2026-12-21"
 		},
 		{
 			"key": "RR1983a",
