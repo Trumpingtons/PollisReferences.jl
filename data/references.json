@@ -17278,6 +17278,28 @@
 			"open_access": false
 		},
 		{
+			"key": "Dij1968a",
+			"type": "article",
+			"title": "Letters to the editor: go to statement considered harmful",
+			"authors": [
+				"Dijkstra, Edsger W."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1968,
+			"journal": "Communications of the ACM",
+			"volume": "11",
+			"number": "3",
+			"pages": "147-148",
+			"doi": "10.1145/362929.362947",
+			"openalex": "W1994718921",
+			"url": "https://doi.org/10.1145/362929.362947",
+			"source": "crossref",
+			"retrieved": "2026-12-26",
+			"checked": true,
+			"open_access": false
+		},
+		{
 			"key": "Duf2020a",
 			"type": "misc",
 			"title": "turbine-models: NLR Wind Turbine Power Curve Archive",
@@ -34558,6 +34580,46 @@
 			"open_access": true
 		},
 		{
+			"key": "KKZ2007a",
+			"type": "inproceedings",
+			"title": "The rise and fall of High Performance Fortran",
+			"authors": [
+				"Kennedy, Ken",
+				"Koelbel, Charles",
+				"Zima, Hans"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2007,
+			"booktitle": "Proceedings of the third ACM SIGPLAN conference on History of programming languages",
+			"doi": "10.1145/1238844.1238851",
+			"openalex": "W2072213119",
+			"url": "https://doi.org/10.1145/1238844.1238851",
+			"abstract": "High Performance Fortran (HPF) is a high-level data-parallel programming system based on Fortran. The effort to standardize HPF began in 1991, at the Supercomputing Conference in Albuquerque, where a group of industry leaders asked Ken Kennedy to lead an effort to produce a common programming language for the emerging class of distributed-memory parallel computers. The proposed language would focus on data-parallel operations in a single thread of control, a strategy which was pioneered by some earlier commercial and research systems, including Thinking Machines' CM Fortran, Fortran D, and Vienna Fortran. The standardization group, called the High Performance Fortran Forum (HPFF), took a little over a year to produce a language definition that was published in January 1993 as a Rice technical report [50] and, later that same year, as an article in Scientific Programming [49]. The HPF project had created a great deal of excitement while it was underway and the release was initially well received in the community. However, over a period of several years, enthusiasm for the language waned in the United States, although it has continued to be used in Japan. This paper traces the origins of HPF through the programming languages on which it was based, leading up to the standardization effort. It reviews the motivation underlying technical decisions that led to the set of features incorporated into the original language and its two follow-ons: HPF 2 (extensions defined by a new series of HPFF meetings) and HPF/JA (the dialect that was used by Japanese manufacturers and runs on the Earth Simulator). A unique feature of this paper is its discussion and analysis of the technical and sociological mistakes made by both the language designers and the user community:, mistakes that led to the premature abandonment of the very promising approach employed in HPF. It concludes with some lessons for the future and an exploration of the influence of ideas from HPF on new languages emerging from the High Productivity Computing Systems program sponsored by DARPA.",
+			"abstract_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-12-26",
+			"checked": true,
+			"open_access": false
+		},
+		{
+			"key": "Kan2012a",
+			"type": "misc",
+			"title": "Oracle 'winding down' open source HPC language project started under Sun",
+			"authors": [
+				"Kanaracus, Chris"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2012,
+			"publisher": "InfoWorld",
+			"url": "https://www.infoworld.com/article/2291265/oracle-winding-down-open-source-hpc-language-project-started-under-sun-2.html",
+			"source": "publisher",
+			"retrieved": "2026-12-26",
+			"checked": true,
+			"open_access": true
+		},
+		{
 			"key": "Ken1975a",
 			"type": "book",
 			"title": "Rank Correlation Methods",
@@ -38129,6 +38191,31 @@
 			"retrieved": "2026-12-09",
 			"checked": false,
 			"open_access": true
+		},
+		{
+			"key": "LY2007a",
+			"type": "article",
+			"title": "Languages for High-Productivity Computing: The DARPA HPCS Language Project",
+			"authors": [
+				"Lusk, Ewing",
+				"Yelick, Katherine"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2007,
+			"journal": "Parallel Processing Letters",
+			"volume": "17",
+			"number": "1",
+			"pages": "89-102",
+			"doi": "10.1142/S0129626407002892",
+			"openalex": "W1978768502",
+			"url": "https://doi.org/10.1142/S0129626407002892",
+			"abstract": "We present a summary of the current state of DARPA's HPCS language project. We describe the challenges facing any new language for scalable parallel computing, including the strong competition presented by MPI and the existing Partitioned Global Address Space (PGAS) Languages. We identify some of the major features of the proposed languages, using MPI and the PGAS languages for comparison, and describe the opportunities for higher productivity along with the implementation challenges. Finally, we present the conclusions of a recent workshop in which a concrete plan for the next few years was proposed.",
+			"abstract_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-12-26",
+			"checked": true,
+			"open_access": false
 		},
 		{
 			"key": "LZKJ2021a",
@@ -43118,6 +43205,28 @@
 			"source": "hal",
 			"retrieved": "2026-11-27",
 			"checked": false,
+			"open_access": true
+		},
+		{
+			"key": "Met2011a",
+			"type": "article",
+			"title": "The Seven Ages of Fortran",
+			"authors": [
+				"Metcalf, Michael"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2011,
+			"journal": "Journal of Computer Science and Technology",
+			"volume": "11",
+			"number": "1",
+			"pages": "1-8",
+			"url": "https://journal.info.unlp.edu.ar/JCST/article/view/681",
+			"abstract": "When IBM's John Backus first developed the Fortran programming language, back in 1957, he certainly never dreamt that it would become a world-wide success and still be going strong many years later. Given the oft-repeated predictions of its imminent demise, starting around 1968, it is a surprise, even to some of its most devoted users, that this much-maligned language is not only still with us, but is being further developed for the demanding applications of the future. What has made this programming language succeed where most slip into oblivion? One reason is certainly that the language has been regularly standardized. In this paper we will trace the evolution of the language from its first version and though six cycles of formal revision, and speculate on how this might continue. Now, modern Fortran is a procedural, imperative, compiled language with a syntax well suited to a direct representation of mathematical formulas. Individual procedures may be compiled separately or grouped into modules, either way allowing the convenient construction of very large programs and procedure libraries. Procedures communicate via global data areas or by argument association. The language now contains features for array processing, abstract data types, dynamic data structures, object-oriented programming and parallel processing.",
+			"abstract_source": "publisher",
+			"source": "publisher",
+			"retrieved": "2026-12-26",
+			"checked": true,
 			"open_access": true
 		},
 		{
@@ -56091,6 +56200,30 @@
 			"open_access": false
 		},
 		{
+			"key": "Rei2018a",
+			"type": "article",
+			"title": "The new features of Fortran 2018",
+			"authors": [
+				"Reid, John"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2018,
+			"journal": "ACM SIGPLAN Fortran Forum",
+			"volume": "37",
+			"number": "1",
+			"pages": "5-43",
+			"doi": "10.1145/3206214.3206215",
+			"openalex": "W2997255185",
+			"url": "https://doi.org/10.1145/3206214.3206215",
+			"abstract": "The aim of this paper is to summarize the new features of the Fortran standard that is expected to be published in 2018. It was known informally as Fortran 2015 because the choice of features to include was made in 2015, but WG5 has decided to rename it Fortran 2018 to reflect the date of publication. We take as our starting point Fortran 2008 (ISO/IEC 2010). Two official extensions have been published as Technical Specifications. ISO/IEC (2012) specifies further features for interoperability of Fortran with C and ISO/IEC (2015) specifies additional parallel features. WG5 committed itself to include both of these in Fortran 2018. The introduction of a new IEEE standard for floating-point arithmetic (ISO/IEC/IEEE 2011) necessitated changes to the IEEE modules. Beyond these features, WG5 decided to limit changes to the removal of deficiencies and discrepancies, which by definition are all small.",
+			"abstract_source": "openalex",
+			"source": "crossref",
+			"retrieved": "2026-12-26",
+			"checked": true,
+			"open_access": false
+		},
+		{
 			"key": "Rey1987a",
 			"type": "inproceedings",
 			"title": "Flocks, herds and schools: A distributed behavioral model",
@@ -60526,6 +60659,23 @@
 			"retrieved": "2026-11-14",
 			"checked": false,
 			"open_access": false
+		},
+		{
+			"key": "Ste2012a",
+			"type": "misc",
+			"title": "Fortress Wrapping Up",
+			"authors": [
+				"Steele, Jr., Guy L."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2012,
+			"publisher": "Oracle Labs, Project Fortress blog",
+			"url": "https://web.archive.org/web/2012/https://blogs.oracle.com/projectfortress/entry/fortress_wrapping_up",
+			"source": "publisher",
+			"retrieved": "2026-12-26",
+			"checked": true,
+			"open_access": true
 		},
 		{
 			"key": "Sto2002a",
@@ -77938,6 +78088,12 @@
 			"date": "2026-10-23"
 		},
 		{
+			"key": "Dij1968a",
+			"count": 1428,
+			"source": "openalex",
+			"date": "2026-12-26"
+		},
+		{
 			"key": "Don2010a",
 			"count": 163,
 			"source": "openalex",
@@ -81298,6 +81454,12 @@
 			"date": "2026-11-03"
 		},
 		{
+			"key": "KKZ2007a",
+			"count": 121,
+			"source": "openalex",
+			"date": "2026-12-26"
+		},
+		{
 			"key": "Kie2019a",
 			"count": 133,
 			"source": "openalex",
@@ -82748,6 +82910,12 @@
 			"count": 1590,
 			"source": "openalex",
 			"date": "2026-11-02"
+		},
+		{
+			"key": "LY2007a",
+			"count": 62,
+			"source": "openalex",
+			"date": "2026-12-26"
 		},
 		{
 			"key": "LY2010a",
@@ -85568,6 +85736,12 @@
 			"count": 140,
 			"source": "openalex",
 			"date": "2026-10-23"
+		},
+		{
+			"key": "Rei2018a",
+			"count": 26,
+			"source": "openalex",
+			"date": "2026-12-26"
 		},
 		{
 			"key": "Rey1987a",
