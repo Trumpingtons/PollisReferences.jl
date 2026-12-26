@@ -3165,6 +3165,68 @@
 			"open_access": true
 		},
 		{
+			"key": "BBBGH...1956a",
+			"type": "techreport",
+			"title": "The FORTRAN Automatic Coding System for the IBM 704 EDPM: Programmer's Reference Manual",
+			"authors": [
+				"Backus, J. W.",
+				"Beeber, R. J.",
+				"Best, S.",
+				"Goldberg, R.",
+				"Herrick, H. L.",
+				"Hughes, R. A.",
+				"Mitchell, L. B.",
+				"Nelson, R. A.",
+				"Nutt, R.",
+				"Sayre, D.",
+				"Sheridan, P. B.",
+				"Stern, H.",
+				"Ziller, I."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1956,
+			"institution": "International Business Machines Corporation",
+			"url": "https://archive.computerhistory.org/resources/text/Fortran/102649787.05.01.acc.pdf",
+			"source": "publisher",
+			"retrieved": "2026-12-26",
+			"checked": true,
+			"open_access": true
+		},
+		{
+			"key": "BBBGH...1957a",
+			"type": "inproceedings",
+			"title": "The FORTRAN Automatic Coding System",
+			"authors": [
+				"Backus, J. W.",
+				"Beeber, R. J.",
+				"Best, S.",
+				"Goldberg, R.",
+				"Haibt, L. M.",
+				"Herrick, H. L.",
+				"Nelson, R. A.",
+				"Sayre, D.",
+				"Sheridan, P. B.",
+				"Stern, H.",
+				"Ziller, I.",
+				"Hughes, R. A.",
+				"Nutt, R."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1957,
+			"booktitle": "Papers Presented at the February 26-28, 1957, Western Joint Computer Conference: Techniques for Reliability",
+			"pages": "188-198",
+			"doi": "10.1145/1455567.1455599",
+			"openalex": "W2132087433",
+			"url": "https://doi.org/10.1145/1455567.1455599",
+			"oa_url": "https://archive.computerhistory.org/resources/text/Fortran/102663113.05.01.acc.pdf",
+			"source": "crossref",
+			"retrieved": "2026-12-26",
+			"checked": true,
+			"open_access": true
+		},
+		{
 			"key": "BBBK2011a",
 			"type": "inproceedings",
 			"title": "Algorithms for Hyper-Parameter Optimization",
@@ -4252,6 +4314,28 @@
 				"Variational Bayesian inference"
 			],
 			"keywords_source": "pdf"
+		},
+		{
+			"key": "Bac1978a",
+			"type": "article",
+			"title": "The history of FORTRAN I, II, and III",
+			"authors": [
+				"Backus, J."
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 1978,
+			"journal": "ACM SIGPLAN Notices",
+			"volume": "13",
+			"number": "8",
+			"pages": "165-180",
+			"doi": "10.1145/960118.808380",
+			"openalex": "W3163122677",
+			"url": "https://doi.org/10.1145/960118.808380",
+			"source": "crossref",
+			"retrieved": "2026-12-26",
+			"checked": true,
+			"open_access": false
 		},
 		{
 			"key": "Bez1981a",
@@ -74776,6 +74860,12 @@
 			"date": "2026-11-02"
 		},
 		{
+			"key": "BBBGH...1957a",
+			"count": 283,
+			"source": "openalex",
+			"date": "2026-12-26"
+		},
+		{
 			"key": "BBCCG...2008a",
 			"count": 692,
 			"source": "crossref",
@@ -75860,6 +75950,12 @@
 			"count": 2909,
 			"source": "openalex",
 			"date": "2026-11-02"
+		},
+		{
+			"key": "Bac1978a",
+			"count": 135,
+			"source": "openalex",
+			"date": "2026-12-26"
 		},
 		{
 			"key": "Bar1941a",
