@@ -712,6 +712,31 @@
 			"open_access": true
 		},
 		{
+			"key": "ACHLMRST2008a",
+			"type": "techreport",
+			"title": "The Fortress Language Specification, Version 1.0",
+			"authors": [
+				"Allen, Eric",
+				"Chase, David",
+				"Hallett, Joe",
+				"Luchangco, Victor",
+				"Maessen, Jan-Willem",
+				"Ryu, Sukyoung",
+				"Steele, Jr., Guy L.",
+				"Tobin-Hochstadt, Sam"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2008,
+			"institution": "Sun Microsystems",
+			"openalex": "W1550017767",
+			"url": "https://github.com/pluckyporcupine/fortress/blob/eab48aa6d08f4349985db5935f37eb73f4b8f94c/Specification-1.0-frozen/fortress.1.0.pdf",
+			"source": "publisher",
+			"retrieved": "2026-12-26",
+			"checked": true,
+			"open_access": true
+		},
+		{
 			"key": "ACSSW2020a",
 			"type": "misc",
 			"title": "IIIF Presentation API 3.0",
@@ -56654,6 +56679,33 @@
 			"open_access": false
 		},
 		{
+			"key": "SACFLMR2011a",
+			"type": "incollection",
+			"title": "Fortress (Sun HPCS Language)",
+			"authors": [
+				"Steele, Jr., Guy L.",
+				"Allen, Eric",
+				"Chase, David",
+				"Flood, Christine",
+				"Luchangco, Victor",
+				"Maessen, Jan-Willem",
+				"Ryu, Sukyoung"
+			],
+			"author_kind": "persons",
+			"authors_complete": true,
+			"year": 2011,
+			"booktitle": "Encyclopedia of Parallel Computing",
+			"publisher": "Springer US",
+			"pages": "718-735",
+			"isbn": "9780387097657",
+			"doi": "10.1007/978-0-387-09766-4_190",
+			"openalex": "W97244619",
+			"source": "crossref",
+			"retrieved": "2026-12-26",
+			"checked": true,
+			"open_access": false
+		},
+		{
 			"key": "SAHSS...2020a",
 			"type": "article",
 			"title": "Mastering Atari, Go, chess and shogi by planning with a learned model",
@@ -74328,6 +74380,12 @@
 			"date": "2026-10-23"
 		},
 		{
+			"key": "ACHLMRST2008a",
+			"count": 158,
+			"source": "openalex",
+			"date": "2026-12-26"
+		},
+		{
 			"key": "AD2006a",
 			"count": 1045,
 			"source": "crossref",
@@ -85642,6 +85700,12 @@
 			"count": 5611,
 			"source": "openalex",
 			"date": "2026-10-31"
+		},
+		{
+			"key": "SACFLMR2011a",
+			"count": 19,
+			"source": "openalex",
+			"date": "2026-12-26"
 		},
 		{
 			"key": "SAHSS...2020a",
